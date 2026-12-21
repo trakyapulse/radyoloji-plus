@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T11:25:46+00:00",
+  "updated": "2026-12-21T13:53:06+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 22,
+  "count": 42,
   "tier1_count": 0,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
@@ -119,6 +119,40 @@
       "abstract_tr": ""
     },
     {
+      "pmid": "43217699",
+      "title": "Deuterium Metabolic Imaging: A Scoping Review of Tracer Strategies, Technical Evolution, and Emerging Applications.",
+      "abstract": "This scoping review aimed to map the evidence on deuterium metabolic imaging (DMI) across tracer strategies, technical approaches, and application domains and identify gaps relevant to clinical translation. PubMed, Embase, Scopus, and Web of Science were searched for English-language publications published between January 1, 2000, and May 31, 2026. Ninety-eight original studies were included and synthesized using descriptive statistics, thematic analysis, exploratory subgroup mapping, and sensitivity analysis, with reporting guided by PRISMA-ScR. Glucose-based tracers were used in 81 studies, non-glucose tracers in 30, and both in 13; oncology was represented in 40 publications, while neurological and metabolic diseases were each represented in eight publications; disease-domain categories were not mutually exclusive. Patient data were reported in 15 publications, with patient sample sizes of 1-10 per publication; dosing, acquisition, and quantification methods varied across studies. DMI has progressed from feasibility studies toward early clinical translation, but patient evidence remains limited and methodological variability constrains cross-study comparison. Further translation requires reproducible acquisition and quantification methods and clinical validation across centers.",
+      "journal": "J Magn Reson Imaging",
+      "date": "2026-12-20",
+      "authors": [
+        "Xie Z",
+        "Chen Z",
+        "Lin Z",
+        "Fang J",
+        "Yang Z",
+        "Li W",
+        "Fang L",
+        "Hang L",
+        "Jiang G"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/jmri.70653",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "genel",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
       "pmid": "43216488",
       "title": "Interpreting discordant imaging after stereotactic radiosurgery for brain metastases: A narrative review.",
       "abstract": "PURPOSE: Enlarging brain metastases after stereotactic radiosurgery (SRS) may contain viable tumor, radiation injury, or both. This critical narrative review examines how to interpret discordant advanced MRI, amino acid PET, and artificial intelligence (AI) findings in adults with treated brain metastases by considering measurement quality, spatial and temporal correspondence, and study-specific diagnostic targets. METHODS: We selected relevant original studies, expert guidance, and recent reviews through targeted searches updated through 02 December 2026 and verified key study details against original publications. Trial registry results were assessed separately from peer-reviewed publications. The synthesis addressed technical interpretability, spatial sampling, serial evolution, diagnostic labels, and validation design. No exhaustive search or pooled analysis was undertaken. RESULTS: Reported discrimination depends on acquisition, lesion selection, and whether the reference diagnosis is based on tissue or follow-up. Mixed specimens receive different binary labels across studies. MRI and PET may assess different lesion regions or biological features, while an AI output reflects its training label and test population. External testing does not itself establish clinical benefit or resolve a mismatch in diagnostic targets. We distinguish credible disagreement from non-diagnostic measurements and temporal change, and present six literature-informed interpretive scenarios within a conceptual framework. CONCLUSION: A defensible synthesis should first assess measurement quality and spatial and temporal correspondence, then state a favored or indeterminate interpretation, conflicting evidence, and residual uncertainty. The proposed framework is not a validated diagnostic or treatment algorithm and requires prospective clinical evaluation.",
@@ -142,6 +176,485 @@
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219214",
+      "title": "Fast 3D scintillation dosimetry using single view deep learning reconstruction.",
+      "abstract": "BACKGROUND: With the growing complexity of external beam radiation therapy (RT), the need for comprehensive three-dimensional (3D) quality assurance (QA) has become increasingly evident. Although clinical QA relies on one- and two-dimensional dose measurements, it has been demonstrated that explicit 3D dose measurements with high spatial and temporal resolution are necessary for the satisfactory verification of RT treatments. PURPOSE: To develop a novel scintillation-based real-time 3D dosimeter for the QA of linear accelerators used in external beam RT. METHODS: The experimental setup used a 1000  cm 3  cubic polyvinyltoluene-based scintillator, two planar mirrors positioned to capture three orthogonal views of the scintillator in a single image, and a CCD camera. To retrieve the 3D dose distributions absorbed within the scintillator, a deep learning model leveraging the advantages of transformers and convolutional neural networks (CNNs) was trained to reconstruct the 3D light distribution from a single image. Training of the model was performed in a supervised manner and included two phases: pretraining and fine-tuning. In the pretraining phase, 35,000 sets of synthetic orthogonal projections (70%/15%/15% split: training, validation, and testing, respectively) were generated through ray tracing techniques implemented in Python, whereas 249 experimental projections (70%/18%/12% split) were used for fine-tuning. Ground truth dose distributions obtained from an empirical depth-dose equation convolved with a Gaussian kernel and from treatment planning system (TPS) calculations were employed for pretraining and fine-tuning, respectively. Evaluations were performed on 30 test experimental distributions, for which beam profiles (BPs) and percentage depth dose (PDD) curves were compared to TPS calculations and film measurements. 3D evaluation metrics, namely the structural similarity index measure (SSIM), the root mean square error (RMSE), and the Pearson correlation coefficient, as well as 3D gamma analysis, were used to assess the reconstruction quality. RESULTS: The proposed deep learning model accurately reconstructed 3D dose distributions from single images, showing strong agreement with TPS calculations. On 30 test treatment plans, it achieved a mean gamma pass rate (GPR) of 91.7% (3%/3 mm criterion and 10% dose threshold), increasing to 96.5% when excluding two outliers. Mean SSIM, RMSE, and Pearson correlation values of 0.90, 0.065, and 0.969 were obtained, respectively. PDD and BP comparisons confirmed accurate depth-dose deposition and field shape reproduction, with RMSE values between 0.7% and 9.3%. The prototype achieved a spatial resolution of 1 × 1 × 1    mm 3  and a temporal resolution of 4 s, with a model inference time of 15.5 ± 0.9   ms. Ablation experiments showed that pretraining, as well as the inclusion of all three orthogonal views, positional encoding, and the CNN patch embedding, were essential, as omitting these components reduced all metric values. CONCLUSIONS: The scintillation-based prototype proposed in this work successfully reconstructed the 3D dose distribution absorbed within the volume. By combining the imaging of a volumetric plastic scintillator with a transformer-CNN deep learning reconstruction network, this work introduces a fully linac-independent, fast, water-equivalent, and scalable 3D dosimetry system suitable for QA applications in external beam RT.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Horik A",
+        "Drouin N",
+        "Thibault S",
+        "Archambault L"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70804",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219212",
+      "title": "A deep learning network for rapid and accurate VMAT dose prediction with gantry motion modeling.",
+      "abstract": "BACKGROUND: Highly accurate dose calculation algorithms for volumetric modulated arc therapy (VMAT) remain computationally intensive, usually requiring several minutes of run time for each plan. Existing deep learning-based approaches, while significantly faster, are often limited by the absence of beam physics information, small dose grids, and static beam approximations that do not fully capture the continuous nature of VMAT delivery. This study presents an innovative framework for developing deep learning models of any dose grid size using a sub-arc-based training strategy, enabling rapid and accurate VMAT dose calculations suitable for adaptive applications. PURPOSE: To develop, train, and evaluate the performance of a deep learning-based framework based on the improved dose transformer architecture (iDoTA) coupled with sub-arc inputs for rapid and accurate VMAT dose calculations. METHODS: Dose distributions from 2411 training and 427 validation 2 ∘  sub-arcs sourced from clinical VMAT plans from 16 training patients and 4 validation patients, representing head and neck, brain, lung, and prostate treatment sites, were calculated with the EGSnrc Monte Carlo (MC) dose engine, and used to train a transformer-based dose prediction model. Three different input matrix sizes were used to investigate the effects on the model's performance. The model was evaluated on 11 test patients unseen during training. Predicted sub-arc doses were accumulated to generate both full-arc and full-plan dose distributions, which were compared with MC and AcurosXB doses using gamma analysis. Complete end-to-end computation times were also measured. RESULTS: The proposed model shows excellent performance, with mean gamma passing rates (GPRs) exceeding 95% for both (3%,3mm) and (2%,2mm) criteria, across all matrix sizes. The medium and large matrix sizes provided the best performance, with a mean per-patient GPR(2%,2mm) of 96.1%-96.8% compared to MC, and 93.0%-95.0% compared to AcurosXB. Furthermore, full end-to-end dose calculations, including the file input process, were completed in 2.4-4.7 s per arc, depending on matrix size. This process is one to two orders of magnitude faster than conventional clinical dose calculation algorithms. CONCLUSIONS: The proposed sub-arc-based deep-learning VMAT dose model enables rapid and accurate full-grid dose prediction. The medium and large matrix size models achieve excellent performance, comparable to MC and standard treatment planning system algorithms. With VMAT arc run times of 5 s, this model is suitable for treatment planning and adaptive applications.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Garcia Santiago R",
+        "Cairns B",
+        "Pant A",
+        "Miri N",
+        "Seshadri M",
+        "Nazareth DP"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70803",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219198",
+      "title": "Advancing interventional CBCT through dual-energy imaging.",
+      "abstract": "BACKGROUND: In recent years, radiology has reaped the benefits of dual-energy (DE) and spectral CT to unlock high-quality, material-specific, and quantitative diagnostic imaging. To date, however, DE applications for interventional radiology have been limited. Expanding the capabilities of bi-plane and C-arm angiography systems to enable access to DE information at the point of intervention has the potential to elevate the clinical utility of interventional CBCT. PURPOSE: To investigate the ability of DE-CBCT imaging on angiography systems to enable iodine concentration visualization and quantification under cardiac motion and metal artifact reduction (MAR). METHODS: Fixed-room angiography systems (bi-plane and C-arm) were used to perform DE-CBCT via the acquisition of individual low (70 kV) and high (125 kV+tin filtration) scans. A Python script was written to replace the DICOM tags of the CBCT acquisitions with DICOM tags from DE-CT acquisitions to allow Virtual Non-Contrast (VNC) and Virtual Monoenergetic Images (VMI) to be generated through a commercial material decomposition software. To explore potentially clinically relevant imaging applications of DE-CBCT, a CIRS Dynamic Cardiac phantom with iodine inserts of 3 and 5 mm and concentrations of 5 and 10 mg/mL was imaged stationary and with a constant heart rate (60 beats/min). DE-CBCT derived iodine concentrations were measured and compared with known concentrations. To investigate the potential for DE-CBCT to provide MAR around implanted hardware, a multi-energy phantom with titanium and stainless-steel inserts, 3D-printed vertebra phantom with implanted titanium pedicle screws, and simplified artery phantom containing a bare-metal stent were imaged. Image quality of the generated VMIs was quantified via measurement of the standard deviation of the CBCT-HU over various regions-of-interest (ROIs). RESULTS: In the CIRS phantom, the average cardiac iodine concentration measured using bi-plane and C-arm DE-CBCT when stationary was 4.4 ± 0.5 and 4.3 ± 0.5 mg/mL (5 mg/mL inserts) and 9.7 ± 0.2 and 9.8 ± 0.4 mg/mL (10 mg/mL inserts), respectively. For the 10 mg/mL inserts with motion, the average cardiac iodine concentration was 6.7 ± 0.9 and 5.0 ± 0.7 mg/mL bi-plane and C-arm DE-CBCT, respectively. MAR was clearly observed around the inserted metal hardware within all phantoms. In the multi-energy CT phantom, the standard deviation of CBCT-HU within a central ROI of 3 mm2 between the metal inserts of the 190 keV VMI decreased 59.5% and 64.8% for the bi-plane and C-arm DE-CBCT, respectively, compared to single-energy CBCT at 70 kV. For the 3D-printed vertebra phantom the standard deviation of CBCT-HU within ROI placed near to the tulip of one of the pedicle screws in each vertebra of the 130 keV VMI decreased 85.0%, 63%, 72.4%, and 71.5% for the bi-plane and 68.5%, 51.8%, 58.0%, and 61.8% for the C-arm DE-CBCT for the T1, T2, T11, and T12 vertebra respectively, compared to 70 kV single-energy CBCT. For the stent with no motion, the 120 keV DE-CBCT VMI enabled the largest reduction in observable metal artifacts, as quantified by a reduction of 77.7% in the standard deviation of the CBCT-HU within the ROI compared with the 70 kV single energy CBCT scan. CONCLUSIONS: DE-CBCT has the potential to quantify iodine concentration under motion and MAR around metal hardware.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Reynolds T",
+        "Polemi A",
+        "Chua MX",
+        "Biju A",
+        "Yan A",
+        "Partel L",
+        "Chu R",
+        "Collins P",
+        "Goode A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70802",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219197",
+      "title": "Neural geometry calibration for CBCT via learnable projection matrix updates.",
+      "abstract": "BACKGROUND: Accurate geometry calibration is essential for high-quality cone-beam CT (CBCT) image reconstruction. However, conventional marker-based analytic calibration workflows require considerable manual effort and are difficult to scale across systems, since they depend on dedicated phantoms, segmentation procedures, and explicit coordinate extraction. PURPOSE: We propose a neural network-based geometry calibration framework that directly computes the device-specific projection matrix. By using nominal system geometry and a digitally twinned numerical projection system incorporating a digital geometry calibration phantom, the proposed method provides a practical and scalable alternative to analytic calibration workflows, requiring no marker segmentation or coordinate extraction. METHODS: In the proposed framework, the projection matrix P is formulated as the product of intrinsic and extrinsic matrices and is directly optimized in a 9-degree-of-freedom (DoF) setting through learnable updates to a nominal initialization. An initial nominal P0 is computed from the known system configuration, and a differentiable forward projector is used to generate simulated projections from the digital geometry calibration phantom. The network is trained to minimize the discrepancy between measured phantom projections and simulated projections, directly optimizing the scan geometry in the projection domain. RESULTS: In the circular and sineSpin simulations, the proposed method recovered the prescribed source-motion deviations with improved geometry parameter estimation and lower reprojection error than the Analytic comparator. In physical-scanner experiments, it improved projection-image agreement and reconstruction quality relative to analytic calibration. The shared neural representation produced more consistent estimates across views, and calibration remained effective with overlapping markers in a dense phantom. CONCLUSION: Neural projection-matrix estimation provides a segmentation-free alternative to coordinate-based analytic calibration. Known-GT simulations demonstrate geometric recovery for circular and sineSpin paths, while the physical-scanner results support practical calibration using a known digital phantom. The framework can be configured for different nominal geometries, with device-specific fitting required for each calibrated system.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Yun S",
+        "Oh C",
+        "Moon RH",
+        "Cho S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70797",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219191",
+      "title": "A pre-planning difficulty assessment framework based on target spatial characteristic value and spatial organ-at-risk conflict scores for VMAT.",
+      "abstract": "BACKGROUND: An objective and quantitative method for assessing plan achievability and treatment planning difficulty remains lacking in volumetric modulated arc therapy (VMAT). PURPOSE: This study aimed to establish an interpretable pre-planning framework that separately quantifies target spatial characteristics and organ-at-risk (OAR)-planning target volume (PTV) conflict, and to evaluate its clinical relevance and feasibility. METHODS: We retrospectively analyzed 1642 VMAT plans from six relatively homogeneous brain, breast, and cervical cancer cohorts. The framework comprised the target spatial characteristic value (TSCV) and spatial OAR-PTV conflict scores (SOCS). TSCV was calculated as the ratio of PTV volume to its target visual hull volume (VTVH), reconstructed by intersecting back-projected beam's-eye-view (BEV) volumes sampled at 1° intervals over 360°; lower TSCV values indicate less compact and more irregular PTV geometry. SOCS quantified OAR-PTV conflict through three complementary components: multiscale proximity within 0-50 mm (Sprox), OAR involvement within the PTV and the first 10 mm outside it (Smargin), and OAR exposure within the VTVH-related space (STVH). Associations were evaluated between TSCV and plan quality metric (PQM) scores, and between SOCS components and OAR-specific dose-volume histogram (DVH) endpoints. In an additional validation analysis, TSCV was assessed in relation to eight RT Plan-derived complexity metrics representing modulation complexity (modulation complexity score for VMAT [MCSv]), aperture geometry (mean multileaf collimator [MLC] gap, edge metric, and mean aperture area), leaf motion (mean leaf travel), small-aperture modulation (small aperture score at 20 mm [SAS20]), plan irregularity (PI), and machine output (total monitor units [MU]). RESULTS: TSCV differed across cohorts, with the highest mean value in brain tumors (0.962 ± 0.016) and the lowest in cervical cancer (0.640 ± 0.058), and was significantly associated with PQM in all six cohorts. Among 289 evaluable SOCS-DVH comparisons, 254 (87.9%) showed statistically significant associations, although median correlation coefficients varied across cohorts and SOCS components (ρ = 0.201-0.792). In the additional complexity analysis, mean MLC gap was associated with TSCV in all six cohorts; edge metric, mean aperture area, and mean leaf travel in five; MCSv and PI in four; and total MU and SAS20 in three cohorts. Representative cases showed that lower TSCV and higher SOCS corresponded to less favorable pre-planning anatomical profiles. CONCLUSION: TSCV and SOCS provide complementary, interpretable pre-planning descriptors of anatomical factors potentially contributing to VMAT planning difficulty. This framework may support case stratification, early identification of critical OARs, allocation of planning attention, and individualized planning decisions.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Ning B",
+        "Liu Q",
+        "Li X",
+        "Chen X",
+        "Ni Q",
+        "Li Y",
+        "Zhou L",
+        "Cui Z",
+        "Ma S",
+        "Yu D",
+        "Bai Y"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70810",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "meme",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219173",
+      "title": "Synthesizing high-quality hepatic vascular tree segmentation datasets to improve segmentation model performance.",
+      "abstract": "BACKGROUND: Accurate delineation of vascular structures is crucial for planning and performing liver-directed therapeutic interventions. However, liver vessel segmentation remains challenging, particularly for small peripheral vessels, and the development of robust deep learning models is limited by the availability and quality of annotated clinical datasets. PURPOSE: This study introduces a Synthetic Liver Vessel Segmentation Dataset (SynLVSD) generation pipeline designed to overcome the limitations of data scarcity in existing datasets and demonstrates its utility in training segmentation models for improved vascular delineation. METHOD: A physics-based, knowledge-driven simulation pipeline was developed comprising three major steps: (1) vessel tree generation using an anatomically motivated algorithm with controllable morphological complexity, (2) liver digital phantom construction with liver and vessel informed by Hounsfield Unit distributions from contrast-enhanced clinical CT images, and (3) CT imaging simulation using helical acquisition geometry, noise modeling, and image reconstruction. The pipeline allows flexible control over anatomical variation, vessel contrast, image noise and artifacts, generating synthetic image data with accurate segmentation labels that closely mimic clinical imaging conditions. Three segmentation network architectures including nnUNet, VT-UNet, and Attention UNet models were trained on SynLVSD and corresponding public datasets and evaluated on an independent 3D-IRCADb clinical dataset with enhanced manual contour and edition. RESULTS: SynLVSD showed substantial overlap with clinical reference in liver intensity, vessel-to-parenchyma contrast, and noise magnitude. Segmentation models trained on SynLVSD achieved satisfactory performance in terms of overall Dice score and vessel continuity, especially for small-radius vessels. Quantitative results showed statistically significant improvements of Dice and sensitivity scores over models using the same network architecture (Wilcoxon rank-sum test, p < 0.05). A radius-stratified analysis further showed a more pronounced performance advantage for SynLVSD-trained models for smaller vessels. CONCLUSION: This study developed a scalable and controllable pipeline for generating liver vessel segmentation dataset. The resulting dataset (SynLVSD) enhanced segmentation performance, particularly in challenging vascular regions such as thin peripheral branches, while overcoming limitations of data scarcity and annotation quality in existing resources. This pipeline and dataset together provide a transferable solution for advancing liver vessel segmentation and broader medical imaging applications.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Zhang Z",
+        "Wang Y",
+        "Criscuolo ER",
+        "Guo Z",
+        "McKeown T",
+        "Hao Y",
+        "Wang C",
+        "Ginn JS",
+        "Yang D"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70799",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "abdomen",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219169",
+      "title": "Quantitative in vivo assessment of hepatic steatosis using non-invasive microwave-induced thermoacoustic imaging.",
+      "abstract": "BACKGROUND: Non-alcoholic fatty liver disease (NAFLD) represents approximately 78% of chronic liver diseases globally and is a leading cause of cirrhosis and hepatocellular carcinoma. Early detection is critical, as the condition is reversible in its initial stages. However, current imaging modalities are limited in their ability to provide real-time, quantitative monitoring of hepatic steatosis. PURPOSE: To develop and validate microwave-induced thermoacoustic imaging (MTAI) as a noninvasive method for quantitative assessment and grading of hepatic fat fraction. METHODS: This technique leverages the dielectric contrast between fat and water, where distinct microwave energy absorption profiles generate thermoacoustic signals proportional to tissue conductivity. A quantitative power-law model was first established using tissue-mimicking phantoms with defined fat fractions (0% to 80%). In vivo validation was performed in a diet-induced NAFLD mouse model comprising 95 C57BL/6J mice, divided into a calibration cohort (n = 60) and an independent validation cohort (n = 35). A preliminary human trial included 14 volunteers (yielding 32 imaging acquisitions). Histological triglyceride (TG) staining and MRI-PDFF served as the absolute reference benchmarks for mice and humans, respectively. Quantitative accuracy was evaluated using the coefficient of determination (R2) via non-linear and linear regression, while diagnostic efficacy was assessed by the area under the receiver operating characteristic curve (AUROC). Group comparisons across steatosis grades were conducted using one-way ANOVA with Tukey's HSD post-hoc test to correct for cumulative Type I error rates, maintaining a two-sided significance level of α = 0.05. RESULTS: Phantom experiments established an inverse power-law relationship between normalized thermoacoustic amplitude and fat fractions (R2 = 0.9787, p < 0.001). In vivo mouse studies yielded MTAI-predicted fat fractions that showed a linear correlation with absolute histological benchmarks (R2 = 0.94, p < 0.001). Consistency with the histological benchmark, expressed as the mean bias, was -0.3%. Furthermore, MTAI differentiated all steatosis grades in vivo (p < 0.05 between adjacent grades; p < 0.001 between extreme grades). In the human pilot study, MTAI stratified clinical NAFLD severity against MRI-PDFF benchmarks, achieving an overall diagnostic accuracy of 90.6%. The classifier achieved an AUROC of 1.00 for identifying severe steatosis (Grade 3) and an AUROC of 0.991 for distinguishing normal liver from any grade of steatosis (Grade 1-3). CONCLUSIONS: MTAI enables noninvasive, real-time, and quantitative assessment of hepatic steatosis. The method demonstrates strong translational potential for early diagnosis and longitudinal monitoring of NAFLD progression.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Zhang B",
+        "Li Z",
+        "Huang F",
+        "Fu Y",
+        "Li X",
+        "Zhao H",
+        "Zhu R",
+        "Ling W",
+        "Guo Y",
+        "Qin H"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70798",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "abdomen",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219168",
+      "title": "A direct markerless QA method for the congruence between couch rotational and radiation isocenters.",
+      "abstract": "BACKGROUND: Task Group 224 on proton QA recommends emulating photon practices for couch isocentricity, where a megavoltage portal imaging device directly localizes the radiation, couch and imaging isocenters. The advent of proton-sensitive high-resolution detectors enables direct QA methods to determine these three distinct isocenters. PURPOSE: To develop a markerless method for directly quantifying couch-radiation isocenter congruence in proton therapy, without relying on kV imaging as an intermediate surrogate. METHODS: A 7 × 7 array of proton pencil-beam spots at 200 and 160 MeV was measured using a two-dimensional amorphous silicon detector at 13 couch angles from -90° to +90° in 15° increments, with the gantry fixed at 0°. The proton-sensitive detector defines the rotating coordinate system on which the measurements are made. For each planned spot, the measured spot positions at the 13 couch angles were fitted to a circular trajectory, whose center provided a spot-specific couch rotational isocenter estimate. The measured spot positions were then converted into the static couch-0° coordinate system about the corresponding fitted rotational isocenter, and the planned spot coordinates were subtracted from the transformed positions. The mean of the resulting spot cluster provided a spot-specific proton beam isocenter estimate. The final couch rotational and proton beam isocenters were defined as the centroids of their respective 49-point distributions. The detector center was initially aligned to the kV imaging isocenter, allowing the imaging isocenter to be retained as an additional reference. Independent kV imaging and Logos measurements assessed couch-to-imaging and proton-to-imaging isocenter relationships, respectively. RESULTS: The displacement vectors from the couch rotational isocenter to the proton beam isocenter were (+1.741, -1.002) mm and (+1.602, -0.851) mm at 200 and 160 MeV, respectively. Comparison with independent kV imaging and Logos measurements shows general agreement. CONCLUSION: A direct, markerless method for quantifying couch-radiation isocenter congruence following TG-224 in proton therapy is demonstrated.",
+      "journal": "Med Phys",
+      "date": "2027-01",
+      "authors": [
+        "Liu Y",
+        "Ackerman C",
+        "Northway S",
+        "Vallejo B",
+        "Chang C"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mp.70806",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "genel",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218623",
+      "title": "Multiparametric MRI-based habitat radiomics integrated with a vision transformer for preoperative prediction of p53 status in endometrial cancer.",
+      "abstract": "BACKGROUND: To develop a multiparametric MRI-based fusion model integrating habitat radiomics with a Vision Transformer (ViT) to preoperatively predict p53 status in endometrial cancer (EC), and to explore its potential prognostic relevance. METHODS: From three centers, this retrospective study analyzed 1,230 patients with EC, assigned to a training cohort (n = 447), an internal validation cohort (n = 192), and two external validation cohorts (n = 246 and 345). We used the tumor and habitat regions to extract radiomics features. Deep learning (DL) features were extracted using the ViT model. Clinical, radiomics, habitat, ViT, and fusion models were constructed based on the support vector machine algorithm. Interpretability was enhanced using SHapley Additive Explanations (SHAP) analysis, and prognostic value for progression-free survival (PFS) was further evaluated. RESULTS: p53-abnormal (p53abn) immunophenotype was identified in 232 patients (18.9%). The maximum tumor diameter and histologic grade were selected as clinical predictors of p53abn status. The habitat model attained areas under the curve (AUCs) of 0.770-0.802 in the validation cohorts, outperforming the radiomics model. A fusion model integrating the habitat radiomics and DL features with clinical predictors achieved the optimal performance, with AUCs of 0.881, 0.869, and 0.904 in the internal and two external validation cohorts, respectively. SHAP analysis indicated that the habitat and DL features made significant contributions to p53abn EC prediction. Exploratory survival analysis showed that fusion-model-predicted p53 status was independently associated with PFS. CONCLUSIONS: The fusion model may serve as a complementary imaging tool for preoperative assessment of p53 status in EC.",
+      "journal": "Cancer Imaging",
+      "date": "2026-10-01",
+      "authors": [
+        "Lin G",
+        "Chen W",
+        "Yang D",
+        "Xu L",
+        "Cao J",
+        "Xia S",
+        "Yang W",
+        "Xu M",
+        "Chen M",
+        "Lu C",
+        "Ji J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40644-026-01133-6",
+      "journal_tier": 2,
+      "impact": 4.9,
+      "section": "yapayzeka",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218544",
+      "title": "Pretreatment arterial-phase CT-based prediction of time to progression after transarterial chemoembolization in hepatocellular carcinoma: a multicenter study.",
+      "abstract": "BACKGROUND: Despite the widespread use of transarterial chemoembolization (TACE) for unresectable hepatocellular carcinoma (HCC), clinical outcomes vary substantially, and pretreatment tools for identifying patients at high risk of early progression remain limited. This study aimed to develop and externally validate an integrated CT-clinical model for predicting time to progression (TTP) after TACE. METHODS: This retrospective multicenter study included 508 patients from three cohorts. The public WAW-TACE dataset ([Formula: see text]) was used for model development and was divided into a training cohort ([Formula: see text]) and an internal validation cohort ([Formula: see text]). Two institutional cohorts, cohort A ([Formula: see text]) and cohort B ([Formula: see text]), were used for independent external validation. Eligible patients had treatment-naive unresectable HCC treated with conventional TACE as the initial therapy, preserved liver function, no extrahepatic metastasis, no major vascular invasion, and available pretreatment contrast-enhanced CT. Clinical variables, radiomics features, and 2·5D deep learning features derived from arterial-phase CT were integrated to construct a time-to-progression prediction network (TTP-Net). RESULTS: TTP-Net achieved the highest observed performance among the compared models, achieving C-indices of 0.719, 0.723, 0.713, and 0.707 in the training cohort, internal validation cohort, external cohort A, and external cohort B, respectively. The corresponding 12-month AUCs were 0.872, 0.862, 0.816, and 0.832. Kaplan-Meier analysis showed significant separation between high-risk and low-risk groups in all four cohorts. Twelve-month decision-curve analysis further supported its potential clinical utility. CONCLUSIONS: Integration of pretreatment arterial-phase CT-derived imaging features and clinical variables enabled identification of patients with HCC at high risk of early progression after the first TACE session, supporting individualized surveillance planning and timely treatment reassessment after TACE.",
+      "journal": "Cancer Imaging",
+      "date": "2026-09-30",
+      "authors": [
+        "Wang L",
+        "Xia C",
+        "Peng Z",
+        "Zhao X",
+        "Wang Y",
+        "Wu Z",
+        "Lyu Y",
+        "Wu R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40644-026-01136-3",
+      "journal_tier": 2,
+      "impact": 4.9,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43218523",
+      "title": "Classifying adult-type diffuse glioma using 7T magnetic resonance spectroscopic imaging.",
+      "abstract": "OBJECTIVES: Established clinical MR imaging offers limited accuracy for the precise classification of adult-type diffuse glioma. The purpose of this study was to identify robust 7T MRSI metabolic markers that distinguish glioblastoma, IDH-wildtype (GBM); astrocytoma, IDH-mutant (AST) and oligodendroglioma, IDH-mutant, 1p/19q-codeleted (ODG), and to assess their predictive value alongside established radiological markers. MATERIALS AND METHODS: We prospectively evaluated patients with suspected adult-type diffuse glioma. Final diagnoses were established according to the 2021 WHO classification. Routine 3T MRI scans included: T1w-CE; T2; FLAIR; and DWI-ADC. 7T MRSI was performed with a 3D-FID-CRT sequence and median values of metabolites in tumors were extracted from 16 metabolite maps. Group differences and predictive performance were assessed using non-parametric statistics and ROC-curve analysis. RESULTS: Fifty patients (15 GBM, 24 AST, 11 ODG) were included. On 7T MRSI, the metabolite ratios that discriminated between subtypes were: mI/tNAA; Glu/tCr; Gln/tCr; Glx/tCr; and mI/tCr for GBM vs AST (AUCs 0.78-0.86); eight ratios distinguished GBM from ODG (AUC < 0.93), comparable and slightly more robust than the clinical standard. tCho/tNAA and GSH/tNAA were the most predictive for AST vs. ODG (AUC < 0.90) with GSH/tNAA exceeding the predictive abilities of CE, the T2-FLAIR mismatch sign, and nADC. CONCLUSION: 7T MRSI enables non-invasive metabolic profiling of gliomas and shows potential for the differentiation of GBM, AST, and ODG. Several metabolite ratios demonstrated discriminatory performance comparable to that of conventional MRI markers in this cohort. These findings provide preliminary evidence supporting the utility of 7T MRSI for glioma subtype characterization and suggest further validation in larger studies.",
+      "journal": "Cancer Imaging",
+      "date": "2026-09-21",
+      "authors": [
+        "Huskic S",
+        "Lazen P",
+        "Roetzer-Pejrimovsky T",
+        "Rumbak R",
+        "Azgin A",
+        "Koerner L",
+        "Kiesel B",
+        "Motyka S",
+        "Strasser B",
+        "Hingerl L",
+        "Leitner J",
+        "Hennenberg J",
+        "Preusser M",
+        "Berghoff AS",
+        "Kloss-Brandstätter A",
+        "Rössler K",
+        "Grabner G",
+        "Bogner W",
+        "Widhalm G",
+        "Hangel G"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40644-026-01124-7",
+      "journal_tier": 2,
+      "impact": 4.9,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217803",
+      "title": "Data-Driven Synthesis of Magnetic Resonance Spectroscopy Data Using a Variational Autoencoder.",
+      "abstract": "PURPOSE: The development of deep learning methods for MRS is limited by the scarcity of large, high-quality in vivo datasets. Physics-based simulations partially address this, but modeling all signal components accurately is challenging, and selecting appropriate simulation parameters is not trivial. This study develops a data-driven framework that synthesizes realistic MRS data to augment scarce in vivo datasets and support method development, and introduces a structured evaluation framework for assessing synthetic spectra to guide their use in downstream applications. METHODS: A variational autoencoder (VAE) is trained on in vivo single-voxel proton MRS data to learn a low-dimensional latent representation of complex-valued spectra. Synthetic spectra are generated using latent-space sampling, interpolation, and hybrid strategies. Generative performance is evaluated using a structured framework that includes reconstruction quality, feature similarity, application-specific signal metrics, and metabolite quantification agreement. An example application targets GABA-edited spectroscopy to assess the impact of augmenting limited subsets of transients with synthetic spectra. RESULTS: The VAE accurately reconstructs dominant spectral patterns and generates synthetic spectra that occupy the same feature space as in vivo data. Augmentation with synthetic spectra improves signal quality metrics, including signal-to-noise ratio, linewidth, and spectral shape. Limitations include under-representation of stochastic noise and reduced accuracy in metabolite quantification, particularly for concentration-sensitive analyses. CONCLUSION: Data-driven generative modeling using a VAE produces realistic synthetic MRS data that enhance method development and dataset augmentation. The study highlights the value of a structured evaluation framework for synthetic spectra and emphasizes the need for careful, application-aware validation when using synthetic data for quantitative analyses.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-20",
+      "authors": [
+        "van de Sande DMJ",
+        "Merkofer JP",
+        "Amirrajab S",
+        "Veta M",
+        "Drenthen GS",
+        "Jansen JFA",
+        "Breeuwer M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70717",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "yapayzeka",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217750",
+      "title": "Deep-learning image reconstructions enhance the visualization of peripheral lung structures in low-dose lung CT from PET-CT scans, a cross-sectional, retrospective study.",
+      "abstract": "OBJECTIVE: The deep-learning image reconstruction (DLIR) algorithms aim to replace filtered back projection (FBP) and iterative reconstruction (IR). However, their impact on chest CT images, especially from PET/CT scans, in visualizing peripheral lung structures has not been evaluated. This study thoroughly evaluated the chest CT image quality using different reconstruction algorithms and strengths. MATERIALS AND METHODS: Chest CT images of 52 consecutive patients who underwent a PET/CT scan between July and August 2022 were retrospectively evaluated. Eight different reconstructions were generated: FBP, ASiR30, ASiR50, ASiR80, ASiR100, DLIR L, DLIR M, and DLIR H. Two readers evaluated the image quality, noise, and sharpness of the right and left lung, focusing on peripheral lung structures (qualitative analysis). Additionally, image noise and signal-to-noise ratio (SNR) were quantified by drawing multiple regions of interest in the patient's trachea. RESULTS: DLIR H had the best image quality (p < 0.001) and sharpness (p < 0.001), as well as the third lowest noise score (p < 0.001) in the qualitative analysis after ASiR 100 and 80. Further, DLIR H images had the lowest noise and highest SNR ratios possible. For the qualitative analysis, the use of incremental levels of DLIR was associated with a significant and progressive decrease in image noise (p < 0.001) alongside a significant and progressive increase in SNR (p < 0.001). CONCLUSION: DLIR H was the best algorithm for reconstructing lung CT images when focusing on peripheral lung structures visualization in low-dose images derived from PET/CT scans. Thus, DLIR may represent a step forward in lung CT image reconstruction, compared with FBP and ASiR. KEY POINTS: Question DLIRs challenge existing reconstruction algorithms, yet their impact on the visualization of peripheral lung structures has not been evaluated. Findings In visual analysis, high-strength DLIR demonstrated the best image quality and sharpness for visualizing peripheral lung structures, with reduced image noise in quantitative analysis. Critical relevance statement High-strength DLIR is the most effective reconstruction method for visualizing peripheral lung structures in low-dose CT scans, representing a meaningful advance over FBP and adaptive statistical IR in low-dose lung CT imaging.",
+      "journal": "Insights Imaging",
+      "date": "2026-12-20",
+      "authors": [
+        "Gennari AG",
+        "Rossi A",
+        "Sartoretti T",
+        "Schoeb T",
+        "Schwyzer M",
+        "Huellner MW",
+        "Messerli M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13244-026-02467-2",
+      "journal_tier": 2,
+      "impact": 4.1,
+      "section": "toraks",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217719",
+      "title": "Multi-Model GAN for Super-Resolution of CEST MR Imaging.",
+      "abstract": "PURPOSE: To advance chemical exchange saturation transfer (CEST) imaging by developing ESRGAN-CEST, a novel deep learning framework based on the Enhanced Super-Resolution Generative Adversarial Network (ESRGAN). ESRGAN-CEST is designed to improve both spectral and spatial resolution, enabling high-quality CEST imaging without prolonged scan times. METHODS: The ESRGAN-CEST framework employs a dual-branch architecture, combining two sequential 2× ESRGAN models and a single parallel 4× ESRGAN model, with a weighted fusion mechanism guided by the denoised input data. Trained on synthetic CEST data generated using a \"generalized\" simulation model with diverse spectral features and multiple saturation powers, the framework is adaptable to various tissue types and unseen saturation powers. It was validated on digital phantoms and measured in vivo data from rat brains with tumors and muscle tissues. RESULTS: Ablation study demonstrated that the proposed framework can effectively perform feature extraction and reconstruction. Results from digital phantoms and in vivo experiments confirmed its superior super-resolution capability, outperforming several state-of-the-art methods. CONCLUSION: ESRGAN-CEST noticeably improves CEST imaging by reducing scan times while achieving high spectral and spatial resolution. Its robust performance across synthetic and in vivo data, combined with its adaptability to diverse tissue types and saturation powers, highlights its potential applications.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-20",
+      "authors": [
+        "Kurmi Y",
+        "Jin C",
+        "Viswanathan M",
+        "Chai S",
+        "Zu Z"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70719",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217712",
+      "title": "A Self-Contained Magnet-Integrated ESR Needle Sensor (OxyTrack-M) for In Situ Oximetry.",
+      "abstract": "PURPOSE: Electron spin resonance (ESR) oximetry with oxygen-sensitive paramagnetic probes provides direct, quantitative measurements of tissue oxygen partial pressure (pO2). Needle-tip resonators (OxyTrack) enable deep-tissue access but require a large external magnet, which limits patient accessibility. We describe a magnet-integrated ESR needle sensor (OxyTrack-M) that combines miniature permanent magnets, a broadband microwave antenna, and an oxygen-sensitive probe within a clinically relevant needle. METHODS: Two Nd-based permanent magnets with steel shim rings at the needle tip generate a static field (B0) parallel to the needle axis. A thin coaxial line terminated by a miniature 50-Ω resistor forms a broadband antenna. An OxyChip-type probe (LiNc-BuO microcrystals in polydimethylsiloxane, PDMS) is placed between the magnets in a relatively homogeneous B0 region with a strong microwave field, B1. Bench characterization included microwave S-parameter measurements, B0 and B1 field calculations, and pulsed ESR at pO2 of 0-30.4 mmHg (0%-4% O2). RESULTS: Two configurations, with magnet gaps of 0.62 and 0.8 mm, gave static fields of ~321 and ~271 mT, with spreads of approx. ±3 and ±2 mT, respectively, within the calculated ESR-sensitive volume. The antenna showed acceptable microwave coupling up to 10 GHz and a B1 conversion efficiency of ~2.7 G/√W. OxyTrack-M exhibited a typical signal-to-noise ratio (SNR) of 100-200, a spin sensitivity of ~1 × 1011 spins/√Hz, and a usable pO2 range of at least 0%-4% O2. CONCLUSION: A self-contained magnet-integrated ESR needle could extend quantitative ESR oximetry beyond fixed scanner installations, enabling on-site and procedure-room monitoring of deep-tissue oxygenation without a large magnet.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-20",
+      "authors": [
+        "Almog N",
+        "Kuppusamy P",
+        "Blank A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70714",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "genel",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -357,6 +870,35 @@
       "abstract_tr": ""
     },
     {
+      "pmid": "43217679",
+      "title": "Boosting the Immune Response-UTMD Combined Immunotherapy for Cancer Treatment.",
+      "abstract": "In recent years, a growing body of research has confirmed that ultrasound can mediate tumor immunotherapy. Ultrasound-targeted microbubble destruction (UTMD) technology uses microbubbles as carriers to deliver immunomodulatory adjuvants specifically to tumor cells or immune cells. This approach not only enhances the body's systemic immune response and improves the efficacy of tumor immunotherapy but also reduces the dosage of immunomodulatory adjuvants and mitigates their toxic side effects. This review aims to provide a reliable reference for the emerging field of UTMD-induced or -assisted immunotherapy for various tumors, with the goal of promoting the further development of related technologies and expanding their medical applications.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-20",
+      "authors": [
+        "Yang X",
+        "Hao Y",
+        "Li S",
+        "Jiang W"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/jum.70597",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "abdomen",
+      "score": 45.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
       "pmid": "43216330",
       "title": "Imaging spectrum of pediatric blastomas: A multimodality review.",
       "abstract": "Blastomas represent a diverse group of tumors, most of them embryonal, predominantly affecting pediatric populations, characterized by their origins in primitive precursor cells and their potential for aggressive behavior. Focusing on blastomas of the brain, orbit and sinonasal cavity, chest, and abdomen, this review examines key entities, such as medulloblastoma, pineoblastoma, retinoblastoma, pleuropulmonary blastoma, neuroblastoma, nephroblastoma, hepatoblastoma and pancreatoblastoma, together with astroblastoma and esthesioneuroblastoma (olfactory neuroblastoma), which are blastomas by name but not embryonal tumors. Various imaging modalities, including computed tomography (CT), magnetic resonance imaging (MRI), ultrasound (US), and positron emission tomography (PET), are explored in detail to highlight their contributions to diagnosis, staging and treatment planning. The overall aim of this review is to emphasize the important cross-sectional imaging findings to aid in the detection and characterization of a wide spectrum of blastomas.",
@@ -382,6 +924,151 @@
       "score_parts": {
         "journal": 35,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43219070",
+      "title": "Genicular artery embolization in primary and secondary knee osteoarthritis: clinical success, patient-perceived satisfaction, and recurrence.",
+      "abstract": "PURPOSE: This study aimed to assess the safety, efficacy, and patient-perceived satisfaction of genicular artery embolization (GAE) for knee osteoarthritis (OA), including secondary OA, and to evaluate predictors of symptom recurrence. METHODS: Patients treated with GAE for OA-related knee pain at a single center (January 2024-February 2026) were included. Secondary OA was diagnosed when a known underlying cause existed. Outcomes were assessed using a numeric rating scale (NRS) and the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) questionnaire. Clinical success was defined as an NRS improvement ≥ 2 points and a WOMAC reduction ≥ 12 points (the minimally important difference). Recurrence was defined as pain returning to baseline after initial improvement. Periarticular vascular blush was graded (1-3) relative to background soft-tissue stain. All cases used 0.5 g imipenem-cilastatin (IPM/CS) suspended in 10 mL iodinated contrast. RESULTS: Twenty-four patients (16 women) with 26 treated knees (mean age: 63.2 ± 10.3 years) were analyzed; mean follow-up was 11 ± 5.5 months, and mean decreases in NRS and WOMAC were 4.1 ± 2.8 and 21.3 ± 16.9, respectively. Clinical success was 85% in primary OA and 33.3% in secondary OA; satisfaction was 65.4% (17/26). No severe or permanent complications were observed. Recurrence occurred in 30.8% at a mean of 6.9 ± 5.8 months and was associated with lower total embolic volume (2.0 ± 1.1 mL vs. 4.0 ± 2.8 mL; P = 0.02). A periarticular vascular grading system was introduced. CONCLUSION: GAE appeared to be safe and effective with acceptable satisfaction, although outcomes were less favorable in secondary OA. Higher IPM/CS volume was associated with a lower observed recurrence rate, without an apparent increase in clinical complications. However, given the limited overall sample size and small number of recurrence events, this association should be interpreted as hypothesis-generating rather than as evidence of an independent predictor of recurrence. CLINICAL SIGNIFICANCE: This study demonstrated the feasibility of GAE in patients with secondary OA. The volume of embolic agent used during GAE may influence post-treatment clinical outcomes in GAE treatment.  In this study, a higher IPM/CS volume was associated with a lower observed recurrence, potentially reflecting continued embolization beyond initial angiographic pruning and more complete devascularization.",
+      "journal": "Diagn Interv Radiol",
+      "date": "2026-09-14",
+      "authors": [
+        "Çay F",
+        "Eldem G",
+        "Shirinli N",
+        "Serin A",
+        "Çağlar Ö",
+        "Atilla B",
+        "Bulat B",
+        "Kalyoncu U",
+        "Korkusuz F",
+        "Peynircioğlu B"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.4274/dir.2026.264171",
+      "journal_tier": 3,
+      "impact": 1.7,
+      "section": "girisim",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217690",
+      "title": "Risk Factors for Acute Renal Dysfunction Following Microwave Ablation of Uterine Fibroids.",
+      "abstract": "OBJECTIVES: Identify risk factors for acute renal dysfunction after ultrasound-guided percutaneous microwave ablation (MWA) of uterine fibroids and explore management strategies. METHODS: This single-center retrospective study included 818 patients who underwent MWA for uterine fibroids between December 1, 2023, and February 13, 2026. Acute renal dysfunction in this research was defined as a postoperative serum creatinine increase of ≥30%. Univariate and multivariable Firth-penalized logistic regression analyses evaluated 12 clinical and procedural variables such as age, preoperative estimated glomerular filtration rate (eGFR), lesion volume, and ablation energy. Subgroup analyses based on lesion elasticity and fumarate hydratase/2-succinocysteine pathology assessed the effects of lesion heterogeneity. RESULTS: Acute renal dysfunction was significantly associated with preoperative eGFR, anemia, lesion vascularity, lesion volume, ablation energy, and preoperative blood urea nitrogen levels in univariate analyses (all p < .05). Multivariable analysis further identified preoperative eGFR (odds ratio [OR] = 1.103, 95% confidence interval [CI]: 1.059-1.155, p < .001) and ablation energy (OR = 1.102, 95% CI: 1.021-1.188, p = .013) as independent predictors. According to subgroup analysis, lesion elasticity modified the association between ablation energy and renal dysfunction (centered OR = 1.247, 95% CI: 1.109-1.423, p < .001). Renal function decline was successfully controlled in all affected patients with hydration and urinary alkalinization. CONCLUSIONS: Acute renal dysfunction after MWA of uterine fibroids is predictable and manageable. Preoperative eGFR and ablation energy are critical risk factors for this study-defined acute renal dysfunction, while lesion elasticity modifies the effect of ablation energy. Assessment with shear-wave elastography, individualized energy thresholds, and eGFR-guided renal protection may improve perioperative safety.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-20",
+      "authors": [
+        "Xue K",
+        "Jia X",
+        "Wang J",
+        "Sun Y",
+        "Zhao Y",
+        "Huang Y",
+        "Qi W",
+        "Deng Y",
+        "Liang L"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/jum.70589",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "girisim",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217677",
+      "title": "Editorial for \"Diagnostic Accuracy of Edited Magnetic Resonance Spectroscopy for Identification of Isocitrate Dehydrogenase Mutant Gliomas: A Validation Study With Liquid Chromatography-Mass Spectrometry\".",
+      "abstract": "",
+      "journal": "J Magn Reson Imaging",
+      "date": "2026-12-20",
+      "authors": [
+        "Zöllner FG",
+        "Zehender D"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1002/jmri.70660",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "neuro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217602",
+      "title": "Nail Psoriasis and Subclinical Distal Interphalangeal Abnormalities: A Digit-Matched Quantitative Ultrasound Study.",
+      "abstract": "OBJECTIVES: This study examined the associations of nail matrix and nail-bed psoriasis severity with ultrasound abnormalities in the corresponding distal interphalangeal (DIP) joints in patients without musculoskeletal symptoms. METHODS: Sixty-six participants (20 psoriasis without nail involvement, 26 psoriasis with nail involvement, and 20 healthy controls) underwent ultrasound of dominant-hand digits D2-D5 to measure tendon thickness, synovial hypertrophy, and dorsal/palmar vascular indices (VI). Associations of same-digit matrix and nail-bed Nail Psoriasis Severity Index (NAPSI) scores with ultrasound measures were modeled using adjusted generalized estimating equations. Psoriasis participants underwent hand radiography to exclude osteophytes and bone erosions. RESULTS: Both psoriasis groups had higher tendon thickness, vascularity, and synovial hypertrophy than controls (all p < .001); these differences persisted after adjustment for age, sex, and dominant-hand laterality. In 104 digit-matched observations, matrix NAPSI was associated with dorsal VI (β = 1.797; Holm-adjusted p = .010) and palmar VI (β = 1.612; Holm-adjusted p < .001), whereas nail-bed NAPSI was associated with extensor tendon thickness (β = 0.043 mm; Holm-adjusted p = .002). The associations persisted in within-patient sensitivity analyses. Repeat measurement of stored cine images from 15 randomly selected participants showed high intraobserver reliability (ICC = 0.91 for tendon thickness; 0.88 for VI). CONCLUSIONS: Digit-level matching revealed localized nail-DIP associations that were not detected by patient-level averaging. These outcome-specific associations warrant longitudinal validation and do not establish causal or statistically different effects of the 2 nail compartments.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-20",
+      "authors": [
+        "Soğukpınar Karaağaç S",
+        "Karaağaç O"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/jum.70599",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "kas",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43217601",
+      "title": "Editorial for \"Monitoring Multi-Organ Stiffness Changes in Light-Chain Cardiac Amyloidosis Patients Treated With Stem Cell Therapy With MR Elastography\".",
+      "abstract": "",
+      "journal": "J Magn Reson Imaging",
+      "date": "2026-12-20",
+      "authors": [
+        "Gruenewald LD",
+        "Koch V"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1002/jmri.70659",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "toraks",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
         "recency": 0.0
       },
       "tier": 3,
@@ -512,36 +1199,6 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43213276",
-      "title": "Dynamic Vector Flow Ultrasound Imaging in the Detection of Arteriovenous Fistula Stenosis for Dialysis Access.",
-      "abstract": "OBJECTIVES: To evaluate the clinical value of dynamic vector flow imaging (V-Flow) ultrasound in autologous arteriovenous fistulas (AVFs) of dialysis patients, to analyze the hemodynamic characteristics of normal versus stenotic AVFs, and to provide new insights for the clinical evaluation of AVFs. METHODS: This study enrolled 102 patients undergoing hemodialysis via autologous AVFs. Patients were stratified by blood flow adequacy and the presence or absence of AVF stenosis. Conventional ultrasound parameters and V-Flow-related metrics were measured and compared between groups according to each stratification criterion. RESULTS: The area under the curve for brachial artery blood flow volume measured by V-Flow was 0.905 (95% CI: 0.839-0.971, p < .001). Using the maximum Youden index, the optimal diagnostic threshold was determined to be 367 mL/minute, yielding a sensitivity of 88.0% and a specificity of 89.0%. The turbulence index at 5 and 10 mm from the fistula orifice was lower in the stenosis group compared with the normal group, with the difference being more significant at 5 mm (p < .05). In the normal group, the mean wall shear stress (mean WSS) on the anterior wall near the fistula orifice was lower than that on the posterior wall; conversely, in the stenosis group, The mean WSS on the anterior wall near the fistula was higher compared with the normal group (p < .05). CONCLUSIONS: V-Flow is a feasible method for quantifying AVF stenosis. The mean WSS and turbulence index serve as viable parameters for investigating AVF stenosis. V-Flow measurements of brachial artery blood flow can serve as a clinical reference standard.",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-19",
-      "authors": [
-        "Yingshan C",
-        "Fengyan M",
-        "Haonan M",
-        "Liujing L",
-        "Zhiyuan Y",
-        "Jinhong W"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70593",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "girisim",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
       "pmid": "43216817",
       "title": "GTV expert response: a plan-based approach to induction therapy in bulky unresectable EGFR-mutated stage III NSCLC.",
       "abstract": "A compromised definitive chemoradiotherapy (CRT) plan may provide a stronger rationale for induction therapy than tumour bulk alone in unresectable EGFR-mutated stage III non-small cell lung cancer. Definitive platinum-based CRT followed by osimertinib is the current evidence-based standard, while it remains unclear whether adding induction osimertinib before CRT provides additional benefit. Early studies suggest that induction EGFR-targeted therapy can reduce tumour volumes and thoracic organ-at-risk exposure, but anatomical regression does not invariably improve dosimetry. These studies have not prospectively selected patients based on an unacceptable optimised baseline radiotherapy plan. We propose a plan-based selection strategy: document clinically relevant target underdosage due to organ-of-interest constraints before induction and replan after a predefined interval to assess whether adequate target coverage at the prescribed curative dose is achievable. Baseline imaging and pre-induction disease extent should inform subsequent target delineation. Tumour bulk alone does not establish a rationale for treatment intensification, and the potential clinical value of induction should be judged by whether it enables definitive CRT that was not feasible at baseline.",
@@ -616,36 +1273,6 @@
       "score_parts": {
         "journal": 60,
         "pubtype": -30,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43213271",
-      "title": "Ultrasonography of Crystal Depositions: A 5-Key Points Pocket Guide.",
-      "abstract": "Microcrystalline deposition diseases represent a frequent cause of inflammatory musculoskeletal pain. The main entities include hydroxyapatite crystal deposition disease (HADD), calcium pyrophosphate deposition disease (CPPD), and gout related to monosodium urate (MSU) crystals. Although synovial fluid analysis remains the reference standard for crystal identification, imaging plays a key role in the diagnostic process. Ultrasonography is particularly useful because of its accessibility, absence of ionizing radiation, and high spatial resolution for superficial musculoskeletal structures. This pictorial review summarizes the ultrasonographic features of microcrystalline deposition diseases through 5 key educational points: (1) histopathology of crystal deposition, (2) general ultrasound principles for detecting crystal deposits, (3) ultrasound findings in HADD, (4) ultrasound features of CPPD, and (5) sonographic signs of gout. Representative cases illustrate the typical appearance and distribution of crystal deposits in peri-articular and intra-articular structures. Understanding the characteristic sonographic patterns of crystal deposition diseases improves diagnostic accuracy, guides clinical management, and may facilitate image-guided therapeutic procedures such as aspiration-irrigation of calcifications.",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-19",
-      "authors": [
-        "Guétat P",
-        "Attané G",
-        "Benoist N",
-        "Kaci R",
-        "Bousson V"
-      ],
-      "pubtypes": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70570",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "kas",
-      "score": 20.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": -15,
         "recency": 0.0
       },
       "tier": 3,
