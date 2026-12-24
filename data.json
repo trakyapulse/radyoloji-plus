@@ -1,343 +1,1004 @@
 {
-  "updated": "2026-12-23T12:55:06+00:00",
+  "updated": "2026-12-24T12:59:24+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 40,
-  "tier1_count": 0,
+  "count": 47,
+  "tier1_count": 2,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
     {
-      "pmid": "43227546",
-      "title": "EndoKeyAnchor: Grid-anchored and occlusion-resilient target localization and tracking in endoscopy video.",
-      "abstract": "Precise target localization and tracking are essential in endoscopic surgery, yet remain challenging due to physiological tissue motion, repeated occlusion, visual ambiguity, and endoscope motion. Existing methods often struggle in such settings because conventional visual representations provide limited support for stable spatial anchoring of obscured or deformed targets. To address these challenges, we propose a framework, named EndoKeyAnchor, for robust target localization and tracking in endoscopic surgery. EndoKeyAnchor introduces an explicit spatial inductive bias with grid-anchored probabilistic regression to establish reliable absolute target localization. To recover targets under severe occlusion, EndoKeyAnchor uses instrument-prior-guided latent diffusion to suppress instrument-related interference and recover target-relevant features from contextual cues. To maintain the temporal stability of target localization, uncertainty-aware kinematic refinement is developed to adaptively balance visual evidence and motion consistency. We validate EndoKeyAnchor on two clinically challenging tasks, including papilla orifice localization in Endoscopic Retrograde Cholangiopancreatography (ERCP) and bleeding point localization during endoscopic hemostasis. EndoKeyAnchor achieved normalized MAEdet values of 0.0205 and 0.0226 for papilla and bleeding-point localization, corresponding to relative error reductions of 7.7% versus CID and 24.4% versus PETR, respectively. These results highlight the clinical potential of EndoKeyAnchor in target localization and tracking for procedural efficiency and patient safety. The code and dataset are available at https://github.com/hedongdong6060/EndoKeyAnchor.",
-      "journal": "Med Image Anal",
-      "date": "2026-12-20",
-      "authors": [
-        "He D",
-        "Liu Z",
-        "Ma X",
-        "Zhang C",
-        "Shi Y",
-        "Liu H",
-        "Gao W",
-        "Fu Y"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.media.2026.104440",
-      "journal_tier": 1,
-      "impact": 10.7,
-      "section": "abdomen",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227411",
-      "title": "Anatomically Guided Latent Diffusion for Brain MRI Progression Modeling.",
-      "abstract": "Accurately modeling longitudinal brain MRI progression is crucial for understanding neurodegenerative diseases and predicting individualized structural changes. Existing state-of-the-art approaches, such as Brain Latent Progression (BrLP), often use multi-stage training pipelines with auxiliary conditioning modules but suffer from architectural complexity, suboptimal use of conditional clinical covariates, and limited guarantees of anatomical consistency. We propose Anatomically Guided Latent Diffusion Model (AG-LDM), a segmentation-guided framework that improves anatomical consistency while simplifying the conditioning architecture. AG-LDM conditions latent diffusion by directly fusing baseline anatomy, noisy follow-up states, and clinical covariates at the input level, a strategy that avoids auxiliary control networks by learning a single model that represents both anatomy and progression. A lightweight 3D tissue segmentation model (WarpSeg) provides explicit anatomical supervision during both autoencoder fine-tuning and diffusion model training, which improves the agreement of tissue boundaries and regional volumes with those measured on the acquired follow-up scans. Experiments on 31,713 ADNI longitudinal pairs and zero-shot evaluation on OASIS-3 demonstrate that AG-LDM matches or surpasses more complex diffusion models, achieving highly competitive image quality and the lowest volumetric errors in most regions of interest. AGLDM also exhibits markedly stronger utilization of temporal and clinical covariates (3.6-31.5× higher covariate sensitivity than BrLP) and produces counterfactual trajectories whose group-level volumetric changes are consistent with reported hallmarks of Alzheimer's progression. These results position AG-LDM as an efficient, anatomically guided framework for longitudinal brain MRI progression modeling through conditional follow-up synthesis.",
-      "journal": "IEEE Trans Med Imaging",
-      "date": "2026-12-22",
-      "authors": [
-        "Wan C",
-        "Jafrasteh B",
-        "Adeli E",
-        "Zhang M",
-        "Zhao Q"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1109/TMI.2026.3766843",
-      "journal_tier": 1,
-      "impact": 10.6,
-      "section": "girisim",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227410",
-      "title": "TranStain: Transformer-based Stain Normalization Method for Cancer Image Analysis.",
-      "abstract": "Color consistency in histopathology plays an important role in the development of reliable computer-aided diagnosis systems. However, staining variations caused by different staining protocols, slide preparation, and scanner differences often lead to inconsistent staining colors, which can greatly affect the accuracy of computer-aided diagnosis and influence pathological evaluations. Stain normalization methods have proven to be effective in addressing inconsistencies by standardizing stain color appearance and minimizing color variations in histopathology images. This paper introduces a transformer-based stain normalization method that combines the strengths of the Swin Transformer and Cycle-Consistent Adversarial Network (CycleGAN). The proposed approach combines a residual Swin Transformer generator within a Cycle- GAN framework to perform unpaired image-to-image translation, enabling robust stain-style transfer. By capturing long-range dependencies with the Swin Transformer and maintaining structural tissue features through CycleGAN, the proposed model effectively normalizes stain variations while preserving tissue details. The effectiveness of this approach is validated across multiple histopathology datasets, showing its ability to generalize unseen staining conditions. The proposed method achieves state-of-the-art results in stain normalization with respect to several performance evaluation metrics. The method also achieves the strongest deception of domain classifiers without reducing image quality or downstream performance, moving towards obscuring tissue origin and mitigating domain-related bias. This method is domain-adaptable, which offers promising solutions to improve the consistency and reliability of digital pathology models.",
-      "journal": "IEEE Trans Med Imaging",
-      "date": "2026-12-22",
-      "authors": [
-        "Gunarathne A",
-        "Keskinarkaus A",
-        "Nyberg P",
-        "Kekalainen E",
-        "Seppanen T",
-        "Hoque MZ"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1109/TMI.2026.3766947",
-      "journal_tier": 1,
-      "impact": 10.6,
-      "section": "girisim",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226834",
-      "title": "Identification of unstable intracranial aneurysms using a TabPFN-based fusion model with multilevel interpretability: a multicentre validation study.",
-      "abstract": "OBJECTIVES: To develop and externally validate a Tabular Prior-Fitted Networks (TabPFN)-based probabilistic fusion model integrating high-resolution vessel wall imaging (HR-VWI) radiomics with clinical, morphological, and conventional HR-VWI features for identifying unstable intracranial aneurysms, and explore feature contributions. MATERIALS AND METHODS: In this multicentre retrospective study, 610 patients with 737 intracranial aneurysms from three centres were included between January 2020 and July 2025. Using TabPFN, a clinical-conventional imaging model (Model A) and a radiomics model (Model B) were developed and combined by probability-weighted fusion into Model C. Performance was evaluated using the area under the receiver operating characteristic curve (AUC), average precision, Brier score, sensitivity, specificity, and negative predictive value. Interpretability was assessed using permutation importance, SHapley Additive exPlanations (SHAP), fusion probability decomposition, error attribution, and three-dimensional wall mapping. RESULTS: In the external validation cohort, Model C achieved the highest AUC (0.880, patient-clustered 95% confidence interval [CI] 0.823-0.932), outperforming Model A (0.781), Model B (0.807), and five conventional classifiers (all adjusted q < 0.05). Sensitivity and negative predictive value were 0.884 (38/43) and 0.923, respectively. The internal-to-external AUC difference was 0.010. Multilevel interpretability analyses showed that aneurysm-to-pituitary stalk contrast ratio (CR stalk) was the dominant driver and that fusion improved performance partly through complementary submodel contributions; exploratory mapping in selected cases visualised within-aneurysm spatial variation in radiomic features. CONCLUSION: The TabPFN-based fusion model showed favourable discrimination and calibration in independent single-centre external validation. Interpretability analyses clarified sources of fusion gain, while exploratory wall mapping visualised case-level spatial radiomic heterogeneity. KEY POINTS: QuestionDoes integrating vessel-wall radiomics with clinical, morphological, and high-resolution vessel wall imaging data improve identification of unstable intracranial aneurysms during independent single-centre external validation? FindingsThe fusion model achieved an area under the receiver operating characteristic curve of 0.880 and sensitivity of 0.884, outperforming comparators in external validation. Clinical relevanceCombining vessel-wall radiomics with routine clinical and imaging information may support adjunctive risk stratification by identifying unstable aneurysms with high sensitivity, but its moderate specificity warrants confirmation by conventional assessment.",
-      "journal": "Eur Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Wang Z",
-        "Yuan W",
-        "Wu Q",
-        "Wang Y",
-        "Deng Y",
-        "Yin Y",
-        "He X",
-        "Wang D",
-        "Chen T"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00330-026-13182-3",
-      "journal_tier": 1,
-      "impact": 4.7,
-      "section": "girisim",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226833",
-      "title": "Water-specific T1 mapping in pancreatic MRI: a head-to-head comparison to conventional T1 mapping.",
-      "abstract": "OBJECTIVES: Conventional T1 mapping is confounded by fat signal, limiting its accuracy in pancreatic T1 measurement. This study aimed to validate a water-specific T1 mapping (wT1) technique, mitigating fat interference for pancreatic T1 mapping. MATERIALS AND METHODS: This prospective study included 50 participants undergoing 3.0-T MRI. wT1 mapping was performed within 16.7-s breath-hold using a 3D dual flip angle multi-echo gradient-echo (DFA-ME-GRE) sequence with B1+ correction. Relationships between quantitative imaging parameters (wT1, conventional T1, PDFF) and clinical variables were analyzed using appropriate statistical methods. Post hoc power analysis was conducted for key inter-group comparisons. RESULTS: The mean wT1 was significantly higher than conventional T1 (905 ± 71 vs 837 ± 90 ms; p < 0.001). wT1 showed no significant correlation with PDFF (r = 0.249, p = 0.081, pcorr > 0.0018), whereas conventional T1 negatively correlated with PDFF (r = -0.363, p = 0.010, pcorr > 0.0018). The correlation between wT1 and PDFF was weaker than that between conventional T1 and PDFF (Williams' test: t = 7.340, df = 47, p < 0.001). The wT1-T1 difference strongly correlated with PDFF (r = 0.714, p < 0.001, pcorr < 0.0018). Linear regression confirmed PDFF independently predicted conventional T1 (p = 0.001) but not wT1 (p = 0.913). CONCLUSION: wT1 mapping provides a pancreatic MRI biomarker with reduced sensitivity to fat, thereby mitigating the confounding effect of intrapancreatic fat on conventional T1 measurements. KEY POINTS: Question Conventional T1 mapping of the pancreas is confounded by intrapancreatic fat, limiting its ability to differentiate parenchymal changes from fat-related bias. Findings Water-specific T1 (wT1) showed no significant correlation with PDFF and was unaffected by fat stratification, whereas conventional T1 was significantly shortened by increasing pancreatic fat. Clinical relevance wT1 mapping reduces the dependence of pancreatic T1 measurements on fat, providing a less confounded biomarker. Future studies in patients with pancreatic disease are warranted to establish its clinical utility.",
-      "journal": "Eur Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Zhang H",
-        "Huang G",
-        "Zhang D",
-        "Zhang K",
-        "Cheng C",
-        "Wan Q",
-        "Peng H",
-        "Zou C"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00330-026-13147-6",
-      "journal_tier": 1,
-      "impact": 4.7,
-      "section": "abdomen",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226832",
-      "title": "Incidental adrenal nodules ≥ 3 cm on contrast-enhanced CT: malignancy prevalence in a multi-institutional cohort.",
-      "abstract": "OBJECTIVES: To determine the prevalence of malignancy in incidental adrenal nodules ≥ 3 cm identified on contrast-enhanced CT in patients without a cancer history and assess associations with size and unenhanced CT attenuation. MATERIALS AND METHODS: This retrospective, multi-institutional study evaluated incidental adrenal nodules ≥ 3 cm from seven institutions. Reference standards included histopathology, unenhanced CT ≤ 10 HU, chemical-shift MRI, imaging follow-up ≥ 1 year, or clinical follow-up ≥ 5 years. Subgroup comparisons used the Fisher exact test. RESULTS: A total of 465 nodules in 454 patients (mean age, 63.1 years ± 13.9 [standard deviation], 266 women) were evaluated. Overall malignancy was identified in 1.1% (5/465; 95% CI: 0.4-2.5%). For nodules 3.0-3.9 cm, the rate was 0.6% (2/364; 95% CI: 0.1-2.0%) compared with 3.0% (3/101; 95% CI: 0.6-8.4%) for nodules ≥ 4 cm (p = 0.07). Among 278 nodules with unenhanced CT, no malignancies were identified among the 47 nodules measuring 11-20 HU (0/47; 95% CI: 0-7.6%). No malignancies were identified among 212 nodules ≤ 20 HU with a reference standard independent of attenuation (0/212; 95% CI: 0-1.7%). CONCLUSION: Malignancy prevalence was low among incidental adrenal nodules measuring 3.0-3.9 cm. No malignancies were identified among nodules measuring 11-20 HU, although this subgroup was too small for definitive conclusions regarding a 20-HU threshold. KEY POINTS: Question What is the prevalence of malignancy among incidental adrenal nodules measuring 3.0-3.9 cm identified on contrast-enhanced CT in patients without known cancer? Findings Malignancy prevalence was 0.6% among incidental adrenal nodules measuring 3.0-3.9 cm. No malignancies were identified among 47 nodules measuring 11-20 HU on unenhanced CT. Clinical relevance Incidental adrenal nodules 3.0-3.9 cm on contrast-enhanced CT have a low prevalence of malignancy. The absence of malignancy among nodules measuring 11-20 HU adds to growing evidence of low malignancy risk in this attenuation range, although further study is needed.",
-      "journal": "Eur Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Taffel MT",
-        "Kim J",
-        "Anand R",
-        "Brook OR",
-        "Chung R",
-        "Dang T",
-        "Getz MLD",
-        "Ghosh S",
-        "Glazer DI",
-        "Mashar M",
-        "McPhedran RL",
-        "Navin PJ",
-        "Petrocelli R",
-        "Remer EM",
-        "Summerlin DS",
-        "Zahid M",
-        "Corwin MT"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00330-026-13137-8",
-      "journal_tier": 1,
-      "impact": 4.7,
-      "section": "abdomen",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226831",
-      "title": "Advanced motion correction for coronary CT angiography with implications for radiation dose reduction.",
-      "abstract": "OBJECTIVES: To investigate whether a novel motion correction algorithm for cardiac CT improves image quality of coronary arteries and stents and has the potential to optimize radiation dose. MATERIALS AND METHODS: This retrospective, single-center study included 58 patients (21 females; median age 70.5 years) who underwent retrospectively ECG-gated cardiac dual-source photon-counting detector CT. Images were reconstructed in 10% steps throughout the R-R interval using a standard reconstruction (virtual monoenergetic images at 65 keV, slice thickness 0.4 mm) and an otherwise identical reconstruction that applied the motion-correction algorithm. Image quality of the coronary arteries and of 13 stents was assessed by two blinded, independent readers. The minimum number of cardiac %-phases required for diagnostic image quality was determined, and potential CTDIvol reduction was extrapolated based on a dedicated phantom experiment. RESULTS: Inter-reader agreement was substantial for coronary arteries (κ = 0.761) and moderate for stents (κ = 0.484). Motion-corrected images significantly improved the image quality of coronary arteries (p < 0.001) and stents (p < 0.05) across all phases, with the largest improvements in the RCA and in systole. The minimum number of %-phase reconstructions required to obtain diagnostic image quality was reduced from 1.3 ± 0.7 without to 1.0 ± 0.3 with motion correction. The estimated potential radiation dose reduction when applying motion correction was 8%, with a greater reduction (12%) at higher heart rates (≥ 70 bpm). CONCLUSION: A novel motion-correction algorithm improves the CT image quality of coronary arteries and stents, particularly in patients with higher heart rates. Reducing the minimum required number of %-phases for reconstruction may allow narrower ECG-pulsing and, hence, radiation dose optimization. KEY POINTS: Question Does a novel motion correction algorithm improve image quality of coronary arteries and stents, potentially enabling radiation dose reduction? Findings Motion correction significantly improves coronary artery and stent image quality in coronary CT angiography and may enable narrower ECG-pulsing windows, particularly at higher heart rates. Clinical relevance By preserving diagnostic image quality with fewer required cardiac reconstruction phases, the novel algorithm may facilitate radiation dose optimization.",
-      "journal": "Eur Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Zedler D",
-        "Demmert TT",
-        "Allmendinger T",
-        "Manka R",
-        "Mergen V",
-        "Flohr T",
-        "Eberhard M",
-        "Alkadhi H"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00330-026-13159-2",
-      "journal_tier": 1,
-      "impact": 4.7,
-      "section": "girisim",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226830",
-      "title": "Deep learning for infarct growth tracking using paired baseline and follow-up MRI.",
-      "abstract": "OBJECTIVES: Infarct growth between baseline and follow-up imaging may provide prognostic information and serve as a quantitative imaging endpoint after acute stroke treatment. However, conventional measurement requires lesion delineation at both time points, registration, and subtraction. We compared single- and dual-time-point deep learning approaches for infarct growth quantification on diffusion MRI. MATERIALS AND METHODS: Imaging data were obtained from three prospective multicenter trials. Models were trained on 118 paired cases and externally tested on 65 cases. Four nnU-Net strategies were evaluated: a single-time-point subtraction model and three dual-time-point models jointly processing baseline and follow-up diffusion-weighted imaging (DWI) and apparent diffusion coefficient (ADC) maps. Performance was compared with a published single-time-point infarct segmentation benchmark (SEALS) and expert inter-rater agreement using Dice similarity coefficient (DSC), volumetric agreement, and Spearman correlation. RESULTS: In external testing, two dual-time-point models achieved a median DSC of 0.54 (95% CI: 0.43-0.57), compared with 0.29 (0.24-0.34) for the single-time-point subtraction model (p < 0.001). The hierarchical dual-time-point model showed lower bias and narrower 95% limits of agreement than subtraction (mean difference, 0.5 mL [-37.4 to 38.5] vs -22.8 mL [-90.1 to 44.5]) and lower mean absolute error (11.3 vs 23.3 mL). The same two dual-time-point models had higher growth DSC than SEALS (0.54 vs 0.44; p = 0.003), with growth DSC comparable in magnitude to expert inter-rater agreement (0.51). CONCLUSION: Dual-time-point deep learning improved infarct growth localization and volumetric agreement compared with segment-then-subtract. Paired-input analysis provides an automated, standardized approach for longitudinal infarct measurement in multicenter stroke imaging. KEY POINTS: Question Conventional infarct growth measurement requires segmentation at two time points, registration, and subtraction, which can introduce error when quantifying interval tissue injury. Findings Dual-time-point deep learning improved infarct growth segmentation and reduced volumetric bias and absolute error compared with segment-then-subtract estimation in an external cohort. Clinical relevance Paired-input modeling provides an automated, standardized approach for longitudinal infarct assessment, supporting its use in multicenter stroke research.",
-      "journal": "Eur Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Talati IA",
-        "van Voorst H",
-        "Konduri PR",
-        "Canals P",
-        "Yu Y",
-        "Christensen S",
-        "Mlynash M",
-        "Yuen N",
-        "Krause C",
-        "Liu Y",
-        "Lansberg MG",
-        "Albers GW",
-        "Zaharchuk G",
-        "Heit JJ"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1007/s00330-026-13165-4",
-      "journal_tier": 1,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43224860",
-      "title": "Dosimetric characterization of Valencia surface applicators using HDR brachytherapy Flexisource 192Ir: Experimental and Monte Carlo validation.",
-      "abstract": "BACKGROUND: Valencia shielded surface applicators (Elekta AB, Stockholm, Sweden) are widely used for high-dose-rate (HDR) brachytherapy treatments of superficial skin lesions. Their clinical commissioning and reference dosimetric datasets were originally established using the microSelectron-HDR v2 (mHDR-v2) 1 9 2Ir source. Following the introduction of the Flexitron afterloader and Flexisource 1 9 2Ir model, legacy dosimetric datasets continue to be used in clinical practice despite the absence of comprehensive validation of source-model equivalence. PURPOSE: This study was conducted to perform an experimental and Monte Carlo evaluation of Valencia VH2 and VH3 applicators with the 1 9 2Ir Flexisource, to assess the equivalence with previously established mHDR-v2 reference data and to determine Correspondence Factors (CF) for the PTW SourceCheck 4π chamber. METHODS: Dose distributions and output factors (OFs) were calculated using two independent Monte Carlo radiation-transport codes (TOPAS/Geant4 and PenRed) with RECORDS-compliant reporting. Percentage depth-dose (PDD) curves, two-dimensional dose distributions, and OFs were experimentally verified using a small-volume ionization chamber and radiochromic film. CF values were determined for the PTW SourceCheck 4π and HDR1000Plus well chambers. Additional inter-institutional CF measurements were performed across three centers to assess reproducibility. Type-A and Type-B uncertainties, including geometric tolerances and physics-library contributions, were quantified following GUM principles. RESULTS: Monte Carlo simulations using both platforms agreed within 0.04% for air-kerma strength normalization and produced statistically indistinguishable OFs. Combined Monte Carlo OF values (k = 2) were 0.221 ± 0.002 (VH2) and 0.162 ± 0.002 (VH3). Experimental OF verification agreed with Monte Carlo predictions within 0.6%. Experimental PDD measurements showed good agreement with Monte Carlo results, with the largest difference being 3.0 percentage points for VH3 at 5 mm depth. Differences relative to mHDR-v2 reference datasets remained below 2% at all evaluated depths. With respect to the off-axis dose distribution, local gamma analysis (2%/2 mm, 15% threshold) yielded pass rates exceeding 97%. For the newly evaluated SourceCheck 4π chamber individual institutional CF values agreed with the consensus values within approximately 0.6% for both applicators. For the HDR-1000Plus chamber, differences between Flexisource and mHDR-v2 CF values were within 2%-3%. Sensitivity analysis indicated that manufacturing tolerances contribute at the percent level, whereas source-model geometry differences were negligible. CONCLUSIONS: Valencia applicator dosimetry with the Flexisource 1 9 2Ir source is equivalent to previously established mHDR-v2 datasets. The response is governed primarily by the applicator-filter assembly, making it largely insensitive to source-model differences. Multi-code Monte Carlo simulations, experimental measurements, and inter-institutional CF determinations show that existing Valencia commissioning parameters remain valid when transitioning from mHDR-v2 to Flexisource, provided standard verification procedures are performed. Nevertheless, users should consider adopting the updated consensus CF values and reference data presented in this work for future commissioning or dataset harmonization. The study also provides reference CF values for the PTW SourceCheck 4π well chamber, enabling practical verification of applicator output with this detector.",
-      "journal": "Med Phys",
+      "pmid": "43231610",
+      "title": "CT and MRI Evaluation of Eyelid Lesions.",
+      "abstract": "The eyelids cover the globe and are divided into upper and lower portions that open and close to protect the eye. They are composed of skin, appendages, muscle, fat, and fibrous connective tissue. Owing to the eyelids' complex composition, a wide spectrum of lesions may arise. Most eyelid tumors are benign, while a smaller proportion are malignant. Benign eyelid tumors include epidermoid cyst, dermoid cyst, pilomatricoma, and vascular lesions. Conversely, malignant tumors include basal cell carcinoma, squamous cell carcinoma, sebaceous gland carcinoma, and adnexal carcinomas, as well as melanoma and lymphoma. However, adnexal malignancies other than sebaceous carcinoma are relatively rare, and their imaging features are not well established. Nonneoplastic lesions include preseptal and postseptal cellulitis, Erdheim-Chester disease, and immunoglobulin G4-related disease. CT and MRI are infrequently used for primary diagnosis of eyelid lesions because most lesions are small and clinically assessed, resulting in a limited number of imaging reports. Moreover, as few eyelid tumors exhibit characteristic imaging features, imaging alone rarely permits definitive diagnosis. Instead, imaging is primarily used to evaluate disease extent and to guide staging and management, with the radiologist's role focused on identifying and reporting key findings relevant to patient care. In this review, the authors summarize the clinical and imaging characteristics of a broad spectrum of eyelid lesions to support clinical evaluation and management.",
+      "journal": "Radiographics",
       "date": "2027-01",
       "authors": [
-        "Alcaide J",
-        "Sanchez-Paños A",
-        "Niebla A",
-        "Lopez P",
-        "Rodriguez A",
-        "Cristian-Marín A",
-        "Pardo E",
-        "Navarro C",
-        "Jelvehgaran P",
-        "Niatsetski Y",
-        "Vijande J",
-        "Ballester F",
-        "Valdes-Cortez C",
-        "Lliso-Valverde F",
-        "Perez-Calatayud J"
+        "Kawaguchi M",
+        "Kato H",
+        "Omata S",
+        "Azuma S",
+        "Ando T",
+        "Noda Y",
+        "Elhelaly AE",
+        "Imai H",
+        "Matsuo M"
       ],
       "pubtypes": [
         "Journal Article",
-        "Validation Study"
+        "Review"
       ],
-      "doi": "10.1002/mp.70787",
-      "journal_tier": 2,
-      "impact": 3.8,
-      "section": "genel",
-      "score": 72.0,
+      "doi": "10.1148/rg.260025",
+      "journal_tier": 1,
+      "impact": 5.2,
+      "section": "toraks",
+      "score": 110.0,
       "score_parts": {
-        "journal": 60,
-        "pubtype": 12,
+        "journal": 100,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 1,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231609",
+      "title": "A Radiologist's Guide to Pediatric Stroke Classification: Arteriopathy, Cardioembolism, and Beyond.",
+      "abstract": "Comprehensive diagnosis of stroke in pediatric patients has historically been challenging due to a lack of classification systems that address pediatric-specific stroke etiopathogenesis. In recent years, the development and study of classification systems for pediatric arterial ischemic stroke (AIS), including the anatomic classification system known as Childhood AIS Standardized Classification and Diagnostic Evaluation (CASCADE), have resulted in improved pediatric stroke risk stratification and prognostic assessment. Interrater variability is moderate across the seven basic subtypes of AIS outlined in the CASCADE system, although it varies across subtypes. Imaging identification of underlying arteriopathy is a key task for the radiologist. Children with arteriopathic AIS have a fivefold higher risk of recurrent stroke than those with AIS and no arteriopathy. However, identification of arteriopathy may be difficult or even impossible in some cases. Multimodality imaging evaluation and serial imaging with clinical and laboratory correlation may be necessary for diagnosis. With emphasis on the arteriopathic subtypes of pediatric AIS, the authors of this article review recommended imaging modalities and protocol selection; clinical evaluation of children suspected of having AIS; and the features, strengths, and weaknesses of the CASCADE classification system. Numerous case illustrations using the CASCADE classification system are presented, including those for important pediatric stroke entities such as sickle cell disease, focal cerebral arteriopathy, and moyamoya arteriopathy. To optimize clinical care for children with AIS, radiologists should perform high-quality noninvasive vascular imaging, consider implementing CASCADE terminology in reporting, and include vessel wall MRI and digital subtraction angiography in selected cases. © The Author(s) 2026. Published by the Radiological Society of North America under a CC BY 4.0 license. Supplemental material is available for this article.",
+      "journal": "Radiographics",
+      "date": "2027-01",
+      "authors": [
+        "Little SB",
+        "Sarma A",
+        "Foust AM",
+        "Hayes LL",
+        "Brady D",
+        "Pruthi S",
+        "Philbrook B",
+        "Jordan LC"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1148/rg.260074",
+      "journal_tier": 1,
+      "impact": 5.2,
+      "section": "girisim",
+      "score": 110.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 1,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233288",
+      "title": "To 2026 AJR Manuscript Reviewers.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36056",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231612",
+      "title": "Evaluating the Return on Investment for AI Algorithms in Radiology: A Structured Life Cycle Framework.",
+      "abstract": "Artificial intelligence (AI) algorithms are increasingly being integrated into radiology practices; however, the methods used to evaluate the return on investment (ROI) of these algorithms remain inconsistent. The authors describe a structured life cycle framework for evaluating the clinical, operational, financial, and academic value of radiology AI algorithms. This framework emphasizes prospective definitions of objectives and key results and key performance indicators (KPIs), baseline workflow assessment, feasibility review, market analysis, algorithm readiness evaluation, postdeployment monitoring, and periodic reassessment. Although many components of the framework were developed within the context of internally developed AI algorithms, they are applicable to commercial AI solutions. The development team assesses the ROI of the described AI algorithm by comparing predefined success metrics with postdeployment performance, workflow impact, stakeholder feedback, and sustainability over time. A case study of an internally developed AI algorithm for total kidney and liver volume assessments illustrates how baseline workflow documentation, KPI tracking, and stakeholder feedback can be used to identify measurable improvements in workflow efficiency and processing delays. A structured approach to ROI evaluation enables radiology practices to move beyond technical performance alone and make more informed decisions about AI development, implementation, continued use, and decommissioning. ©RSNA, 2026.",
+      "journal": "Radiographics",
+      "date": "2027-01",
+      "authors": [
+        "Powell MA",
+        "Meyer HM",
+        "Cook CJ",
+        "Sheedy EN",
+        "Mensing-Diggs A",
+        "Edwards MT",
+        "Conte GM",
+        "Blezek DJ",
+        "Missert AD",
+        "Leiner T",
+        "Williamson EE",
+        "Collins JD",
+        "Korfiatis P",
+        "Kline TL"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1148/rg.260046",
+      "journal_tier": 1,
+      "impact": 5.2,
+      "section": "girisim",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231611",
+      "title": "2026 Panel Reviewers: A Note of Thanks.",
+      "abstract": "",
+      "journal": "Radiographics",
+      "date": "2027-01",
+      "authors": [
+        "Menias CC",
+        "Klein JS"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1148/rg.269014",
+      "journal_tier": 1,
+      "impact": 5.2,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231044",
+      "title": "What Does Cancer Prediction Actually Predict: Risk and Detection as Different Prediction Pathways.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Yankelevitz DF",
+        "Yip R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36018",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231043",
+      "title": "Ultralow-Dose CT for Radiologic Progression of Pulmonary Fibrosis: A Prospective Study Using Photon-Counting CT.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Pochepnia S",
+        "Watzka M",
+        "Kifjak D",
+        "Heidinger B",
+        "Milos RI",
+        "Korajac A",
+        "Song L",
+        "Mura R",
+        "Straub J",
+        "Kastrati K",
+        "Gysan MR",
+        "Gompelmann D",
+        "Prosch H"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36009",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "toraks",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231042",
+      "title": "Hypersensitivity Reactions to Iodinated, Gadolinium-Based, and Ultrasound Contrast Media in Children: A 10-Year Study at a Pediatric Tertiary Care Center.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Valencia VF",
+        "Kadribegic A",
+        "Callahan MJ"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36098",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "pediatri",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231041",
+      "title": "National Variation in CT Radiation Doses Across Scanner Models: Analysis in Over 1.5 Million Acquisitions.",
+      "abstract": "BACKGROUND: Dose benchmarking and pay-for-performance systems have applied uniform dose thresholds across facilities and scanners. However, a facility's dose performance may reflect not only local protocol decisions but also technologic capabilities of the underlying scanner fleet. OBJECTIVE: This study aimed to evaluate variation in CT dose across scanner models with attention to implications for dose benchmarking efforts. METHODS: This retrospective study used data obtained from the Imalogix radiology optimization platform, which contains dose and other information related to clinical CT examinations as submitted by participating facilities throughout the United States. The analysis included acquisitions corresponding with ten common examination categories and a prespecified patient size range for each such category for examinations performed in adult patients from January 1, 2025 through December 31, 2025. The median CTDIvol was determined for combinations of scanner model and examination category and compared with previously published 2025 achievable dose (AD; 50th percentile) national benchmarks. RESULTS: The analysis included 1,602,412 acquisitions from 917 distinct CT scanners, representing 33 scanner models and five manufacturers, from 539 facilities. For each examination category, the median CTDIvol qualitatively showed substantial variability within and across scanner models. The median CTDIvol was below the AD benchmark for all examination categories for four models, below the AD benchmark for all but one examination category for five models, above the AD benchmark for all examination categories for two models, and above the AD benchmark for all but one examination category for seven models. The ratio between the median CTDIvol and AD benchmark exceeded 1.20 for multiple examination categories for 10 models. This ratio ranged across scanner models for abdominopelvic examination categories from 0.42 to 1.47; for thoracic examination categories from 0.46 to 1.53; and for head-and-neck examination categories from 0.48 to 1.55. CONCLUSION: Individual scanner models consistently delivered doses below or above national benchmarks, highlighting the role of the specific scanner model in complementing local protocol determinations and other site-specific practices in shaping CT doses. CLINICAL IMPACT: Dose benchmarking frameworks that do not account for scanner-specific effects risk conflation of fundamental technologic limitations with deficiencies in practice quality.",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Montero IS",
+        "Griglock TM",
+        "Wells J",
+        "Supanich M",
+        "Milman R",
+        "Frush D",
+        "Samei E"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.35220",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "girisim",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231040",
+      "title": "[18F]Flurpiridaz for PET Myocardial Perfusion Imaging: Opportunities and Practical Considerations.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Pelletier-Galarneau M",
+        "Packard RRS"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36308",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "toraks",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231039",
+      "title": "When Good Doctors Get Sued: Malpractice, Shame, and Medicine's Culture of Blame.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Hecht EM",
+        "Hahn W",
+        "Mezrich JL"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.2214/AJR.26.36407",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233289",
+      "title": "January 2027: Grid Carbon Intensity, Artificial Intelligence-Generated Patient-Friendly Reports, Clear Cell Likelihood Score, and More.",
+      "abstract": "",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026-12-23",
+      "authors": [
+        "Rosenkrantz AB"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.2214/AJR.26.35065",
+      "journal_tier": 1,
+      "impact": 4.7,
+      "section": "yapayzeka",
+      "score": 75.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": -25,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43227483",
-      "title": "Beyond the AI algorithm: a snapshot review of the OpenAI-Mixpanel security incident and implications for clinical imaging systems.",
-      "abstract": "The OpenAI-Mixpanel security incident of 2025, which exposed user metadata such as names, locations, and identifiers via a third-party analytics vendor without breaching core artificial intelligence (AI) infrastructure, serves as a pivotal case study for clinical imaging systems increasingly reliant on cloud-hosted AI for digital x-ray, ultrasound, magnetic resonance imaging (MRI) reconstruction, computed tomography (CT) denoising, segmentation, and workflow triage. This snapshot review delineates the event's background, revealing how telemetry data disclosed usage patterns and deployment contexts despite OpenAI's public disclosure, and explores its implications for clinical imaging systems. Broader lessons underscore structural deficiencies in third-party risk management, where non-clinical vendors often lacking Health Insurance Portability and Accountability Act (HIPAA)/General Data Protection Regulation (GDPR) compliance undermine algorithmic safeguards through metadata weaponization. Targeted recommendations for stakeholders include enforcing data minimization via anonymised telemetry and prohibiting non-essential Protected Health Information (PHI) transmission; mandating full disclosure of metadata collection, storage, and sharing; incorporating binding service-level agreements (SLAs), data processing agreements, and incident response protocols; and conducting pre-deployment penetration testing, threat modelling, and vendor audits. In conclusion, as radiology deepens AI integration, security must evolve from model-centric robustness to ecosystem-wide governance, prioritizing transparent, accountable vendor chains to avert consequential data exposures and preserve imaging integrity amid rising cyber threats.",
+      "pmid": "43235040",
+      "title": "Applying Radiomics: No Evidence of Visually Hidden Information in a Controlled Experiment.",
+      "abstract": "Radiomics has been applied to identify hidden biological information from MRI. However, it remains uncertain whether these features genuinely represent underlying biological variation. This study examined whether certain radiomic features can identify information beyond visible intensity patterns by comparing visually homogeneous but biologically distinct tissues, fat and muscle, under controlled experimental conditions. Non-contrast T1-weighted breast MRI scans from 15 patients acquired with a standardized protocol were analyzed. Bilateral nested 3D spherical regions of interest (ROIs) of different sizes (6, 12, and 24 mm) were placed in homogeneous fat and pectoral muscle regions, yielding 180 ROIs. An external dataset of 15 additional patients provided 60 ROIs (12 mm). Absolute and relative discretization methods were applied before radiomic feature extraction. Four machine learning classifiers were trained using leave-one-patient-out cross-validation and evaluated across varying ROI sizes. Information gain and SHapley Additive exPlanations (SHAP) value analysis were used to assess feature importance and model behavior. Most of the investigated radiomic features showed weak-to-strong volume dependence. Training performance of GLCM/NGLDM features reached cross-validation AUCs of 0.983-1.000, but test AUCs dropped to 0.000-0.150 when tested on reversed ROI sizes. First-order histogram features showed a similar decline (test AUCs: 0.131-0.235). In contrast, conventional mean intensity (test AUCs: 0.983-1.000) and gray-level emphasis features (e.g., GLRLM-HGRE) reflecting global intensity differences retained stable performance across ROI-size reversals (test AUCs: 1.000). Similar trends were observed in the external dataset. Relative discretization markedly increased volume dependence in GLCM and first-order histogram features (e.g., GLCM-Homogeneity |r|: 0.027 → 0.67) and reduced the performance of gray-level emphasis features (train/test AUCs: 0.781-0.994/0.013-0.323). In this experimental setting, the examined radiomic features did not uncover additional distinctive information beyond visible intensity patterns. Predictive performance was substantially affected by ROI volume and discretization method. These findings highlight the risk of claiming direct associations between biological properties and radiomic features without testing radiomics first in controlled, interpretable settings before clinical application.",
+      "journal": "NMR Biomed",
+      "date": "2027-02",
+      "authors": [
+        "Lafci O",
+        "Janíčková I",
+        "Clauser P",
+        "Baltzer PAT"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/nbm.70476",
+      "journal_tier": 2,
+      "impact": 2.7,
+      "section": "meme",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43235025",
+      "title": "Chest computed tomography imaging practices for people with cystic fibrosis: insights from radiologists, radiographers and pulmonologists.",
+      "abstract": "OBJECTIVES: CT dose optimisation in cystic fibrosis requires a multifaceted approach, with specialist inputs from a variety of clinical disciplines. We aimed to survey cystic fibrosis centres to gain to highlight chest CT imaging practices for people with cystic fibrosis currently used in everyday practice, including protocols, indications, dose-optimisation techniques and strategies, surveillance intervals, concerns regarding radiation exposure, alternative imaging and CT scoring systems. MATERIALS AND METHODS: The survey was developed by a core multidisciplinary team from the European Cystic Fibrosis Society Clinical Trials Network. It included 86 questions tailored to radiologists, pulmonologists and radiographer groups. It covered six domains related to the current imaging practices of people with cystic fibrosis. RESULTS: 54 respondents of various disciplines from cystic fibrosis centres across 11 European countries. 83% of radiologists and radiographers preferred using low-dose CT protocols in people with cystic fibrosis, with 60% having a specific CT protocol. There was no clear consensus on the interval for surveillance imaging or on methods of CT protocol optimisation, with varied approaches in the design of low-dose CT protocols. Both radiologists and pulmonologists expressed concern regarding radiation exposure and believed that patients shared these concerns. Most radiologists were confident in the evaluation of imaging findings on chest CT in people with cystic fibrosis and considered current disease severity scoring systems unnecessary in routine clinical practice. CONCLUSION: This study highlights the variability in imaging practices across disciplines and locations, emphasising the need for collaboration to optimise and harmonise CT protocols while balancing this against radiation exposure. KEY POINTS: Question How consistently are chest CT protocols, dose-optimisation strategies and surveillance intervals applied for people with cystic fibrosis across European centres, and where does practice vary? Findings People with cystic fibrosis undergo repeated chest CT from childhood, yet protocols, dose-reduction strategies and surveillance intervals for low-dose imaging remain unstandardised across European centres. Critical Relevance statement This multidisciplinary European survey documents wide variation in chest CT protocols, dose optimisation and surveillance for cystic fibrosis, making the case for harmonised, evidence-based imaging standards that reduce cumulative radiation exposure while ensuring consistent and high-quality care.",
+      "journal": "Insights Imaging",
+      "date": "2026-12-23",
+      "authors": [
+        "Waldron MG",
+        "Hill K",
+        "Moore N",
+        "Granata C",
+        "Ernst C",
+        "Fayon M",
+        "Ciet P",
+        "Plant B",
+        "Tiddens H",
+        "Sermet-Gaudelus I",
+        "Maher MM"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13244-026-02454-7",
+      "journal_tier": 2,
+      "impact": 4.1,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234798",
+      "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
+      "abstract": "Alzheimer's disease (AD) involves not only amyloid-β and tau pathology but also early neuroinflammatory remodeling. However, noninvasive methods for assessing cell type-associated microstructural alterations in vivo remain limited. Here, we developed a time-dependent diffusion-weighted MR spectroscopy (dMRS) framework combined with a biophysically informed machine learning to estimate metabolite-specific cellular morphologic features, including effective soma radius and branch fraction. The framework was evaluated in 3×Tg-AD mice and controls at 6 months (n = 36) and 18 months (n = 12). Imaging-derived metrics were compared with immunohistochemical measures in mice (n = 10). Conventional metabolite concentrations showed limited group differences, whereas choline-probed glial-associated microstructural metrics revealed consistent AD-related alterations. In mice, increased glial branch fraction (p < 0.001) was detected in AD mice at 6 months, indicating early glial remodeling. Histological validation showed that choline-derived glial metrics correlated with GFAP-based astrocytic morphology (p = 0.01), while NAA-derived neuronal metrics correlated with MAP 2-based neuronal branching (p = 0.02). Moreover, glial effective soma radius (p = 0.03) and branch fraction (p = 0.007) were associated with Aβ burden in mice. The proposed framework can provide biologically interpretable, metabolite-specific measures of cellular microstructure in vivo. The results highlight glial remodeling as an early biomarker of AD-related neuroinflammatory pathology and support dMRS as a noninvasive tool for investigating disease mechanisms via cell type-associated imaging.",
+      "journal": "NMR Biomed",
+      "date": "2027-02",
+      "authors": [
+        "Zhou K",
+        "Cai C",
+        "Zhao L",
+        "Zhang H",
+        "Wang M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/nbm.70475",
+      "journal_tier": 2,
+      "impact": 2.7,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234696",
+      "title": "Interpretable CT-Based Habitat Imaging for Preoperative Prediction of Perineural Invasion and Prognostic Stratification in Gastric Cancer.",
+      "abstract": "RATIONALE AND OBJECTIVES: Perineural invasion (PNI) is a key prognostic factor in gastric cancer, yet accurate preoperative noninvasive prediction remains challenging. This study aimed to develop and validate an interpretable CT-based habitat model integrating clinical variables for individualized preoperative prediction of PNI and assessment of its prognostic value. MATERIALS AND METHODS: A total of 800 patients with gastric cancer undergoing radical resection were retrospectively included. Of these, 598 patients from Center 1 were randomly assigned to a training (n = 419) and an internal validation (n = 179) cohorts at a 7:3 ratio, while 202 patients from Center 2 served as an external validation cohort. Univariate and multivariate logistic regression analyses were used to identify independent clinical predictors of PNI and construct a clinical model. Tumor habitats were delineated using a K-means clustering algorithm, followed by extraction of habitat-based imaging features. Multiple models integrating clinical and habitat features were subsequently developed for individualized risk prediction. Kaplan-Meier analysis was performed to evaluate disease-free survival (DFS) across risk groups. RESULTS: The prevalence of PNI in the training cohort was 55.37%. CT-detected T stage (cT; odds ratio [OR] = 4.167, P < 0.001) and N stage (cN; OR = 2.077, P < 0.001) were identified as independent predictors. Among all models, the combined Model 3 integrating clinical factors and Habitat-3 features achieved the best performance, with AUCs of 0.950, 0.949, and 0.939 in the training, internal validation, and external validation cohorts, respectively. SHAP analysis indicated that habitat-derived features contributed most strongly to PNI prediction, exceeding conventional clinical variables. The nomogram based on Model 3 enabled individualized PNI risk estimation, and survival analysis further demonstrated effective DFS stratification. CONCLUSION: Model 3 provides accurate and robust preoperative prediction of PNI in gastric cancer with good generalizability and stability, offering a valuable imaging-based tool for risk stratification and clinical decision-making.",
+      "journal": "Acad Radiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Gong W",
+        "Fang X",
+        "Hu C",
+        "Wang W",
+        "Wu S",
+        "Mao G",
+        "Wang L",
+        "Wang J",
+        "Ao W"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.acra.2026.12.012",
+      "journal_tier": 2,
+      "impact": 3.8,
+      "section": "abdomen",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234612",
+      "title": "Does Tumor Vascularity Matter? Perfusion Response to Radiation Therapy in Hypervascular and Hypovascular Spinal Metastases on Dynamic Contrast-Enhanced MRI.",
+      "abstract": "BACKGROUND: Dynamic contrast-enhanced (DCE) perfusion MRI characterizes changes in plasma volume (Vp ) between hyper- and hypovascular spinal metastases after radiation therapy (RT). Shifts in time intensity curve (TIC) patterns provide insight into treatment response versus non-response. PURPOSE: To investigate whether (1) the percent change in Vp post-RT is different for spinal lesions based on baseline vascular status; (2) shifts in TIC are associated with treatment response. MATERIALS AND METHODS: Retrospective study of 79 treatment-naïve spinal metastasis in 53 patients who underwent DCE-MRI pre- and post-RT between 2019-2024. Lesions were classified by (1) baseline vascularity (primary histology); and (2) treatment response (based on ΔVp ). Vp was estimated using an extended Tofts dual-input two-compartment model; contrast uptake was measured over time to generate TICs, enabling tissue perfusion pattern assessment. Mann-Whitney U tests compared the percentage change of Vp between the groups after RT (p<0.05). RESULTS: Vascularity-based analysis evaluated 42 patients (mean age, 64 ± 11 [SD]; 32 males). Mean Vp decreased by [-53.85%] vs [-55.99%] (p=0.66), and max Vp decreased by [-45.44%] vs. [-35.49%] (p=0.56) in the hypervascular and hypovascular groups, respectively. Response-based analysis evaluated 53 patients (mean age, 65 ± 11 [SD]; 34 males). Both groups had a type D (metastatic) pattern pre-RT. Post-RT, responders shifted to a type E (benign) pattern, and non-responders to a type C (nonspecific) pattern. CONCLUSION: DCE-MRI demonstrates similar reductions in Vp within both hypervascular and hypovascular spinal metastases groups, indicating a uniform successful response to RT. TIC pattern changes serve as a reliable, noninvasive biomarker of treatment efficacy.",
+      "journal": "AJNR Am J Neuroradiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Arthur M",
+        "Peck KK",
+        "Yildirim O",
+        "Starc M",
+        "Lis E",
+        "Yamada Y",
+        "Holodny A",
+        "Saha A",
+        "Karimi S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.3174/ajnr.A9773",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "meme",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234611",
+      "title": "Quantitative Neurofluid Imaging of Patients with Cognitive Dysfunction Associated with Autoimmune Neuroinflammatory Disorders.",
+      "abstract": "We investigated whether advanced diffusion MRI methods may provide diagnostic measures and pathophysiological insights into hypothesized neurofluid and brain microstructural abnormalities in patients with autoimmune neuroinflammatory conditions. We scanned three patients with chronic cognitive dysfunction associated with sarcoidosis, Sjogren's disease, and seronegative autoimmune encephalitis along with six reference volunteers on a high-gradient 3T MRI system using pulse sequences that measure velocity in the parenchymal and interstitial spaces, fluid restriction and exchange, and diffusion-time dependent microstructural properties. Abnormal restriction in focal right parietal lobe areas were visually observed in the patient with sarcoidosis. Box plots and probability density function maps showed region-specific shifts in neurofluid flow distributions relative to both matched and pooled controls in the patients with sarcoidosis and seronegative autoimmune encephalitis. We compared patients to pooled controls with Crawford and Howell t-tests (a conservative approach influenced by between-control heterogeneity) and patients to age-, sex-, and education-matched controls with Welch t-tests (a liberal approach influenced by the large number of voxels that are not independent in each region), adjusting all with the Benjamini-Hochberg false discovery rate. At p < 0.05, 1/108 Crawford and Howell t-tests and 97/108 (90%) Welch t-tests were statistically significant. Our findings together suggest potential valuable in further investigating neurofluid and microstructure abnormalities as biomarkers and mechanistic correlates in autoimmune neuroinflammatory disorders. Larger studies are warranted to determine whether disease-specific neurofluid signatures can be identified and validated for use in disease assessment and treatment monitoring.",
+      "journal": "AJNR Am J Neuroradiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Guenette JP",
+        "Zhu A",
+        "Abad N",
+        "Chakwizira A",
+        "Jansen IH",
+        "Milshteyn E",
+        "Chiou JG",
+        "Westin CF",
+        "Madore B",
+        "Bhattacharyya S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.3174/ajnr.A9775",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234610",
+      "title": "Ganglionic Eminence Anomalies And Novel Genotypes Underpinning Fetal MRI Phenotypes: A Case Series.",
+      "abstract": "Primary structural abnormalities of the fetal ganglionic eminence (GE) remain rare and poorly characterized neuroimaging findings that often signal severe disruptions in brain development. This study characterizes the prenatal MR imaging phenotypes and underlying molecular genetic substrates in two centers cohort of 6 fetuses with significant GE anomalies, including cavitation and enlargement. The cohort demonstrated a consistent segregation of neuroimaging morphology according to the functional pathway of the affected genes. Bilateral symmetric GE cavitation was identified in 4 fetuses with pathogenic biallelic variants in genes governing membrane architecture (ATAD3A), mitochondrial translation (RMND1), valine catabolism (HIBCH), and thiamine pyrophosphate transport (SLC25A19), consistently co-occurring with microcephaly and variable degrees of pontocerebellar hypoplasia. In contrast, bilateral GE enlargement was observed in 2 fetuses harboring a de novo activating variant in CCND2 or a hemizygous variant in ARX, which are involved in cell-cycle regulation and tangential neuronal migration, respectively; these cases manifested with preserved or increased head circumference and cortical dysgenesis. These observations support a preliminary, hypothesis-generating developmental convergence framework wherein disparate genetic disorders funnel into two primary neuroimaging signatures: a metabolic and mitochondrial stress cascade resulting in GE cavitation, and an altered cellular dynamics pathway producing GE enlargement. Identifying fetal GE anomalies on neuroimaging warrants comprehensive prenatal genetic testing, including exome or genome sequencing, to improve diagnostic precision and perinatal counseling.",
+      "journal": "AJNR Am J Neuroradiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Nguyen TH",
+        "La HC",
+        "Righini A",
+        "La HC"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.3174/ajnr.A9774",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234080",
+      "title": "Neural Correlates of Social Interaction in Gaming Disorder and Methamphetamine Use Disorder: An fNIRS Hyperscanning Study.",
+      "abstract": "BACKGROUND: The neural correlates of social interaction in behavioral and substance addictions remain poorly understood. This study compared brain activity and neural connectivity during cooperation and competition across cohorts with gaming disorder (GD), methamphetamine use disorder (MA), and healthy controls (HC). METHODS: A total of 180 male participants (60 per cohort) completed dyadic cooperation and competition tasks during functional near-infrared spectroscopy hyperscanning. Regional activation, intra-brain functional connectivity (FC), and inter-brain synchrony were assessed in the prefrontal cortex and temporoparietal junction (TPJ). Neural comparisons used false discovery rate (FDR) correction, with dyad-clustered CR2 inference for FC. RESULTS: The MA group showed significantly more wins and higher scores than the GD and HC groups in the competition task, whereas no group differences emerged in cooperation. Primary ANCOVAs showed no group differences in regional activation. Exploratory analyses using heteroscedasticity-consistent standard errors (HC3) suggested lower medial prefrontal cortex (mPFC) activation in MA during cooperation. The GD group also showed greater mPFC-TPJ functional connectivity than the HC group. During competition, MA dyads exhibited greater left ventrolateral prefrontal inter-brain synchrony than GD and HC dyads. Exploratory analyses also identified associations between neural measures and clinical characteristics within cohorts. CONCLUSION: These findings highlight group-related patterns of cortical activation, intra-brain connectivity, and inter-brain synchrony during social interaction. They provide complementary perspectives on individual and interpersonal neural processes during cooperation and competition across the GD, MA, and HC cohorts.",
+      "journal": "Neuroimage",
+      "date": "2026-12-23",
+      "authors": [
+        "Wang Z",
+        "Liu L",
+        "Huang C",
+        "Shan H",
+        "Wang Y",
+        "Chen Y",
+        "Li S",
+        "Chen T",
+        "Su H",
+        "Jiang H",
+        "Du J",
+        "Wang G",
+        "Zhao M",
+        "Zhong N"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122413",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234079",
+      "title": "Attention gates reward modulation of short-term ocular dominance plasticity.",
+      "abstract": "Reward is a powerful modulator of learning and neural plasticity, yet whether it modulates short-term ocular dominance plasticity in adults and through what mechanism remains unknown. Here, combining behavioral experiments, functional magnetic resonance imaging (fMRI), and transcranial magnetic stimulation, we investigated whether reward enhances the short-term monocular deprivation effect and whether this enhancement reflects direct modulation of visual plasticity or operates through attentional control. We found that reward enhanced ocular dominance plasticity only when it remained task-relevant, whereas dissociating reward from the ongoing task abolished this effect. fMRI revealed reward-related activation in both the ventromedial prefrontal cortex and frontal eye field. Importantly, cTBS of either region abolished the reward-induced enhancement of ocular dominance plasticity, providing causal evidence that both reward-related and attentional control systems are required for this effect. Together, these findings demonstrate that reward influences visual plasticity indirectly through attentional control rather than through direct modulation. They identify attention as a gateway through which motivational signals shape adult visual plasticity and suggesting a potential framework for combining motivational and attentional strategies to enhance visual rehabilitation.",
+      "journal": "Neuroimage",
+      "date": "2026-12-23",
+      "authors": [
+        "Song F",
+        "Feng G",
+        "Li M",
+        "Lin S",
+        "Hao B",
+        "Li N",
+        "Bao M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122415",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234078",
+      "title": "Timing matters: MRI-based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease.",
+      "abstract": "The pace of human brain development during early life is tightly regulated, and deviations in maturational timing may contribute to neurodevelopmental outcomes. When deviations from normative development first become detectable, and whether this timing varies across perinatal conditions, remains unclear. Here, we quantify maturational timing using the brain age gap (BAG): the difference between MRI-predicted brain age and chronological age across the fetal-neonatal continuum. We develop a deep learning framework using multi-center normative MRI (n=1056) and apply it to cohorts with preterm birth and congenital heart disease (CHD). Structural MRI-based and segmentation-derived cortical morphology models were used to assess representation effects and cross-center generalisability. In preterm neonates imaged at term-equivalent age, BAG became progressively more negative with increasing prematurity. In CHD no significant BAG differences were detected between fetuses with CHD and their corresponding controls, whereas neonates with CHD exhibited significantly lower BAG relative to controls, with more pronounced deviations in postoperative scans, consistent with a postnatal and perioperative delay. Spatial analyses linked larger BAG to white matter alterations, with focal involvement of deep frontal and peri-Rolandic regions in prematurity and perioperative shifts in neonatal CHD. Our findings demonstrate condition- and developmental stage-specific patterns of BAG alterations in two common conditions affecting millions of infants worldwide, and support BAG as a potential marker of developmental timing, while highlighting the need for improved cross-center generalisability for clinical translation.",
+      "journal": "Neuroimage",
+      "date": "2026-12-23",
+      "authors": [
+        "Kaandorp M",
+        "Payette K",
+        "Speckert A",
+        "Steger C",
+        "Ji H",
+        "Ull HA",
+        "Tuura R",
+        "Hagmann C",
+        "Knirsch W",
+        "Latal B",
+        "Ren JY",
+        "Dong SZ",
+        "Kim HG",
+        "Jakab A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122416",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234052",
+      "title": "Region-specific dose-rate differences associated with radiation-induced optic neuropathy after pencil-beam scanning proton therapy.",
+      "abstract": "BACKGROUND AND PURPOSE: Radiation-induced optic neuropathy (RION) is a rare but severe complication after radiotherapy involving the anterior visual pathway. We explored whether delivery-derived dose-rate metrics differed between patients with and without RION after pencil-beam scanning proton therapy (PBS-PT). MATERIALS AND METHODS: A total of 183 adults were screened; 50 met the eligibility criteria, including six with RION. One delivered-fraction logfile per patient was analysed. Spot dose and dose-averaged linear energy transfer (LETd) were recalculated voxel-wise and combined with the delivery timeline. Spot-level and temporally bunched metrics were evaluated across predefined optic pathway regions. Group differences were assessed using two-sided Mann-Whitney U tests. Median quantile regression provided effect estimates with rank-based 95% confidence intervals (CI). RESULTS: Dose-normalized average dose-rate was higher in RION-positive patients across the four reported optic-pathway regions. In the region comprising both optic nerves and chiasm, the median dose-normalized average dose-rate was 624.8 s⁻1 [interquartile range (IQR) 618.8-665.5] in RION-positive patients and 598.0 s⁻1 [556.8-630.8] in RION-negative patients; the estimated median difference was 26.5 s⁻1 (95% CI, 10.0-93.2; p = 0.038). In the cumulative bilateral optic-nerve region extending 3 cm anteriorly from the chiasm, the corresponding medians were 624.8 s⁻1 [IQR 618.0-665.5] and 593.5 s⁻1 [552.3-617.0], with an estimated median difference of 30.0 s⁻1 (95% CI, 16.5-113.6; p = 0.010). Nominal dose and variable RBE-weighted dose did not show nominally significant group differences. CONCLUSION: Dose-normalized average dose-rate emerged as a potentially relevant delivery-derived metric associated with RION status. Independent validation in larger, preferably multi-institutional cohorts is required.",
+      "journal": "Radiother Oncol",
+      "date": "2026-12-23",
+      "authors": [
+        "Pisciotta P",
+        "van der Weide HL",
+        "Marmitt GG",
+        "Cannavó D",
+        "Wagenaar D",
+        "Bregman A",
+        "Schuit E",
+        "Knopf A",
+        "Meijers A",
+        "Both S"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.radonc.2026.111922",
+      "journal_tier": 2,
+      "impact": 4.9,
+      "section": "abdomen",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234051",
+      "title": "The road not taken: willingness to accept proton therapy and the toxicity reduction demanded by head and neck cancer patients - a prospective study.",
+      "abstract": "BACKGROUND AND PURPOSE: Model-based selection offers proton therapy (PT) to head and neck cancer (HNC) patients whose predicted complication risk falls by more than a predefined threshold. In Switzerland this means referral to one national center, with travel and lodging unreimbursed. We asked how many would accept referral, what toxicity reduction they would demand, and whether either changes after treatment. MATERIALS AND METHODS: Patients completed the same six-item questionnaire before and four months after radiotherapy. One item asked whether they would accept PT in principle. Five items presented one toxicity each with the average risk expected after photon radiotherapy (grade ≥2 and ≥3 dysphagia, xerostomia and their composite, identical for every patient), and asked how much lower it would have to be to accept PT. The required reduction in normal tissue complication probability (ΔNTCP) was that risk minus the risk still accepted. RESULTS: Of 97 patients, 55 (56.7%, 95% CI 46.8-66.1) would accept referral in principle, before any size of benefit was stated. The demanded reduction was large: for grade ≥2 dysphagia, presented as 30%, the median was a fall to an acceptable NTCP of 5% (ΔNTCP 25%) in order to accept PT instead of photon radiotherapy. At the ΔNTCP thresholds currently used for selection, only 20-34% considered the benefit sufficient. In the 66 patients who completed both questionnaires, the demand did not change (all p = 1.00) and was reproducible (ρ 0.50-0.63); ten revised their willingness, independently of the toxicity experienced. CONCLUSIONS: Most patients would accept PT, but the toxicity reduction they demand exceeds the selection thresholds and did not change after treatment. Acceptance rested on travel costs and the burden of daily travel to a distant center, not on the toxicity experienced, so our prespecified weighting of pre-treatment preferences was not supported.",
+      "journal": "Radiother Oncol",
+      "date": "2026-12-23",
+      "authors": [
+        "Elicin O",
+        "Heimgartner SJ",
+        "Bachtiary B",
+        "Wantz A",
+        "Mackeprang PH",
+        "Schanne DH"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.radonc.2026.111924",
+      "journal_tier": 2,
+      "impact": 4.9,
+      "section": "genel",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233714",
+      "title": "Development and Validation of a CT-Based Likelihood Score (C-SFALS) for Differentiating Small (≤ 4 cm) Exophytic Fat-Poor Angiomyolipoma from Clear Cell Renal Cell Carcinoma.",
+      "abstract": "PURPOSE: To develop and validate a CT-based small fat-poor angiomyolipoma (fpAML) likelihood score (C-SFALS) for differentiating small (≤4 cm) exophytic fpAML from clear cell renal cell carcinoma (ccRCC), among tumors with a measurable extrarenal angle. MATERIALS AND METHODS: This retrospective study enrolled 118 patients with pathologically confirmed small (≤4 cm) exophytic fpAML or ccRCC from two centers, divided into a training set (n = 55, fpAML 20, ccRCC 35) and an external test set (n = 63, fpAML 21, ccRCC 42); overall, fpAML accounted for 41 of 118 patients (34.7%). Firth penalized logistic regression was used to identify independent predictors and construct the C-SFALS (range, 0-3). Model performance was assessed by AUC and validated in the external test set. RESULTS: The C-SFALS comprised three predictors: internal-to-external circle area ratio (IECR) ≤ 0.5 (OR = 10.77, 95% CI: 1.97-58.79, P = 0.006), smaller extrarenal angle ≤ 90° (OR = 8.22, 95% CI: 1.09-61.97, P = 0.041), and female sex (OR = 14.17, 95% CI: 2.49-80.64, P = 0.003). The odds of fpAML increased with each 1-point increase in score (OR = 12.21, P < 0.001). The C-SFALS achieved an AUC of 0.931 (95% CI: 0.864-0.978) in the training set and 0.935 (95% CI: 0.879-0.977) in the external test set. At the optimal cut-off of ≥2 points, sensitivity and specificity were 80.0% and 91.4% in the training set, and 76.2% and 95.2% in the external test set, respectively. In subgroup analysis, the AUC was consistently higher for tumors >2 cm than for tumors ≤2 cm in both the training (0.948 vs. 0.875) and external test (0.980 vs. 0.828) sets. CONCLUSION: The C-SFALS demonstrated good discriminatory performance for differentiating small exophytic fpAML from ccRCC among tumors with a measurable extrarenal angle, and may help inform the decision between surgery and biopsy followed by surveillance.",
       "journal": "Eur J Radiol",
       "date": "2026-12-19",
       "authors": [
-        "Piersson AD",
-        "Obijuru M",
-        "van Laar CD",
-        "Kukoyi O",
-        "Nkwocha AK"
+        "Liu Y",
+        "Zhu W",
+        "Wang J",
+        "Li J",
+        "Hao T",
+        "Lu Y",
+        "Yan X",
+        "Xiang Y",
+        "Chen L",
+        "Shen W"
       ],
       "pubtypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
-      "doi": "10.1016/j.ejrad.2026.113401",
+      "doi": "10.1016/j.ejrad.2026.113403",
       "journal_tier": 2,
       "impact": 3.2,
-      "section": "yapayzeka",
-      "score": 70.0,
+      "section": "girisim",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": 10,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233522",
+      "title": "A reference-state conductivity sensitivity framework for magneto-acousto-electrical tomography with electrode detection.",
+      "abstract": "Magneto-acousto-electrical tomography (MAET) combines ultrasonic excitation with &#xD;electrical conductivity contrast. We propose a model that predicts how conductivity changes inside a &#xD;target affect the voltage measured between electrodes. We evaluate voltage prediction and image &#xD;reconstruction at different conductivity contrasts. &#xD;Approach. Using electrical reciprocity, we derive a first-order sensitivity model that includes the &#xD;electric field at the reference conductivity and the field generated by ultrasound-driven motion in a &#xD;static magnetic field. Independent finite element method (FEM) perturbation calculations are used to &#xD;test the model and the reference electric-field contribution. We assess voltage errors, including &#xD;amplitude differences, and point responses at nine positions. Reconstructions use ten scan angles in &#xD;two limited sectors. Two-inclusion simulations compare reconstruction methods and evaluate eight &#xD;conductivity configurations at five noise levels, with 50 realizations per configuration and level. &#xD;Agar-phantom images provide a qualitative demonstration of localization. &#xD;Main results. In the two-inclusion model, sensitivities calculated by integration over the FEM domain &#xD;agreed with independent FEM finite-difference estimates to within 0.069% for the tested conductivity &#xD;changes of up to 5% at 0° and 130°. For a 1% change, omitting the reference electric-field term &#xD;increased the difference to 41.08% at 0° and approximately 3.71% at 130°. The unnormalized &#xD;prediction error grew approximately with the square of the conductivity change (log-log slopes of &#xD;1.981-2.020). Voltage errors increased at larger contrasts. For two 0.50 S m⁻¹ inclusions in a 0.20 S &#xD;m⁻¹ background, reconstructed regional means were 0.3962 and 0.3924 S m⁻¹. Point-response widths &#xD;depended on direction and position. Repeated noise trials quantified changes from noise-free &#xD;reconstructions. &#xD;Significance. The tests assess local sensitivity accuracy, voltage prediction at larger contrasts and &#xD;quantitative conductivity recovery separately. The model also provides a basis for updating the &#xD;reference conductivity during reconstruction.",
+      "journal": "Phys Med Biol",
+      "date": "2026-12-23",
+      "authors": [
+        "Chen Y",
+        "Li Y",
+        "Yang J",
+        "Ren W",
+        "Liu J",
+        "Xia H",
+        "Liu G"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1088/1361-6560/aed2f9",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "genel",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233519",
+      "title": "Morphometric comparison of in vitro dendritic development in immature hippocampal neurons surviving carbon ion and x-ray irradiation.",
+      "abstract": "Objective&#xD;&#xD;This work explores the comparative effects of carbon ion and X-ray (photon) irradiation of immature hippocampal neurons on their morphological development through analysis of primary mouse hippocampal neurons.&#xD;&#xD;Approach&#xD;&#xD;Neurons were collected from 16-day-old mouse embryos, cultured, irradiated, and then fixed and imaged at various time points throughout their 3-week maturation period using immunofluorescence microscopy. DAPI, which stains the nucleus, and cytoskeleton markers such as MAP2 were used to visualize neuronal dendrites. Drebrin was used to tag the dendritic spines, enabling the use of morphometric algorithms to quantify the extent and branching complexity of the dendritic arbor.&#xD;&#xD;Main Results&#xD;&#xD;Cohorts of neurons that were irradiated with 225 kVp X-rays to doses of 0.5 Gy and 1 Gy and survived to maturity developed significantly shorter and less branched dendrites than the unirradiated controls. Similar trends were observed in cohorts irradiated with 290 MeV/u carbon ions to the same doses, but the relative effects and their dose dependence were significantly less pronounced.&#xD;&#xD;Significance&#xD;&#xD;While whole brain radiotherapy (WBRT) methods are effective at controlling brain tumor growth, the damage they deal to normal brain tissue often exacerbates cognitive decline in patients (iatrogenic brain injury, IBI). Hippocampal avoidance (HA-WBRT) planning and proton or ion beam therapies have reduced IBI in both palliative and pediatric patients, but the mechanistic basis of the difference in cognitive outcomes is still unclear. This work offers a novel comparison of the developmental impacts of low- and high-LET radiations on immature neurons, whose abundance in pediatric brains may be an important consideration in understanding these outcomes.",
+      "journal": "Phys Med Biol",
+      "date": "2026-12-23",
+      "authors": [
+        "Andersen G",
+        "Sajo E",
+        "Held K",
+        "Guthier R",
+        "Shirao T",
+        "Yoshida Y",
+        "Takahashi A",
+        "Paganetti H",
+        "Schuemann J",
+        "Puspitasari Kokko A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1088/1361-6560/aed2f7",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233517",
+      "title": "Missing modality aware gross tumor volume segmentation framework with integrated uncertainty prediction for brain radiation therapy planning.",
+      "abstract": "Objective To automatically segment brain gross tumor volume (GTV) from multi-parametric MRI (mpMRI) with missing modalities.&#xD;ApproachThe proposed framework initially uses a mpMRI classifier trained to identify the type of MRI sequences passed as inputs out of three possible classes, namely T1-weighted post-contrast (T1c), T2-weighted (T2w), and T2 Fluid Attenuated Inversion Recovery (T2F). Each classified input is then directed towards its respective modality-specific nested vision transformer encoder in the segmentation model. The extracted features from each encoder are sequentially processed through an intra-modality convolutional decoder leveraging evidential classification to produce independent modality-specific segmentation and uncertainty maps while sharing weights across modalities to encourage consistent predictions. The predicted uncertainty maps are later used as part of an inter-modality convolutional decoder to fuse the encoded features from all modalities and produce a multi-modal segmentation and uncertainty accounting for the meaningful contribution from each MRI sequence. The framework was evaluated for different combinations of missing MRI sequences on both internal and external test sets of pediatric patients with brain tumors located in the posterior fossa.&#xD;Main results The proposed framework achieved a mean dice similarity coefficient (DSC) score of 0.883±0.033 across the internal test set when all three MRI sequences were used as input. When the T1c MRI was missing, performance remained comparable at 0.882±0.028, which demonstrates the robustness of the proposed model to the most clinically relevant missing-modality scenario. Comparisons to existing missing-modality aware segmentation models showed significantly higher average DSC scores across scenarios on both the internal and external tests, and better generalization to unseen data.&#xD;Significance By eliminating the need for manual MRI sequence identification and maintaining performance under incomplete sets of input sequences, the proposed approach enables streamlined segmentation in real-world clinical scenarios, particularly for pediatric patients, who are more likely to have one or more sequences unavailable.",
+      "journal": "Phys Med Biol",
+      "date": "2026-12-23",
+      "authors": [
+        "Mekki L",
+        "Wan B",
+        "Ladra M",
+        "Fitzgerald TJ",
+        "Michalski J",
+        "Acharya S",
+        "Lee J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1088/1361-6560/aed2f6",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231353",
+      "title": "Noninvasive differentiation between intrapancreatic ectopic spleen and pancreatic neuroendocrine tumors using superparamagnetic iron oxide-enhanced MRI.",
+      "abstract": "OBJECTIVE: To evaluate superparamagnetic iron oxide (SPIO)-enhanced MRI for differentiating pancreatic neuroendocrine tumors (NETs) from intrapancreatic ectopic spleen (IPES) and compare its performance with other imaging modalities. MATERIALS AND METHODS: This retrospective study included 25 pancreatic lesions in 24 patients (11 NETs, 14 IPES). All lesions underwent SPIO-enhanced and gadolinium-enhanced MRI; subsets underwent CT (n = 23), Ga-68 DOTA-NOC PET/CT (n = 14), quantitative PET SUV analysis (n = 12), and HDRBC-SPECT (n = 4). Two radiologists independently assigned five-point Likert scores and measured lesion-to-spleen signal-intensity ratios on pre- and post-SPIO T2-weighted and diffusion-weighted imaging (DWI). Diagnostic performance was assessed using ROC analysis. RESULTS: SPIO-enhanced MRI demonstrated the most consistent diagnostic performance within this cohort. The averaged SPIO-MRI Likert score yielded an AUC of 0.91 (95% CI, 0.75-1.00), with 81.8% sensitivity and 92.9% specificity. Post-SPIO T2-HASTE lesion-to-spleen ratios yielded an AUC of 0.81 (95% CI, 0.61-0.96), with 81.8% sensitivity and 85.7% specificity; corresponding DWI ratios yielded an AUC of 0.84 (95% CI, 0.65-0.97), with 90.0% sensitivity and 64.3% specificity. ECCM-MRI yielded an AUC of 0.73. Secondary descriptive analyses yielded AUCs of 0.65 for CT, 0.70 for PET/CT, and 0.67 for HDRBC-SPECT. CONCLUSION: SPIO-enhanced MRI accurately differentiated NETs from IPES and demonstrated the most consistent diagnostic performance within this cohort, supporting its potential role as a confirmatory technique when IPES is suspected. KEY POINTS: Question Can superparamagnetic iron oxide (SPIO)-enhanced MRI improve the noninvasive differentiation of intrapancreatic ectopic spleen from pancreatic neuroendocrine tumors compared with conventional imaging modalities? Findings SPIO-enhanced MRI demonstrated the most consistent qualitative and quantitative diagnostic performance within this cohort, with a numerically higher AUC than ECCM-MRI in the prespecified comparison. Critical relevance statement SPIO-enhanced MRI may improve diagnostic confidence for differentiating intrapancreatic ectopic spleen from pancreatic neuroendocrine tumors and could reduce unnecessary biopsy or pancreatic surgery, although prospective multicenter validation is required before routine clinical implementation.",
+      "journal": "Insights Imaging",
+      "date": "2026-12-23",
+      "authors": [
+        "Sorgo P",
+        "Summer P",
+        "Poetter-Lang S",
+        "Sbeghen PM",
+        "Muin D",
+        "Schwarz-Nemec U",
+        "Yitik A",
+        "Weber M",
+        "Hodge JC",
+        "Schindl M",
+        "Ba-Ssalamah A",
+        "Bastati N",
+        "Attenberger U"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13244-026-02470-7",
+      "journal_tier": 2,
+      "impact": 4.1,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43230898",
+      "title": "From 3D Time-Of-Flight Angiography to Accelerated 4D Arterial Spin Labeling Angiography: A Fast Few-Shot Transfer Learning Approach.",
+      "abstract": "PURPOSE: To develop a data-efficient deep learning framework for rapid reconstruction of highly accelerated 4D arterial spin labeling (ASL) magnetic resonance angiography (MRA) with robust generalization using extremely limited acquired data, addressing the challenges of prolonged acquisition and reconstruction time. METHODS: A simulation-driven, few-shot transfer learning approach was adopted by leveraging publicly available 3D time-of-flight (TOF)-MRA data to generate realistic multi-coil complex-valued pseudo-ASL k-space datasets for large-scale pre-training. A 3D unrolled reconstruction network was trained on this simulated data using a histogram-weighted loss and subsequently extended to 4D using lightweight temporal fusion modules. Fine-tuning was performed using only two experimentally acquired 4D ASL-MRA datasets. The method was evaluated on retrospectively and prospectively undersampled Cartesian 4D ASL-MRA data acquired at 3T and compared with compressed sensing (CS) and locally low-rank (LLR) reconstructions. RESULTS: The proposed method achieved superior reconstruction quality compared with CS and LLR, with improved vessel depiction, particularly in distal branches, and enhanced temporal fidelity. Quantitative evaluation demonstrated higher vessel-masked peak signal-to-noise ratio and structural similarity index measure, along with increased error entropy, indicating reduced noise and structured artifacts. The initial pre-trained model already outperformed conventional methods, while 4D fine-tuning further improved performance. Robust reconstruction was demonstrated in prospectively undersampled data and multi-slab acquisitions, enabling large-coverage, time-resolved angiography within clinically feasible scan times (4-6 min). CONCLUSIONS: Simulation-driven pre-training combined with few-shot fine-tuning enables accurate and rapid reconstruction of highly accelerated 4D ASL-MRA in data-limited settings. The proposed framework provides a practical pathway toward clinically feasible, non-contrast dynamic cerebrovascular imaging.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Li H",
+        "Dragonu I",
+        "Jezzard P",
+        "Okell TW",
+        "Chiew M"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70730",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "yapayzeka",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43230852",
+      "title": "Embedding-Based Similarity Scoring for MRI Image Quality Assessment Using Self-Supervised Contrastive Learning.",
+      "abstract": "PURPOSE: Motion artifacts remain a major source of image degradation in MRI and can compromise diagnostic quality. In clinical environments with high workload or limited expertise, poor image quality may be detected only after acquisition, often requiring repeated scans that increase cost and patient discomfort. Manual quality assessment is time-consuming and difficult to scale. We propose an automated framework for MRI image quality assessment using self-supervised contrastive learning. METHODS: A SimCLR-based contrastive learning is proposed to explicitly learn latent representations that separate motion-free and motion-corrupted images. Image quality is defined as a continuous score by comparing latent embeddings to embeddings from a set of high-quality reference scans using cosine similarity. Training was performed on 6144 abdominal Dixon MRI scans from the UK Biobank. In-domain performance was evaluated on simulated artifacts, and out-of-domain generalization was tested on prospective motion patterns, including respiratory motion in abdominal scans and rigid head motion in brain scans, where observer-based quality scores across multiple sequences were available. RESULTS: The proposed similarity-based quality score (SimScore) showed consistent sensitivity to increasing artifact severity and strong agreement with expert quality ratings on out-of-domain brain MRI data. CONCLUSION: Self-supervised contrastive learning provides motion-aware representations enabling similarity-based MRI quality assessment that generalizes across anatomical regions and imaging sequences.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Ecker V",
+        "Hönes D",
+        "Gatidis S",
+        "Yang B",
+        "Küstner T"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70728",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43230831",
+      "title": "7 Tesla 16-Channel Array for Simultaneous Head and Cervical Spinal Cord Imaging.",
+      "abstract": "PURPOSE: To design and evaluate a 7 T 16-channel transceiver array for simultaneous brain and cervical spinal cord imaging in an 8-channel transmit system. METHODS: The proposed array comprises 14 rectangular loop elements and 2 butterfly elements. Eight loops form a superior row for brain coverage, while six loops form an inferior row for cervical spinal cord coverage, with a 22.5° angular offset between rows. Adjacent loops are decoupled via geometric overlap. Two orthogonal butterfly elements are positioned on the dome. Electromagnetic simulations were performed to evaluate signal-to-noise ratio (SNR), with ultimate intrinsic SNR (uiSNR) used as a performance reference. Phantom experiments were conducted to quantitatively compare SNR and parallel imaging performance against a commercial 7 T 8Tx/32Rx Nova coil. In vivo imaging was performed to assess feasibility. RESULTS: The proposed array provided B1 + coverage of both the brain and cervical spinal cord without subject repositioning. The SNR-to-uiSNR in simulation and experimental comparison with the commercial 7 T Nova 32-channel array showed comparable SNR in central brain. However, reduced SNR was observed in intermediate and peripheral areas relative to the Nova coil. These results indicate that increasing the number of coil elements may be necessary to further improve SNR and parallel imaging performance across the extended field of view. CONCLUSION: The proposed 16-channel transceiver array is a feasible solution for sufficient B1 + for simultaneous brain and cervical spinal cord; however, to achieve the optimal SNR, more coil elements are required, as indicated by the SNR to uiSNR ratio.",
+      "journal": "Magn Reson Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Zhang B",
+        "Lowrance D",
+        "Giannakopoulos II",
+        "Lattanzi R",
+        "Henning A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/mrm.70731",
+      "journal_tier": 2,
+      "impact": 3.0,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -375,554 +1036,321 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43228684",
-      "title": "Humanities and Ethics in Radiology.",
-      "abstract": "Radiology has expanded what physicians can see, yet the person behind the image can remain distant. This article explores how literature, history, and philosophy help radiologists maintain perspective. Literature cultivates attention to patients' stories. History places innovation and disappointment in perspective, fostering humility and resilience. Ethics and philosophy help radiologists navigate competing obligations and uncertainty. These disciplines become increasingly important as artificial intelligence raises concerns about automation bias, overdiagnosis, and the distinction between improved detection and meaningful patient benefit. The humanities help radiologists practice more intentionally, seeing not simply more, but more completely.",
-      "journal": "Acad Radiol",
-      "date": "2026-12-22",
+      "pmid": "43233576",
+      "title": "Multimodal AI for Alzheimer's disease diagnosis: From methods to clinical translation.",
+      "abstract": "Alzheimer's disease (AD) represents one of the most prevalent and progressive neurodegenerative disorders affecting the elderly worldwide. Early diagnosis of AD is clinically imperative to facilitate timely interventions. However, traditional single-modal imaging analysis often fails to capture comprehensive pathological features due to incomplete structural information. To address this limitation, multimodal fusion techniques have been employed to assist in AD detection and classification by integrating Magnetic Resonance Imaging (MRI), Positron Emission Tomography (PET), and clinical cognitive data. Nevertheless, acquiring complete multimodal data in clinical practice is often hindered by high costs and missing modalities. This survey reviews the multimodal diagnostic methodologies developed over the past six years. In addition to categorizing the four principal technical streams, this review further delineates the evolutionary trajectory of model architectures and elucidates the strategic transition in fusion mechanisms from shallow feature concatenation toward deep cross-modal semantic alignment. Specifically, the analysis focuses on distinct architectures: Convolutional Neural Network (CNN)-based hybrid models, Transformer-based attention mechanisms, Graph Neural Network (GNN)-based topological learning, and generative frameworks for addressing missing modalities. Multimodal AI systems are also discussed in terms of their potential to support scalable, accessible, and interpretable digital health pathways for early AD detection.",
+      "journal": "Comput Med Imaging Graph",
+      "date": "2026-12-03",
       "authors": [
-        "Dave P",
-        "Guerin J",
-        "Sheedy S",
-        "Magudia K"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.acra.2026.11.039",
-      "journal_tier": 2,
-      "impact": 3.8,
-      "section": "yapayzeka",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228310",
-      "title": "Link between loneliness and reward anticipation and consumption: Examining event-related potential responses to social and monetary incentive delay tasks.",
-      "abstract": "Previous studies have suggested that loneliness is related to the reward system. However, the relationship between loneliness and reward anticipation and consumption remains unclear. The present study examined this link by analyzing event-related potential (ERP) responses to social incentive delay (SID) and monetary incentive delay (MID) tasks in two groups of 33 individuals: one with high levels of loneliness (HL; 19 female participants, mean age ± standard deviation (SD): 20.18 ± 1.98 years) and one with low levels of loneliness (LL; 20 female participants, mean age ± SD: 19.97 ± 1.55 years). During reward anticipation, multivariate pattern analysis (MVPA) revealed that loneliness was associated with heightened anticipation of rewards in both the SID and MID tasks. During reward consumption, conventional ERP analysis showed that HL participants had significantly lower reward positivity amplitudes than LL participants under the reward condition, after controlling for depression, anxiety, and sex. Furthermore, MVPA revealed that loneliness was associated with decreased reward consumption in both the SID and MID tasks. These results extend existing theories about the relationship between loneliness and the reward system and point to potential approaches for developing treatments to alleviate loneliness based on reward processing.",
-      "journal": "Neuroimage",
-      "date": "2026-12-22",
-      "authors": [
-        "Guo R",
-        "Hu X",
-        "Wang H",
-        "Wang J",
-        "Wu C",
-        "Mao R",
-        "Cui S",
-        "Long C"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122408",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228309",
-      "title": "Neural Correlates of Syntactic Processing Across Language, Mathematics, and Programming.",
-      "abstract": "Syntactic structure is a defining feature of language, mathematics, and computer programming, yet it remains unclear whether processing these rule-governed systems relies on domain-specific circuits or similar neural mechanisms. To address this question, we manipulated syntactic structure across all three domains and examined whether syntactic processing engages similar neurocognitive processes. Participants completed a syntactic-violation task in which well-formed sequences and corresponding structurally incorrect sequences within each domain were presented using rapid serial visual presentation; participants judged grammatical acceptability while electroencephalography (EEG) was recorded. Event-related potentials (ERPs) were time-locked to the critical element. Across all three domains, syntactic violations elicited a robust late positive deflection relative to well-formed controls. While sharing a similar time course with the P600 component classically associated with syntactic reanalysis and integration difficulty in language, these late positivity exhibited distinct, domain-specific scalp distributions. Multivariate pattern analyses reliably decoded violation-related neural activity within each domain. Cross-classification analyses demonstrated that neural patterns trained to distinguish violations in language generalized to mathematics and programming. These results demonstrate that syntactic processing across domains draws upon overlapping neural representation while retaining domain-unique features.",
-      "journal": "Neuroimage",
-      "date": "2026-12-22",
-      "authors": [
-        "Zheng Q",
-        "Looi CK",
-        "Lin D",
-        "Yue Q",
-        "Yang W",
-        "Tong X"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122410",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228308",
-      "title": "Methodological challenges in estimating directed functional connectivity from electrophysiological signals: a simulation study.",
-      "abstract": "OBJECTIVE: Functional connectivity analyzes the synchronization among brain areas, with directionality assessing which areas drive interactions. Estimating directionality is challenging due to the heterogeneity of existing methods and variability in signal patterns and signal-to-noise ratio (SNR) across channels, present in surface and intracranial electroencephalography. The objective of this study was to systematically assess the impact of SNR variability and signal patterns on directed connectivity estimation. APPROACH: Several in-silico models were used to generate interictal-like signals in bivariate and multivariate network configurations, with ground-truth directionality imposed through an asymmetric matrix and fixed propagation delays. This framework was systematically varied with respect to SNR and signal patterns. A variety of directed-connectivity metrics were evaluated against the ground-truth. The impact of controlled SNR degradation was further assessed in interictal SEEG recordings from 10 patients containing interictal epileptiform discharges. MAIN RESULTS: SNR asymmetry can bias several commonly used measures of directed connectivity, resulting in directionality being driven purely by SNR and, in some cases, reversing the true directionality. These biases depended on both methods and signal patterns and were also observed in multivariate configurations and SEEG recordings after SNR degradation. Overall, metrics based on phase consistency or cross-correlation delays were more resilient to SNR variations. SIGNIFICANCE: This work characterizes SNR and signal-pattern biases in the estimation of directed connectivity across simulated and SEEG data. Our results could help select the most suitable methods or combinations of methods to facilitate a more accurate interpretation of estimated directionality.",
-      "journal": "Neuroimage",
-      "date": "2026-12-22",
-      "authors": [
-        "Ali S",
-        "Benquet P",
-        "Woodman M",
-        "Wendling F",
-        "Roehri N",
-        "Bartolomei F",
-        "Lagarde S",
-        "Bénar CG"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122409",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228307",
-      "title": "Regional cortical amyloid relates to cortically assigned white-matter microstructure and blood-brain barrier leakage across the Alzheimer's disease spectrum.",
-      "abstract": "PURPOSE: Diffusion MRI and dynamic contrast-enhanced (DCE) MRI provide indirect measures of the tissue environment surrounding extracellular pathways. We examined their spatial relationships with cortical amyloid and differences by biological amyloid status. METHODS: The retained cohort comprised 96 participants, of whom 75 were biologically classified (36 Aβ+ and 39 Aβ-). Regional analyses related cortical PET to cortically assigned white matter within participants, with age- and sex-adjusted rank regression and spatial-rotation sensitivities. Tract-endpoint analyses complemented this approach. DCE outcomes comprised concentration-space Ktrans, enhancement-derived Ki and noise-corrected leakage fraction vL. RESULTS: Global diffusion and DCE summaries did not differ by Aβ status after correction. Regional amyloid-ICVF correspondence was weaker in Aβ+ participants (β = -1.107, q = 0.003; n = 37), although spatial specificity of this contrast was uncertain (p_spin = 0.090). Tract endpoint-to-core gradients decreased with global PET burden. Regional amyloid-Ktrans,p95 correspondence was more inverse in Aβ+ participants (β = -1.059, q = 0.0016; n = 41), with support from spatial rotations and a sensitivity omitting CI-based voxel exclusion. Greater CDR-SB was associated with higher vL (adjusted ρ = 0.387, q = 0.046; n = 53), whereas Ki,p95 showed a nominal association that did not survive correction. CONCLUSION: Cortical amyloid shows distinct regional relationships with white-matter microstructure and blood-brain barrier leakage that are not captured by global tissue averages. These findings highlight the complementary information provided by diffusion and DCE MRI across the Alzheimer's disease spectrum.",
-      "journal": "Neuroimage",
-      "date": "2026-12-22",
-      "authors": [
-        "Öchsner M",
-        "Toth H",
-        "Schirge PM",
-        "Gkelmpesi I",
-        "Pihale-Haug M",
-        "Biele J",
-        "Taute M",
-        "Rutt S",
-        "Kurz C",
-        "Zeinaki M",
-        "Brendel M",
-        "Keeser D",
-        "Stoecklein S",
-        "Dietrich O",
-        "Perneczky R",
-        "Rauchmann BS"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122396",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228135",
-      "title": "Transarterial Periarticular Embolization (TAPE) of the Hip for Symptomatic Osteoarthritis Using an Individualized Embolic-Agent Selection Protocol: A Single-Center Retrospective Cohort Study.",
-      "abstract": "PURPOSE: To test the hypothesis that hip transarterial periarticular embolization (TAPE) using an individualized embolic-agent protocol is technically feasible, safe, and followed by clinically relevant improvement in pain and function in patients with symptomatic hip osteoarthritis (OA) who are poor candidates for, or wish to postpone, total hip arthroplasty (THA). MATERIALS AND METHODS: In this retrospective study, 54 hips underwent TAPE with 100-300 μm microspheres, imipenem/cilastatin, or both, selected by allergy history and collateral anatomy. After exclusion of one hip treated outside this protocol, one treated for osseous metastasis, and two treated for pain after previous hip arthroplasty, 50 hips with OA were analyzed. Outcomes were obtained by standardized telephone interview (visual analog scale [VAS], Western Ontario and McMaster Universities Osteoarthritis Index [WOMAC], satisfaction, analgesic use, THA). Adverse events were graded with the Society of Interventional Radiology (SIR) classification. RESULTS: Technical success was achieved in 46/50 procedures (92.0%). Follow-up data were available for 29/50 patients (58.0%). Among patients with data, mean VAS decreased from 7.4 to 4.1 at 6 months (n = 27; mean reduction 3.3, 95% CI 1.9-4.7) and mean WOMAC from 73.5 to 42.2 (n = 27). WOMAC improved ≥50% in 13/27 (48.1%), satisfaction was reported by 13/28 (46.4%), and 11/29 (37.9%) had undergone or were scheduled for THA. Three adverse events (SIR grade 1-2) occurred in 50 procedures (6.0%); no grade ≥3 adverse events were recorded. CONCLUSION: TAPE of the hip using this individualized protocol was technically feasible with a favorable observed safety profile in a real-world population.",
-      "journal": "J Vasc Interv Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Belabbas HN",
-        "Puls R",
-        "Laukaitis P",
-        "Shamseldin M"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.jvir.2026.109252",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228054",
-      "title": "Carbon footprint and institutional financial impact of ultra-hypofractionated breast radiotherapy: a life-cycle assessment and micro-costing analysis.",
-      "abstract": "BACKGROUND AND PURPOSE: Ultra-hypofractionated whole-breast radiotherapy (UHFRT) is clinically non-inferior to longer schedules, but its combined environmental and financial performance is unquantified. We compared UHFRT with conventionally fractionated radiotherapy (CFRT) using a verified carbon footprint, primary patient-transport data and activity-based micro-costing. MATERIALS AND METHODS: All 320 breast radiotherapy courses delivered at a Taiwanese tertiary centre in 2025 were analysed (CFRT, 15-33 fractions, n = 253; UHFRT, 5 fractions, n = 67). The primary outcome was per-course emissions including patient transport, based on an ISO 14067:2018 life-cycle assessment with third-party verification and travel data for every course; capital goods were estimated in a sensitivity analysis. Secondary outcomes were institutional cost, throughput-adjusted surplus and emissions projected to 2050. RESULTS: Including patient transport, per-course emissions were 47.6 kg CO2e for UHFRT, compared with 89.8 kg for moderate hypofractionation without boost (15-16 fractions; 47.0% lower) and 117.6 kg for all CFRT (59.5% lower). Including capital goods, UHFRT remained 61%-63% lower than all CFRT. Institutional cost was €978 versus €1,317 per course (25.8% lower), so UHFRT both avoided emissions and saved money. Under Taiwan's net-zero electricity pathway, the per-course difference including transport and capital goods narrows from 124.6 to 87.9 kg CO2e by 2050. CONCLUSIONS: UHFRT reduces both emissions and cost per course, whichever boundary is used. Because Taiwan's National Health Insurance reimburses per fraction, a per-course tariff would remove the main barrier to wider adoption without additional spending.",
-      "journal": "Radiother Oncol",
-      "date": "2026-12-22",
-      "authors": [
-        "Chuang EY",
-        "Tien HJ",
-        "Hsieh CH"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.radonc.2026.111919",
-      "journal_tier": 2,
-      "impact": 4.9,
-      "section": "meme",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228053",
-      "title": "Evaluation of markerless spine position monitoring using gantry-mounted kV imaging on a C-arm linear accelerator.",
-      "abstract": "BACKGROUND AND PURPOSE: Markerless spine position monitoring on standard C-arm linear accelerators remains limited in clinical practice. This study evaluated a preclinical markerless monitoring approach based on 2D template matching using gantry-mounted kV imaging. MATERIALS AND METHODS: Performance was assessed offline using kV images acquired during MV beam delivery from a commercial thorax phantom, anthropomorphic 3D-printed lumbar (simulating patient sizes of 25-45 cm) and thoracic (with and without arms) spine phantoms, and from 20 spine SBRT patients. Imaging parameters (80-120 kVp, 5-15 mAs), geometric accuracy (under static, off-isocenter, and dynamic conditions), template characteristics (CT slice thickness; CT versus CBCT), and monitored structures (full vertebra versus vertebral body) were evaluated. Metrics included confidence score (normalized cross-correlation), detection success rate, and 2D positional offset. RESULTS: Optimized imaging parameters ranged from 80 kVp/5 mAs to 120 kVp/10 mAs. Mean localization error was ≤0.2 mm in the isoplane. Templates based on 3 mm CT slices reduced confidence scores (e.g., from 0.75 to 0.59) and detection robustness compared with 0.5-1 mm slices. In patient data (6,955 images), detection success rates were 98.0% (full vertebra) and 97.3% (vertebral body), with mean confidence scores of 0.72 and 0.70, respectively. Patient positioning deviations >1 mm and >2 mm occurred in approximately 30% and 3.6% of frames, respectively. CONCLUSIONS: The proposed method enables robust markerless spine monitoring using standard gantry-mounted kV imaging, with performance dependent on template quality and projection geometry. Limited sensitivity to out-of-plane motion highlights the value of future 3D monitoring strategies.",
-      "journal": "Radiother Oncol",
-      "date": "2026-12-22",
-      "authors": [
-        "Hazelaar C",
-        "Macek K",
-        "Zhu L",
-        "Fonseca GP",
-        "Kroes S",
-        "Öllers M",
-        "Walczak M",
-        "Ahmedov D",
-        "Kryston L",
-        "van Elmpt W"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.radonc.2026.111921",
-      "journal_tier": 2,
-      "impact": 4.9,
-      "section": "toraks",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227590",
-      "title": "Surface-guided 3D liver tumor tracking for respiratory motion management using SLOT-Net.",
-      "abstract": "Objective Because the correlation between sparse external markers and internal anatomical movement is inconsistent and varies both within and across patients, managing respiratory motion using a limited number of surface points or areas during abdominal radiotherapy is challenging. This study aims to better characterize internal tumor movement by utilizing the entire anterior external body surface. &#xD;Approach 4D-MRI with eight phases of 157 patients with liver tumors was included. The dataset provides paired external-surface and internal-anatomy and tumor motion. External surfaces extracted from 4D-MRI were used as surrogates for clinical optical surface images. A Surface-guided Liver tumOr Tracking Network (SLOT-Net) was developed to predict tumor masks (and centroids) from respiratory-phase surface. Candidate patient-specific inputs, including various end-exhalation (EE) reference anatomical prior masks and surface-deformation-derived features, were incorporated and systematically evaluated. Centroid heatmap served as an auxiliary output in the dual-head U-Net. Surface significance was investigated through both physical correlation analysis and network-derived maps. An uncertainty-aware extension incorporating aleatoric uncertainty estimation was developed to provide case-wise confidence scores. &#xD;Main results SLOT-Net accurately predicted liver tumor motion (centroid error 1.54 ± 1.29 mm, Dice score 0.86 ± 0.11, HD95 2.90 ± 1.05 mm). Among conditioning inputs, Jacobian determinant and EE diaphragm masks showed the greatest improvements. Larger respiratory motion amplitudes correlated with increased localization errors. While the abdominal center surface and lateral body provide the most informative data for predicting motion, these patterns exhibit substantial inter-patient variability. Furthermore, the model yields aleatoric uncertainty estimates, where higher uncertainty linearly correlates with reduced centroid accuracy (R2=0.48). &#xD;Significance 3D liver tumor locations can be accurately predicted using a SLOT-Net applied to the entire anterior patient surface. Patient-adaptive attention mechanisms identify and prioritize clinically relevant surface regions. Integrated uncertainty estimation quantifies predictive confidence, motivating safe clinical translation. Future work must validate the model under continuous real-time motion.",
-      "journal": "Phys Med Biol",
-      "date": "2026-12-22",
-      "authors": [
-        "Fu X",
-        "Liu H",
-        "Feng M",
-        "Chen W",
-        "Hotca AE",
-        "Anwar M",
-        "Scholey JE",
-        "Dong H",
-        "Sakaamini A",
-        "Yang W",
-        "Sheng K"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1088/1361-6560/aed27d",
-      "journal_tier": 2,
-      "impact": 3.3,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227488",
-      "title": "Quantitative Gadoxetic Acid-Enhanced MRI markers and Indocyanine Green Clearance: A Three-Level Meta-Analysis of Four Technology Layers.",
-      "abstract": "PURPOSE: To compare the strength of correlation between four categories of quantitative gadoxetic acid-enhanced MRI markers (signal intensity ratios [SIR], T1 relaxometry, function-volume composites [FVC], and pharmacokinetic [PK] parameters) and indocyanine green (ICG) clearance, and to examine whether study-level cirrhosis burden modifies these associations. METHODS: PubMed, Embase, Cochrane Library, and Web of Science were searched through April 2026 for studies correlating quantitative gadoxetic acid-enhanced MRI markers with ICG-R15, ICG-PDR, or ICG-Krem. A three-level random-effects meta-analysis accounted for multiple markers reported from the same cohort, with study-level cirrhosis proportion and technology layer examined as moderators (PROSPERO: CRD420261376928). RESULTS: Twenty-eight studies (2,931 patients, 77 markers) were included. All four technology layers showed moderate-to-strong negative correlations with ICG clearance (r = - 0.557 to - 0.618), with overlapping confidence intervals and no statistically significant difference among categories (QM = 1.48, p = 0.687). The relative ranking of the layers varied with cirrhosis burden and was not stable in sensitivity analyses restricted to ICG-R15 studies. PK parameters had the highest heterogeneity (τ2 = 0.171) and limited independent replication. CONCLUSIONS: All four technology layers showed moderate correlations with ICG clearance, with no statistically significant difference among categories and no consistent gain with increasing technical complexity. Gadoxetic acid-enhanced MRI may complement ICG clearance for regional liver function assessment.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-19",
-      "authors": [
-        "Nie D",
-        "Shi Y",
-        "Yao H",
-        "Niu H",
-        "Wang B"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113396",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227487",
-      "title": "Diagnostic CT features of ectopic pregnancy with emphasis on differentiation from the corpus luteum cyst.",
-      "abstract": "",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-14",
-      "authors": [
-        "Kido A",
-        "Himoto Y",
-        "Kawabe H",
-        "Kawata K",
-        "Tsuritani S",
-        "Kato H",
-        "Moribata Y",
-        "Kasahara S",
-        "Daido S",
-        "Abo H",
-        "Naruto N",
-        "Niiyama T",
-        "Doai M",
-        "Noguchi K"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113383",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227485",
-      "title": "Temporal muscle thickness and rectus femoris thickness as imaging biomarkers of function and skeletal muscle mass in adults: a systematic review and meta-analysis.",
-      "abstract": "PURPOSE: To quantify the association of temporal muscle thickness (TMT) on head computed tomography (CT) or magnetic resonance imaging (MRI), and of ultrasound rectus femoris thickness (RFT), with function and skeletal muscle mass in adults. METHODS: MEDLINE, Embase, Web of Science and Scopus were searched from inception to 3 December 2026 without language restrictions, using function, prognosis and sarcopenia terms (PROSPERO CRD420261501637). Correlations were pooled with random-effects models (restricted maximum likelihood, Hartung-Knapp-Sidik-Jonkman); adjusted odds ratios (OR) per millimetre of TMT were pooled separately. Certainty was rated with GRADE. RESULTS: One hundred and fifteen observational studies (21,386 participants) were included; 100 were meta-analysed. The pooled adjusted OR per millimetre of TMT for unfavourable functional outcome was not significant (8 studies; OR 0.65; 95% confidence interval [CI] 0.41-1.04). Unadjusted correlations were: TMT with global functional outcome (11 studies; r = 0.30; 95% CI 0.21-0.39), handgrip strength (r = 0.53; 0.32-0.70) and muscle mass (r = 0.37; 0.24-0.49); RFT with functional indicators (43 studies; r = 0.40; 0.33-0.46) and muscle mass (27 studies; r = 0.44; 0.39-0.50). Heterogeneity was substantial. In the only large study measuring both muscles, they correlated weakly (r = 0.25). Certainty was low for RFT and muscle mass and very low otherwise. CONCLUSION: TMT and RFT correlate moderately with function and muscle mass, but the adjusted association of TMT with outcome was not significant and the two measures are not interchangeable. Neither should currently be used for individual diagnosis or prognosis.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-19",
-      "authors": [
-        "Costa Gomes GG",
-        "Mauro Witzel Machado LA",
-        "Archiza B",
-        "de Almeida Mestriner TL",
-        "da Silva GP",
-        "Ferreira ADS",
-        "Lovato Pagnano RC",
-        "Manoel LS",
-        "Teixeira Mota LA",
-        "Cimatti B",
-        "Gíglio CA",
-        "Cordeiro Abi Rached TL",
-        "Gomes OA",
-        "Suaid CA",
-        "Verri ED"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113402",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226874",
-      "title": "Role of contrast-enhanced ultrasound with time-intensity curve analysis for differentiating synovial pathotypes of rheumatoid arthritis.",
-      "abstract": "OBJECTIVE: To evaluate the value of contrast-enhanced ultrasound (CEUS) combined with time-intensity curve (TIC) analysis in differentiating the synovial pathological subtypes of rheumatoid arthritis (RA). MATERIALS AND METHODS: A total of 134 patients with RA were included. All patients underwent grayscale ultrasound, power Doppler ultrasound (PDUS), and CEUS before synovial biopsy, with immunohistochemical results serving as the gold standard. (1) Ultrasonic characteristics of subtypes were analyzed, proposing four TIC curve types. (2) The correlation between ultrasonic features and clinical parameters was analyzed. (3) Three diagnostic models were constructed, and their pairwise discrimination abilities were evaluated: Item 1: Clinical parameters (erythrocyte sedimentation rate (ESR), matrix metalloproteinase-3 [MMP3]) + PDUS; Item 2: Item 1 + CEUS (enhancement range and degree); Item 3: Item 2 + TIC (curve type, maximum gradient (MGrad), peak intensity [PI]). The receiver operating characteristic (ROC) curve was used to compare the discrimination abilities of each model. RESULTS: Synovial pathotypes were pauci-immune in 32 (23.9%), diffuse-myeloid in 41 (30.6%), and lympho-myeloid in 61 (45.5%). The TIC curves of the pauci-immune were Type I and II, those of the diffuse-myeloid were Type II and III, and those of the lympho-myeloid were Type III and IV. Pro-inflammatory factors in the lympho-myeloid and diffuse-myeloid were positively correlated with ultrasonic parameters (r = 0.31-0.46). The model with TIC parameters showed the highest discrimination ability (AUC = 0.828-0.963). CONCLUSION: TIC analysis is of significant value in distinguishing synovial pathotypes of RA. The combination of clinical parameters, PDUS, CEUS, and TIC parameters can significantly enhance the ability to differentiate synovial pathotypes. KEY POINTS: Question Power Doppler ultrasound inadequately distinguishes rheumatoid arthritis synovial subtypes, especially diffuse-myeloid from pauci-immune, indicating the need for better non-invasive differentiation methods. Findings Distinct synovial pathotypes exhibit characteristic contrast-enhanced ultrasound time-intensity curve patterns, and their integration with clinical and ultrasonographic parameters significantly optimizes subtype differentiation. Critical relevance statement Combining clinical data, power Doppler ultrasound, contrast-enhanced ultrasound, and time-intensity curves significantly improves synovial pathotype classification accuracy, thereby aiding treatment stratification.",
-      "journal": "Insights Imaging",
-      "date": "2026-12-22",
-      "authors": [
-        "Wang T",
-        "Wang Z",
-        "Yu Y",
-        "Zhu R",
-        "Zhang P",
-        "Wang Y",
-        "Li Y",
-        "Shen X",
-        "Wei J",
-        "Nie F"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1186/s13244-026-02517-9",
-      "journal_tier": 2,
-      "impact": 4.1,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43224889",
-      "title": "Medical physics dataset article: S-values for the ICRP reference human voxel phantoms for use in internal dosimetry.",
-      "abstract": "PURPOSE: In the MIRD internal dosimetry formalism, the quantity \"S\", or S-value, refers to the absorbed dose contribution to a given target region of a computational phantom per unit time-integrated activity in a given source region. The S-value contains the dosimetric information related to the physical characteristics of the radionuclide and the spatial anatomical characteristics of the phantom, whereas the biokinetic phenomena are implicit within the time-integrated activity. S-values underlie the dose calculations performed within almost all organ-level dosimetry software tools used in the nuclear medicine and radiation protection settings. This dataset article documents a library of S-values for the anthropomorphic reference voxel phantoms promulgated by the International Commission on Radiological Protection (ICRP). ACQUISITION AND VALIDATION METHODS: For each reference phantom, S-values were generated for 1224 radionuclides using tabulated values of the specific absorbed fraction and radionuclide emission spectra published previously by the ICRP. Data were validated by comparison with established dosimetry software; a subset of the data were validated internally by the Committee on Medical Internal Radiation Dose (MIRD) of the Society of Nuclear Medicine and Molecular Imaging. DATA FORMAT AND USAGE NOTES: We provide a database of tabulated S-values for each radionuclide in comma-delimited text files. The contributions of alpha particles, electrons, and photons are separated to enable their absorbed dose contributions to be weighted appropriately for determining equivalent dose or relative biological effectiveness-weighted dose. The dataset is available for download at mirdsoft.org. POTENTIAL APPLICATIONS: This validated database is intended as a resource to be incorporated into in-house, open-source, and/or commercial software applications for organ-level internal dosimetry. The database will also serve as a useful educational tool and as a tool for validating future S-value datasets that will become available as computational phantoms evolve.",
-      "journal": "Med Phys",
-      "date": "2027-01",
-      "authors": [
-        "Dawson RJ",
-        "Ivashchenko OV",
-        "Kayal G",
-        "Marquis H",
-        "Ramos JO",
-        "Choi C",
-        "Shin B",
-        "Jokisch DW",
-        "Bolch WE",
-        "Kesner AL",
-        "Carter LM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mp.70786",
-      "journal_tier": 2,
-      "impact": 3.8,
-      "section": "egitim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43224841",
-      "title": "Radiomics of Advanced Diffusion MRI: Can Microstructural Changes Be Distinguished From Statistically Significant Data Inversion Artifacts?",
-      "abstract": "Radiomics converts medical images into high-dimensional quantitative descriptors (features), capturing spatial information beyond conventional region-averaged measures. Although widely explored in oncological imaging, the application of radiomics to advanced diffusion MRI metrics remains largely unexplored and was therefore investigated here as a proof of concept. A diffusion phantom composed of two concentric NMR tubes was used, containing an inner liquid crystal (LQ) compartment with anisotropic microstructure and an outer isotropic polymer solution (POL) compartment. Progressive LQ alignment under a strong static magnetic field was analyzed using frequency-dependent diffusion tensor distribution (DTD). The analysis included ROI segmentation based on DTD heterogeneity metrics, radiomic feature extraction, identification of time-associated ROI-metric-feature combinations, and physics-informed interpretation supported by pixel-wise inspection of the parametric maps. The controlled phantom enabled associations to be interpreted in relation to the expected physical evolution of the system. In total, 5 ROIs, 68 diffusion maps, and 98 radiomic features were analyzed. Time-associated features were predominantly identified in LQ-containing regions. The strongest associations were mainly represented by first order features, reflecting systematic changes in the gray-level values of diffusion-derived parametric maps, while texture features contributed across correlation strengths and captured complementary spatial information. In LQ-containing regions, relevant metrics reflected either expected alignment-related changes (e.g., fractional anisotropy) or effects associated with progressive stabilization of the DTD inversion. In POL, where no structural evolution was expected, temporal variations were interpreted as residual experimental variability. These findings demonstrate the potential of radiomics to characterize complementary aspects of advanced diffusion MRI parametric maps, while showing that statistical significance alone cannot establish the physical origin of an association. This study provides a methodological proof of concept whose translation in vivo will require evaluation of feature repeatability, reproducibility, and sensitivity to acquisition-related variability.",
-      "journal": "NMR Biomed",
-      "date": "2027-02",
-      "authors": [
-        "Robustelli Test A",
-        "Brero F",
-        "Lascialfari A",
-        "Topgaard D"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/nbm.70471",
-      "journal_tier": 2,
-      "impact": 2.7,
-      "section": "yapayzeka",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43224832",
-      "title": "Single-sided magnetic particle imaging with enhanced large field of view based on a mechanical rotary encoder.",
-      "abstract": "BACKGROUND: Magnetic Particle Imaging (MPI) offers high spatial and temporal resolution and serves as a sensitive complement to traditional imaging modalities. However, in conventional single-sided MPI systems, permanent magnets are typically fixed, providing only a single usable imaging depth. For example, representative hand-held single-sided MPI designs are limited to a shallow fixed imaging depth of about 8 mm. Meanwhile, coil-driven field-free point (FFP) motion offers only limited in-plane scanning coverage because of rapid field decay, with single-scan two-dimensional (2D) field of view typically restricted to about 20 mm × 20 mm in hand-held designs, so enlarging the field of view (FOV) typically requires multi-patch scanning, which introduces stitching artifacts and repeated system-matrix calibration. PURPOSE: This work aims to develop a mechanically encoded single-sided MPI approach that expands the imaging FOV and enables depth-adjustable, large-area multi-slice three-dimensional (3D) imaging without multi-patch acquisition or multiple power amplifiers for coil-driven FFP motion. METHODS: This work is a simulation-only study, without experimental verification or validation in the present manuscript. A single-sided MPI device was equipped with two coordinated mechanical assemblies: a Tilting Magnet Assembly (TMA) for depth control and a Rotary Scanning Mechanism (RSM) for in-plane (x-y) scanning. Magnetic fields were numerically simulated in COMSOL Multiphysics using a surrounding spherical air domain, with magnetic insulation imposed on the computational boundaries, and the superparamagnetic iron oxide (SPIO) particle response was modeled using the Langevin magnetization model. The FFP was translated along predefined trajectories, and image reconstruction was performed by projection with interpolation of received SPIO signal amplitudes along the FFP path. The FOV was defined as the maximum inscribed square (300 mm × 300 mm) within the circular scan region and could be adjusted by the RSM parameters. Imaging depth was controlled by magnet-length selection, which determines the maximum reachable depth, and TMA tilt, which shifts the depth for a fixed magnet configuration. Reconstruction performance was assessed using spatial-resolution analysis and multidimensional image-quality metrics, including peak signal-to-noise ratio (PSNR), structural similarity index measure (SSIM), and the area under the receiver operating characteristic curve (ROC-AUC). These metrics were computed under a controlled 30 dB baseline measurement-noise condition, with mechanical perturbations modeled according to the repeatability specification of a commercially available rotary stage. RESULTS: Simulations demonstrate that within a 300 mm × 300 mm FOV, the proposed system provides an approximate reachable imaging-depth range of 0-30 mm under suitable sampling density. Representative resolution analyses further show that an edge-to-edge distance of approximately 3 mm remains resolvable at tested depths up to 29.01 mm. As the imaging depth increases, the magnetic-field gradient decreases and the resolution degrades moderately. Nevertheless, imaging performance can still be adjusted by modifying the permanent-magnet configuration. The results also show that mechanically encoded depth adjustment and large-area continuous coverage can be achieved without multi-patch acquisition. CONCLUSIONS: This study demonstrates the feasibility of a mechanically encoded single-sided MPI framework for adjustable-depth, large-area imaging in simulation. Compared with fixed-depth, restricted-coverage hand-held single-sided MPI designs, it enables continuous coverage without multi-patch acquisition or repeated system-matrix calibration.",
-      "journal": "Med Phys",
-      "date": "2027-01",
-      "authors": [
-        "Jing Y",
-        "Wang C",
-        "Liu Y",
-        "Li G",
-        "Zhou G",
-        "Zou W",
-        "Huang P",
-        "An Y",
-        "Tang Z",
-        "Tian J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mp.70760",
-      "journal_tier": 2,
-      "impact": 3.8,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227839",
-      "title": "From mass to mayhem: CT imaging of spontaneous hepatic hemorrhage.",
-      "abstract": "Spontaneous hepatic hemorrhage (SHH) is a rare but potentially fatal emergency defined as bleeding from the liver in the absence of trauma or iatrogenic causes. SHH is most commonly associated with an underlying hepatic mass and may represent the initial presentation of a liver tumor. Malignant causes include hepatocellular carcinoma, the most common cause worldwide, as well as hepatic angiosarcoma and metastatic disease. Among benign lesions, hepatocellular adenoma is the most common cause, with hemangioma and focal nodular hyperplasia representing rarer etiologies. Contrast-enhanced computed tomography (CECT) is the first-line modality in the emergency setting, and the radiologist plays a central role in determining the extent of hemorrhage, identifying any underlying pathology, and guiding management toward either conservative treatment, transarterial embolization, or surgery. In this pictorial essay, we review the CT imaging spectrum of SHH across malignant and benign hepatic masses through illustrative cases, and highlight key diagnostic pitfalls that may obscure the identification of an underlying lesion. Familiarity with these imaging findings is essential for radiologists as prompt diagnosis is critical to improving patient outcomes.",
-      "journal": "Clin Imaging",
-      "date": "2026-12-17",
-      "authors": [
-        "Rahmatullah ZF",
-        "Hruban RH",
-        "Soyer P",
-        "Kawamoto S",
-        "Chu LC",
-        "Fishman EK"
+        "Dong M",
+        "Qiao X",
+        "Li J",
+        "Chen M",
+        "Zhang L",
+        "Sun G"
       ],
       "pubtypes": [
         "Journal Article",
         "Review"
       ],
-      "doi": "10.1016/j.clinimag.2026.111021",
+      "doi": "10.1016/j.compmedimag.2026.102846",
       "journal_tier": 3,
-      "impact": 1.9,
-      "section": "girisim",
+      "impact": 5.4,
+      "section": "yapayzeka",
       "score": 45.0,
       "score_parts": {
         "journal": 35,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43230859",
+      "title": "Multimodal Salivary Gland Ultrasonography in Primary Sjögren's Disease: Current Evidence and Future Directions.",
+      "abstract": "Primary Sjögren's disease is a systemic autoimmune disease characterized by lymphocytic infiltration and progressive dysfunction of exocrine glands. Salivary gland ultrasonography provides non-invasive, repeatable, and widely available assessment of the major salivary glands and is increasingly used in the evaluation of patients with suspected disease. This review summarizes current evidence on grayscale scoring systems, Doppler and superb microvascular imaging, shear-wave elastography, contrast-enhanced ultrasonography, ultra-high-frequency ultrasonography, and artificial intelligence-based analysis, and discusses their complementary roles in diagnosis, disease stratification, and follow-up. Standardized grayscale scoring based on the OMERACT consensus currently offers the most established framework for structural assessment. Studies incorporating ultrasonography into the 2016 classification criteria show that adding ultrasound findings does not materially change overall performance, whereas replacing serological or histopathological items with ultrasound reduces sensitivity. Multimodal assessment and machine-learning approaches may be useful for selected diagnostic and differential-diagnosis tasks, but the evidence base remains dominated by single-center studies with heterogeneous acquisition protocols, thresholds, and limited external validation. Standardized acquisition and reporting, cross-device reproducibility, prospective multicenter validation, and demonstration of incremental clinical value are the main prerequisites for translating multimodal salivary gland ultrasonography into routine clinical practice.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Cai R",
+        "Zhang B",
+        "Zhou J",
+        "He Y",
+        "Wu F"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/jum.70600",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "yapayzeka",
+      "score": 45.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43235962",
+      "title": "Editorial for \"MRI Safety Labeling of Marketed Implantable Devices in the US Global Unique Device Identification Database: A Cross-Sectional Assessment of 1.3 Million Device Records\".",
+      "abstract": "",
+      "journal": "J Magn Reson Imaging",
+      "date": "2026-12-24",
+      "authors": [
+        "Kuroda K"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1002/jmri.70665",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "genel",
+      "score": 37.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
+        "recency": 2.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43235519",
+      "title": "Editorial for \"Assessment of Infrapatellar Fat Pad Using Multifrequency Magnetic Resonance Elastography in Knee Osteoarthritis\".",
+      "abstract": "",
+      "journal": "J Magn Reson Imaging",
+      "date": "2026-12-23",
+      "authors": [
+        "Yang Z",
+        "Shi S",
+        "Kamishima T"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.1002/jmri.70661",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "genel",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234613",
+      "title": "Number Needed to Treat, Number Needed to Harm, and Number Needed to Confuse: Why NNT May Not Be Important to Patients.",
+      "abstract": "",
+      "journal": "AJNR Am J Neuroradiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Kallmes DF",
+        "Jutkowitz E",
+        "Heck DV",
+        "Elek A"
+      ],
+      "pubtypes": [
+        "Editorial"
+      ],
+      "doi": "10.3174/ajnr.A9768",
+      "journal_tier": 2,
+      "impact": 3.3,
+      "section": "genel",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -25,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234324",
+      "title": "Failure-aware selective restoration of naturally motion-corrupted clinical brain MRI: Patient-disjoint evaluation and reference-free risk prediction.",
+      "abstract": "Motion artifacts remain a major limitation in clinical magnetic resonance imaging (MRI), and although deep learning-based restoration methods can substantially improve average image quality, they may occasionally introduce severe image-specific degradations. This study proposes a failure-aware selective restoration framework for naturally motion-corrupted clinical brain MRI that explicitly separates restoration performance from restoration safety. Experiments were conducted using 5143 paired 2D MRI slices from 731 patients, including T1-weighted, contrast-enhanced T1-weighted, T2-weighted, and FLAIR sequences. A strict patient-disjoint split was used for training, validation, and final testing. A Residual U-Net was first trained for motion-artifact restoration, and global residual scaling with α = 0.85 was applied to obtain a more conservative correction. Reference-free features derived from the motion-corrupted input, restored image, and predicted residual were then used to train an ExtraTrees classifier for restoration-failure prediction. At inference time, the system abstains from applying the restoration when the estimated failure probability exceeds a locked threshold and instead returns the original motion-corrupted image. On the held-out test set of 765 images from 109 subjects, the globally scaled model achieved a mean PSNR of 28.315 dB, while the selective framework achieved 28.313 dB, indicating that average reconstruction quality was essentially preserved. Meanwhile, negative restorations decreased from 13 to 9 and catastrophic degradations from 6 to 2, with only 1.18% of images rejected. The failure-risk detector achieved an ROC-AUC of 0.898 on unseen subjects. These findings suggest that reference-free selective abstention can complement conventional MRI restoration by reducing observed severe restoration failures without materially affecting average reconstruction performance.",
+      "journal": "Magn Reson Imaging",
+      "date": "2026-12-23",
+      "authors": [
+        "Utku A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.mri.2026.110884",
+      "journal_tier": 3,
+      "impact": 2.1,
+      "section": "girisim",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43234323",
+      "title": "Hierarchical global-to-local passive shimming for magnetic field homogeneity optimization in MRI.",
+      "abstract": "Magnetic field homogeneity is essential for high-quality magnetic resonance imaging (MRI), particularly at ultra-high field strengths where field imperfections can significantly degrade image quality. Conventional passive shimming typically optimizes the magnetic field over the entire target volume and may become less effective once the dominant field errors have been removed and the residual inhomogeneity becomes spatially localized. In this work, we propose a hybrid global and adaptive local passive shimming strategy for a 7 T MRI magnet with a 160 mm warm bore. Field mapping and passive shimming were experimentally implemented over a 73 mm diameter spherical volume (DSV). An initial global passive shimming stage utilizing all shim trays was performed to suppress large-scale field errors. Subsequently, two adaptive local shimming stages were applied, in which localized regions exhibiting the largest residual field deviations were progressively emphasized during optimization. The proposed hierarchical strategy reduced the peak-to-peak field inhomogeneity from 150.47 ppm to 15.44 ppm and the root-mean-square error (RMSE) from 54.79 ppm to 3.68 ppm. Usable small-animal brain images were obtained under the final shim configuration, qualitatively demonstrating the compatibility of the proposed shimming scheme with practical MRI. These results suggest that the adaptive local refinements further improved magnetic field homogeneity relative to the initial global-shimming stage.",
+      "journal": "Magn Reson Imaging",
+      "date": "2026-12-23",
+      "authors": [
+        "Chen H",
+        "Wu H",
+        "Wang W",
+        "Liu Z",
+        "Wang Z",
+        "Yang W",
+        "Li L",
+        "Liu F",
+        "Wang Y"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.mri.2026.110882",
+      "journal_tier": 3,
+      "impact": 2.1,
+      "section": "neuro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43233635",
+      "title": "Impact of 'Pure Lumen' reconstruction on the qualitative assessment of coronary artery stenosis in cardiac photon-counting CT.",
+      "abstract": "AIM: The aim of the study is to evaluate how Pure Lumen calcium-removal reconstruction affects visual coronary stenosis grading compared with standard 70-keV Mono + reconstruction in ultra-high-resolution photon-counting coronary computed tomography (CT) angiography. MATERIALS AND METHODS: This single-centre retrospective study included 99 patients with coronary calcification undergoing ultra-high-resolution photon-counting coronary computed tomography angiography (CCTA), yielding 297 coronary arteries. The left anterior descending artery (LAD), left circumflex artery (LCx), and right coronary artery (RCA) were visually graded on Mono+ and Pure Lumen reconstructions. Grade migration, inter-reconstruction agreement, and associations with coronary calcium burden were assessed. RESULTS: Pure Lumen produced upward patient-level reclassification in 47/99 patients (47.5%), while 47/99 (47.5%) were unchanged and 5/99 (5.1%) were reclassified downward. Moderate or severe stenosis increased from 20/99 (20.2%) on Mono + to 54/99 (54.5%) on Pure Lumen. At vessel level, upward reclassification occurred in 92/297 arteries (31.0%): 41.4% of LAD, 30.3% of LCx, and 21.2% of RCA vessels. Agreement was fair for LAD (κ = 0.33) and LCx (κ = 0.37) and moderate for RCA (κ = 0.52). Paired grades differed for the LAD and LCx (both P < .001) and RCA (P = .031). In patients with high calcium burden, moderate or severe stenosis increased from 22/126 vessels (17.5%) on Mono + to 69/126 (54.8%) on Pure Lumen. CONCLUSION: Pure Lumen substantially altered visual stenosis classification at both patient and vessel levels, with the largest shifts observed in patients with high calcium burden. Without an external reference standard, these findings indicate reconstruction-dependent variability rather than diagnostic superiority. Discordant high-grade Pure Lumen findings should therefore be reconciled with conventional Mono + images, plaque morphology, multiplanar assessment, and the broader clinical context.",
+      "journal": "Clin Radiol",
+      "date": "2026-12-01",
+      "authors": [
+        "Darvizeh F",
+        "Pacella GA",
+        "Perera Molligoda Arachchige AS",
+        "Alì M",
+        "Di Palma L",
+        "Corsaro L",
+        "Fazzini D",
+        "Secchi F"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.crad.2026.107528",
+      "journal_tier": 3,
+      "impact": 2.1,
+      "section": "toraks",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231528",
+      "title": "Maternal Age, Adiposity, and Parity as Determinants of Ophthalmic Artery Doppler Trajectories across Gestation: A Mixed Cross-Sectional and Longitudinal Study.",
+      "abstract": "OBJECTIVES: The physiological baseline of ophthalmic artery Doppler (OAD) indices and cerebral vascular adaptation across normal gestation remain understudied. This study investigated how maternal age, body mass index (BMI), and parity independently influence OAD trajectories across all 3 trimesters after accounting for mean arterial pressure (MAP). METHODS: This mixed cross-sectional and longitudinal study evaluated 1455 normotensive pregnancies (2200 examinations), including 884 women scanned once, 397 scanned in 2 trimesters, and 174 scanned across all 3 trimesters. Bilateral pulsatility index (OA PI), first peak systolic velocity (PSV1), second peak systolic velocity (PSV2), PSV ratio, and end-diastolic velocity (ED) were measured. Trimester-stratified models and combined 3-trimester restricted maximum likelihood (REML) linear mixed-effects models evaluated continuous gestational age, maternal age (≥35 years), BMI (≥25 kg/m2), parity, and MAP. RESULTS: MAP was strongly associated with all OAD parameters across gestation (p < .001 to p = .039). After adjusting for MAP, maternal age ≥35 years remained independently associated with a higher PSV ratio in the first (β = 0.061, p < .001), second (β = 0.043, p < .001), and third trimesters (β = 0.054, p = .002), and higher PSV2 in the first (β = 1.90, p = .017) and third trimesters (β = 2.85, p = .001). Multiparity predicted a higher PSV ratio in the first (β = 0.023, p = .004) and second trimesters (β = 0.020, p = .002) that resolved by the third trimester (p = .70). Most BMI associations attenuated after MAP adjustment. CONCLUSIONS: Maternal age and blood pressure are primary independent determinants of OAD profiles during pregnancy. Accounting for maternal age and MAP is essential when establishing reference intervals for OAD screening.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Sharma LK",
+        "Choorakuttil RM",
+        "Nirmalan PK"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/jum.70608",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "neuro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231513",
+      "title": "Prospective Validation of Gallbladder Imaging Reporting and Data System with Shear Wave Elastography and Color Doppler.",
+      "abstract": "OBJECTIVES: We attempted to prospectively validate the gallbladder imaging reporting and data system (GB-RADS) and the contribution of color Doppler and shear wave elastography (SWE) to it. METHODS: We performed grayscale ultrasonography with color Doppler of the gallbladder (GB) for GB wall thickening identified on ultrasound. SWE was performed for wall thickness exceeding 5 mm. Polyps without wall thickening, mass replacing GB, acute cholecystitis, hepatic or systemic causes of wall thickening, and those without a confirmed diagnosis were excluded. GB-RADS and the impact of SWE or color Doppler were studied using diagnostic test evaluation parameters and receiver operating characteristic curves. RESULTS: Among 35 malignant and 115 benign proven entities eligible for GB-RADS assignment, the differences in benign and malignant characteristics on US, color Doppler, and SWE were statistically significant. GB-RADS demonstrated high sensitivity (100%), specificity (91.09%), negative predictive values (100%), and AUC (0.966). Elastography redistributed more lesions (58.3%) from GB-RADS category 3 (equivocal) to 4 (malignancy is likely). The AUC (0.976) was slightly enhanced by SWE and was lower with the conjunction of color Doppler (0.961), although these AUC differences were not statistically significant (p = .1184 and p = .3478, respectively). CONCLUSION: GB-RADS is highly accurate in differentiating benign and malignant pathologies. Reclassifications of GB-RADS using SWE may increase the number of accurately identified malignancies, which can help in timely management. Color Doppler has a limited additive role to GB-RADS.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Mohan SL",
+        "Dhaka P",
+        "Chandola S",
+        "Yadav R",
+        "Chumber S",
+        "Khan MA",
+        "Das CJ"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/jum.70575",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "abdomen",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43231499",
+      "title": "Feasibility and Procedural Safety of Nurse-Performed Cranial Ultrasound and Ventricular Reservoir Tapping in Preterm Infants with Post-Hemorrhagic Ventricular Dilatation: A Single-Center Pilot Study.",
+      "abstract": "OBJECTIVES: Point-of-care cranial ultrasonography (POCUS) and serial ventricular reservoir tapping are central to managing post-hemorrhagic ventricular dilatation (PHVD) in preterm infants but usually depend on physicians. We assessed the feasibility of nurse-performed POCUS and reservoir tapping. METHODS: This single-center retrospective study evaluated a nurse-led program from December 2022 to December 2024. After a 4-phase competency curriculum, certified nurses performed cranial POCUS before and after reservoir taps. A blinded neuroradiologist rated image quality and anterior horn width (AHW) measurement on nurse scans and paired twice-weekly technologist scans using a 3-category rubric. Agreement was assessed with Cohen's kappa, and adverse events were reviewed retrospectively from the electronic medical record. RESULTS: Eight nurses performed 94 taps in 6 infants. Among 61 paired scans, nurse images were rated Accurate-Precise in 91.8% (versus 95.1% for technologists; κ = 0.734  , p < .001  ). For AHW, nurse measurements were rated Accurate-Precise in 93.4% (versus 96.7%; κ = 0.651  , p < .001  ). No image was rated Inaccurate. Adverse events were minor and self-limited (desaturation 7.4%, bradycardia 6.4%, CSF leak 5.3%, bleeding 4.3%, tachycardia 4.3%), with no culture-confirmed central nervous system infection. CONCLUSIONS: In this single-center pilot, trained nurses performed cranial POCUS with image quality close to that of technologists and reservoir tapping with infrequent, self-limited events. These findings support feasibility in a specialized unit but do not establish equivalence with physician-led care.",
+      "journal": "J Ultrasound Med",
+      "date": "2026-12-23",
+      "authors": [
+        "Thayyil B",
+        "Scott JN",
+        "Momin S",
+        "Oliver N",
+        "Lind J",
+        "Murthy P",
+        "Zein H",
+        "Mohammad K"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/jum.70598",
+      "journal_tier": 3,
+      "impact": 1.8,
+      "section": "neuro",
+      "score": 35.0,
+      "score_parts": {
+        "journal": 35,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -963,134 +1391,19 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43227782",
-      "title": "Transarterial embolisation of bronchial artery aneurysms: a two-center retrospective review of 13 cases.",
-      "abstract": "AIM: To evaluate the technical and clinical outcomes of transarterial embolisation (TAE) of bronchial artery aneurysms (BAAs) in a two-centre cohort. MATERIALS AND METHODS: This retrospective study included patients who underwent TAE for symptomatic or asymptomatic BAAs at two tertiary centres between January 2013 and December 2025. Medical records and imaging studies were retrospectively reviewed. RESULTS: Thirteen patients (mean age, 71.8 ± 12.3 years; 6 men) were included. A total of 15 BAAs were embolised, with a mean diameter of 14 mm (range, 8-33 mm). The embolic materials used in the procedures included polyvinyl alcohol (PVA) particles, N-butyl cyanoacrylate (NBCA), tris-acryl gelatin microspheres (TAGM), and metallic coils. Technical success was achieved in 13 patients (100%), and clinical success was observed in 12 patients (92.3%). No procedure-related complications occurred. For patients who achieved clinical success, the mean haemoptysis-free survival was 36.6 months (range, 0.7-115.5 months). Recurrence of haemoptysis was observed in only one patient; however, follow-up computed tomography angiography (CTA) revealed no evidence of BAA sac filling. In the patient with clinical failure, follow-up CTA demonstrated persistent BAA sac filling, and surgical resection was subsequently performed. Intraoperative and pathologic findings confirmed a dilated bronchial artery with connection to the pulmonary artery, consistent with a bronchial artery-pulmonary artery arteriovenous malformation. CONCLUSION: TAE using tailored embolic strategies appears to be a feasible and safe treatment option for BAA. A variety of embolic materials can be selectively applied based on the BAA anatomy and hemodynamic characteristics of each patient.",
-      "journal": "Clin Radiol",
-      "date": "2026-10-23",
-      "authors": [
-        "Shin BK",
-        "Kim KY",
-        "Han YM",
-        "Yoon CJ"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.crad.2026.107507",
-      "journal_tier": 3,
-      "impact": 2.1,
-      "section": "girisim",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227070",
-      "title": "Beyond Intima-Media Thickness: Advanced Hemodynamic and Stiffness Ultrasound Biomarkers for Early Detection of Carotid Dysfunction in Metabolic Syndrome.",
-      "abstract": "OBJECTIVES: To evaluate whether advanced ultrasound tools can detect subclinical structural and hemodynamic alterations in the carotid artery wall of adults with metabolic syndrome (MetS) compared with non-MetS. METHODS: A cross-sectional study was conducted at 2850 m above sea level, including 151 adults (30-50 years old), divided into MetS and non-MetS groups. Examinations were performed using a high-end ultrasound system with a high-frequency linear transducer. Tools applied: automated and radiofrequency-based intima-media thickness (IMT/RIMT), radiofrequency-derived vascular stiffness (RVQS); the acronym used by the manufacturer), vector flow imaging (VFLOW), wall shear stress (WSS), and shear wave (2D-SWE) and strain elastography (SE). Mann-Whitney U and Wilcoxon signed-rank tests were used for analysis. RESULTS: IMT, RIMT, and 2D-SWE showed no significant differences. Patients with MetS had a significantly greater carotid diameter via RVQS (p < .001), significantly lower WSS (p ≤ .002), and greater arterial wall deformation on SE (p = .003). VFLOW sex-stratified analysis revealed hemodynamic differences in the MetS group with flow asymmetry between sides (p < .001) and differences in turbulence in the non-MetS group (p < .001). CONCLUSION: WSS was the most suitable tool to detect endothelial dysfunction in MetS, outperforming other biometric tools. WSS, alongside carotid dilatation (RVQS) and increased wall deformation (SE), identified an early vascular remodeling process in MetS. Further studies comparing high-altitude and sea-level participants are needed to test the hypothesis of whether chronic hypobaric hypoxia modulates these early vascular markers.",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-22",
-      "authors": [
-        "Mena G",
-        "Mayac D",
-        "Villagómez R",
-        "Olmedo J",
-        "Zurita-Loma D",
-        "Guerrero A",
-        "Mena-Bucheli S"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70546",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "genel",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226981",
-      "title": "Editorial for \"Combined Liver-Spleen STIR Signal With Machine Learning Identifies High Tumor Burden in Newly Diagnosed Multiple Myeloma\".",
-      "abstract": "",
-      "journal": "J Magn Reson Imaging",
-      "date": "2026-12-22",
-      "authors": [
-        "Neelsen CJO"
-      ],
-      "pubtypes": [
-        "Editorial"
-      ],
-      "doi": "10.1002/jmri.70663",
-      "journal_tier": 2,
-      "impact": 3.3,
-      "section": "abdomen",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -25,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226197",
-      "title": "Echogenic rind in breast cancer: a Breast Imaging Reporting and Data System 2025-based evaluation of clinicopathologic associations and inter-reader agreement.",
-      "abstract": "PURPOSE: To evaluate interreader agreement for the echogenic rind on breast ultrasound and its associations with clinicopathologic features in breast cancer. METHODS: This retrospective single-center study included 213 women with 216 malignant breast lesions. Three radiologists independently assessed the echogenic rind using predefined visual criteria; discordant cases underwent blinded consensus review. Interreader agreement was assessed using Fleiss' kappa (κ). Associations with baseline axillary nodal positivity and lymphovascular invasion (LVI) were evaluated using patient-clustered regression models. Additional analyses examined pathology-verified nodal status and adjustment for lesion orientation and estrogen receptor (ER) status. Holm correction was applied across 19 exploratory hypotheses. RESULTS: Consensus classified 145 of 216 lesions (67.1%) as rind-positive. Complete interreader agreement occurred in 74.1% of lesions [Fleiss' κ, 0.62; 95% confidence interval (CI), 0.53-0.70]. Rind positivity was associated with clinically assessed baseline nodal positivity after adjustment for age, lesion diameter, and grade [odds ratio (OR), 2.21; 95% CI, 1.09-4.49; P = 0.029]. In the pathology-verified upfront-surgery subgroup, the unadjusted patient-level association was not statistically significant (OR, 2.14; P = 0.100), whereas the additional adjusted lesion-level analysis yielded an OR of 2.98 (95% CI, 1.13-7.89; nominal P = 0.028). In the extended model including orientation and ER status, the rind estimate was imprecise (OR, 2.19; 95% CI, 0.98-4.93; nominal P=0.057). The adjusted association with LVI did not remain statistically significant after Holm correction (OR, 4.32; 95% CI, 1.44-12.97; nominal P = 0.009; Holm-adjusted P=0.129). CONCLUSION: Echogenic rind assessment showed substantial overall interreader agreement, with discordance in approximately one-quarter of lesions. The nodal association varied across models, and incremental predictive value remains unestablished. The exploratory LVI association did not remain statistically significant after multiplicity correction. Further validation is needed before these findings can inform clinical decision-making. CLINICAL SIGNIFICANCE Echogenic rind assessment may warrant further investigation as an imaging correlate of adverse pathologic features in breast cancer; its incremental predictive value and role in clinical decision-making remain unestablished.",
-      "journal": "Diagn Interv Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Seyfettin A",
-        "Büyükceran EU",
-        "Gözükara Ç",
-        "Babatürk A",
-        "Eskalen Z",
-        "Morkoç EK",
-        "Gültekin S"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.4274/dir.2026.264498",
-      "journal_tier": 3,
-      "impact": 1.7,
-      "section": "meme",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43228136",
-      "title": "Transarterial Embolization for Plantar Fasciitis: Defining the Treated Condition and the Anatomic Target.",
+      "pmid": "43234181",
+      "title": "A response to: Transarterial Embolization for Plantar Fasciitis: Defining the Treated Condition and the Anatomic Target.",
       "abstract": "",
       "journal": "J Vasc Interv Radiol",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "authors": [
-        "Bekci T",
-        "Tonkaz M"
+        "Landers S",
+        "Gill SD"
       ],
       "pubtypes": [
         "Letter"
       ],
-      "doi": "10.1016/j.jvir.2026.109253",
+      "doi": "10.1016/j.jvir.2026.109254",
       "journal_tier": 2,
       "impact": 3.2,
       "section": "girisim",
@@ -1104,174 +1417,30 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43227486",
-      "title": "Letter to the Editor: What does visceral adipose tissue add to preoperative nodal assessment in gastric cancer?",
-      "abstract": "",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-19",
-      "authors": [
-        "Liu X",
-        "Li J"
-      ],
-      "pubtypes": [
-        "Letter"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113399",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "abdomen",
-      "score": 30.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -30,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227482",
-      "title": "Emergency CT staffing transitions also affect examinations already awaiting reports.",
-      "abstract": "",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-18",
-      "authors": [
-        "Majewski M"
-      ],
-      "pubtypes": [
-        "Letter"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113392",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "genel",
-      "score": 30.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -30,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226881",
-      "title": "European Radiology Experimental 2017-2026: ten years, six lessons.",
+      "pmid": "43231428",
+      "title": "Correction: Acute deep neck infection MRI: deep learning segmentation and clinical relevance of retropharyngeal edema volume.",
       "abstract": "",
       "journal": "Eur Radiol Exp",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "authors": [
-        "Sardanelli F"
+        "Viertonen V",
+        "Sirén A",
+        "Nyman M",
+        "Huhtanen H",
+        "Klén R",
+        "Hirvonen J",
+        "Rainio O"
       ],
       "pubtypes": [
-        "Editorial"
+        "Published Erratum"
       ],
-      "doi": "10.1186/s41747-026-00911-y",
+      "doi": "10.1186/s41747-026-00876-y",
       "journal_tier": 3,
       "impact": 3.7,
-      "section": "genel",
-      "score": 10.0,
+      "section": "yapayzeka",
+      "score": -65.0,
       "score_parts": {
         "journal": 35,
-        "pubtype": -25,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227008",
-      "title": "The Role of Professional Experience in Rapid On-Site Evaluation of Parotid Gland Fine-Needle Aspiration Biopsies.",
-      "abstract": "",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-22",
-      "authors": [
-        "Quitério A"
-      ],
-      "pubtypes": [
-        "Letter"
-      ],
-      "doi": "10.1002/jum.70596",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "genel",
-      "score": 5.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": -30,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43227484",
-      "title": "Corrigendum to \"Targeting PDGFRβ from radiopharmacy to nuclear medicine: Translational implementation of [68Ga]Ga-ATH001 PET/CT at an academic center\" [Eur. J. Radiol. 206 (2027) 113346].",
-      "abstract": "",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Ferrat M",
-        "Tzortzakakis A",
-        "Lindvall A",
-        "Moein MM",
-        "Jussing E",
-        "Tegnebratt T",
-        "Dogan E",
-        "Silva Cascales H",
-        "Holstensson M",
-        "Hindorf C",
-        "Abrahamsson A",
-        "Eriksson O",
-        "Östman A",
-        "Engstrand J",
-        "Gerling M",
-        "Axelsson R",
-        "Tran TA"
-      ],
-      "pubtypes": [
-        "Published Erratum"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113394",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "genel",
-      "score": -40.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -100,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43226907",
-      "title": "Correction to: Technical feasibility of AI-based longitudinal multi-organ volumetry on low-dose PET/CT over 13 years.",
-      "abstract": "",
-      "journal": "Jpn J Radiol",
-      "date": "2026-12-22",
-      "authors": [
-        "Kobayashi R",
-        "Sekine T",
-        "Imai S",
-        "Sohara K",
-        "Ando T",
-        "Tanaka A",
-        "Yan N",
-        "Hayashi H",
-        "Kumita SI"
-      ],
-      "pubtypes": [
-        "Published Erratum"
-      ],
-      "doi": "10.1007/s11604-026-02107-1",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "genel",
-      "score": -40.0,
-      "score_parts": {
-        "journal": 60,
         "pubtype": -100,
         "recency": 0.0
       },
