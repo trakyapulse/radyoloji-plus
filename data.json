@@ -1,61 +1,29 @@
 {
-  "updated": "2026-12-27T12:24:45+00:00",
+  "updated": "2026-12-28T15:12:18+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 25,
+  "count": 8,
   "tier1_count": 0,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
     {
-      "pmid": "43242911",
-      "title": "Personalized 3D myocardial infarct geometry reconstruction from cine MRI for cardiac digital twins.",
-      "abstract": "Accurate 3D geometric characterization of myocardial infarction (MI) is essential for building cardiac digital twins (CDTs) to precisely simulate infarct-related electrophysiology. Late gadolinium enhancement magnetic resonance imaging (LGE MRI) is the clinical reference for locating MI, yet its reliance on contrast agents restricts use in renally impaired patients and limits longitudinal follow-ups. As an alternative, contrast-free cine MRI visualizes abnormal ventricular wall motion, which is highly indicative of the infarcted area. In this study, we propose a novel explicit geometry-motion embedded model to fully automatically reconstruct personalized, simulation-oriented 3D MI geometriesdirectly from multi-view cine MRIs. Specifically, we construct a topology-consistent 4D biventricular mesh to explicitly model 3D cardiac geometry and motion, enabling direct reconstruction of infarct geometry on the left ventricular endocardial surface. Experimental results on 225 cine MRIs demonstrated that the proposed 3D MI reconstruction achieved an average Dice score of 0.681 ± 0.164. In two proof-of-concept cases, electrophysiological simulation using predicted and LGE-derived scar maps yielded similar patterns of conduction delay and electrocardiographic changes, supporting its potential for integration into CDT modeling. The code is available at https://github.com/LYL-asdf/GeoMo-Net.",
-      "journal": "Med Image Anal",
-      "date": "2026-12-21",
-      "authors": [
-        "Lyu Y",
-        "Yuan X",
-        "Wang M",
-        "Chan MYY",
-        "Sia CH",
-        "Li L"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.media.2026.104433",
-      "journal_tier": 1,
-      "impact": 10.7,
-      "section": "girisim",
-      "score": 100.0,
-      "score_parts": {
-        "journal": 100,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 2,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243049",
-      "title": "Application of few-shot learning in intelligent precision diagnosis of tumour imaging: A scoping review.",
-      "abstract": "BACKGROUND: Few-shot learning (FSL) is intended to enable rapid model generalisation from considerably small numbers of annotated samples. Approaches include meta-learning, metric learning, and data augmentation. FSL may therefore reduce the dependence of conventional deep learning on large-scale annotated datasets. However, its technical adaptation strategies, clinical applications, and barriers to translation have not been systematically synthesised. OBJECTIVE: The aim of the present scoping review was to comprehensively evaluate the technical paradigms, clinical value, current application status, and implementation challenges of FSL in tumour imaging diagnosis. Directions for future research were also identified. METHODS: The PRISMA-ScR guidelines were followed. Nine databases, including PubMed, Web of Science, Scopus, IEEE Xplore, and CNKI, were systematically searched. Grey literature and manual searches were also included. Searches were conducted up to 1 October 2026. Two‑tier operational definitions were adopted to distinguish strict FSL from FSL‑related data‑limited methods. Boundary studies were categorized according to whether N‑way/K‑shot episodic evaluation was performed. Qualitative thematic synthesis was conducted, and findings were reported stratified by task type, FSL category, validation mode and evidence maturity level. RESULTS: Thirty-two studies were included, among which 23 were strict FSL studies and 9 were FSL-related data-limited studies. The findings were synthesised into three main domains: (1) the empirical performance of FSL across five core application scenarios; (2) five major technical advantages of FSL in tumour imaging diagnosis; and (3) implementation challenges and corresponding solutions. Most studies were single-centre investigations with small sample sizes. They were primarily focused on algorithm development. External validation and prospective clinical evidence were generally lacking. CONCLUSION: Current evidence suggests that the integration of FSL with tumour imaging diagnosis shows, at the proof‑of‑concept level, potential for reducing annotation dependence and improving task‑specific performance. Nevertheless, its clinical value has not yet been fully established. Reported performance should be validated in prospective, multicentre studies. Future research should move from framework development towards clinical implementation. Priority should be given to clinical scenarios in which annotated data are genuinely scarce. Excessive reliance on metric learning should also be avoided. Alternative approaches, including self-supervised pretraining, explainable modelling, and federated learning, should be further investigated. A phased evaluation framework incorporating external validation and prospective testing should also be established.",
+      "pmid": "43243679",
+      "title": "Wearable ultrasound devices for assessing volume status and fluid responsiveness in adults: A systematic review.",
+      "abstract": "BACKGROUND AND OBJECTIVES: About half of haemodynamically unstable patients do not increase stroke volume in response to fluid, yet fluid is given without measuring its effect. Wearable ultrasound patches applied to the neck or chest could provide continuous, operator-independent haemodynamic information. We reviewed evidence for three distinct endpoints: volume status, preload assessment and fluid responsiveness. METHODS: We searched Europe PMC to 1 November 2026 and, on 13 December 2026, Embase, IEEE Xplore and backward and forward citation searching in OpenAlex (PROSPERO CRD420261558932). Adults were eligible if a wearable, patch-based or conformal ultrasound device measured a volume-related variable. Risk of bias was appraised with design-matched tools. Heterogeneity and dataset overlap precluded meta-analysis; synthesis was narrative. RESULTS: Forty-seven reports (2018-2026) were included; most new reports mapped to existing cohorts and overlapping publications were traced to eight cohorts. In volunteers (two cohorts, maxima 27 and 20 participants), carotid indices tracked stroke-volume change (AUC 0.77-0.98); in one cohort (n = 11) they detected moderate-to-severe hypovolaemia. In stable patients, post-induction hypotension was predicted in one cohort of 75 and non-invasive central venous pressure estimated in two cohorts of 349 and 65; trauma deployment was feasible in 33. No study measured patient-important outcomes; level-C evidence in unstable patients was absent. CONCLUSIONS: Wearable ultrasound tracks preload-related variables accurately in controlled settings, but one device and one research group dominate and datasets overlap. No evidence supports clinical utility in haemodynamically unstable patients. Multicentre, outcome-linked studies with standardised reporting are needed.",
       "journal": "Eur J Radiol",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "authors": [
-        "Li Z",
-        "Fang S",
-        "Zhang W",
-        "Yang Y"
+        "Kong S",
+        "Ma Y"
       ],
       "pubtypes": [
         "Journal Article",
         "Review"
       ],
-      "doi": "10.1016/j.ejrad.2026.113410",
+      "doi": "10.1016/j.ejrad.2026.113441",
       "journal_tier": 2,
       "impact": 3.2,
-      "section": "yapayzeka",
+      "section": "neuro",
       "score": 70.0,
       "score_parts": {
         "journal": 60,
@@ -66,440 +34,56 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43243125",
-      "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer.",
-      "abstract": "BACKGROUND AND PURPOSE: Treatment de-escalation remains a major goal in human papillomavirus-associated oropharyngeal cancer (HPV-positive OPSCC) but remains limited by inadequate pretreatment risk stratification. We aimed to develop and externally validate a pretreatment multimodal artificial intelligence model integrating clinical and radiomic features to improve recurrence risk stratification. MATERIALS AND METHODS: This was a two-center cohort study including 1,428 patients with HPV-positive OPSCC treated with definitive (chemo)radiotherapy at two Canadian tertiary centers, comprising a development cohort (n = 1,075) and an independent external validation cohort (n = 353). Pretreatment clinical variables and CT-derived radiomic features from the primary tumor and cervical lymph nodes were integrated into multimodal prediction models. PET-derived SUVmax was evaluated in patients with available imaging. The primary endpoint was 2-year freedom from recurrence (2Y-FFR). Models were developed using multimodal early fusion and ensembling with five-fold cross-validation. Performance was assessed using the area under the receiver operating characteristic curve (AUROC) and Kaplan-Meier risk stratification. RESULTS: Median follow-up was 44.4 and 57.8 months in the development and validation cohorts, respectively. The multimodal model achieved a mean internal AUROC of 0.796 ± 0.045 and an external AUROC of 0.770. Incorporation of PET-derived features improved the internal AUROC to 0.830 ± 0.037. The multimodal model outperformed the clinical-only model (ΔAUROC = 0.045; P < 0.01). The model identified predicted low-risk groups with 2Y-FFR estimates of 96%-97% across internal and external validation analyses, while exploratory three-tier stratification identified a very high-risk subgroup with 51% 2Y-FFR. CONCLUSIONS: We developed and externally validated a pretreatment multimodal model that improved recurrence risk stratification beyond clinical variables alone in HPV-positive OPSCC. Prospective validation may support its use in risk-adapted de-escalation trials.",
-      "journal": "Radiother Oncol",
-      "date": "2026-12-26",
+      "pmid": "43243676",
+      "title": "Quantitative CT and related image analyses for body composition and skeletal assessment in type 2 diabetes mellitus: A narrative review.",
+      "abstract": "Adults with type 2 diabetes mellitus (T2DM) have an increased risk of fragility fractures even when areal bone mineral density is normal or elevated. This narrative review examines the clinical value of axial quantitative computed tomography (QCT) and related image analyses for assessing body composition and skeletal health in T2DM. Calibrated QCT measures vertebral volumetric bone mineral density. On the same abdominal CT images, tissue segmentation delineates visceral fat, subcutaneous fat and skeletal muscle, while muscle attenuation provides additional information about muscle composition. CT estimates of liver and pancreatic fat have been associated with markers of insulin resistance, although absolute values depend on the measurement method. In selected cohorts undergoing coronary imaging, adding CT measures of hepatic steatosis or intrathoracic adiposity to models incorporating coronary imaging findings improved discrimination for cardiovascular events. Within vertebral bodies, regional analysis can reveal focal areas of low density despite a normal mean density. Finite element models combine bone geometry and density to estimate strength under specified loads. Whether these measures improve fracture prediction beyond clinical risk factors and dual-energy X-ray absorptiometry remains uncertain. Reviewing existing CT scans for vertebral fractures can identify skeletal fragility that densitometry alone may miss. Prospective studies should determine whether combining skeletal and body composition measures improves the selection of patients for further fracture risk evaluation.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-24",
       "authors": [
-        "Dayan GS",
-        "Manih E",
-        "Christopoulos A",
-        "Kann BH",
-        "Kaseir P",
-        "Filion E",
-        "Nguyen-Tan PF",
-        "Ayad T",
-        "Bissada E",
-        "Tabet P",
-        "Guertin L",
-        "Desilets A",
-        "Soulières D",
-        "O'Sullivan B",
-        "Letourneau-Guillon L",
-        "Kadoury S",
-        "Bahig H"
+        "Li Y",
+        "Liu Y",
+        "Zhang L",
+        "Zhao J"
       ],
       "pubtypes": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
-      "doi": "10.1016/j.radonc.2026.111923",
+      "doi": "10.1016/j.ejrad.2026.113439",
       "journal_tier": 2,
-      "impact": 4.9,
-      "section": "yapayzeka",
-      "score": 60.0,
+      "impact": 3.2,
+      "section": "toraks",
+      "score": 70.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": 0,
+        "pubtype": 10,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43243124",
-      "title": "C-arm LINAC-based electron hybrid ultra-high dose rate and conventional radiotherapy for palliative treatment of malignant melanoma skin lesions (Flash-Skin I): a non-randomized clinical trial.",
-      "abstract": "INTRODUCTION: We assessed whether fractionated electron hybrid Flash-radiotherapy (eFlash-RT)/ conventional application (hybrid-RT) on a conventional Linac was technically feasible and safe in a clinical setting. MATERIALS AND METHODS: This phase I clinical trial (NCT06549439) recruited patients with metastatic melanoma and ≥ 1 skin/subcutaneous metastases. eFlash-RT was delivered using 9 MeV UHDR (ultra-high dose rate) electrons on an UHDR-enabled TrueBeam with FLEX extension (Varian Medical Systems, Inc.). Patients were treated with 3x 9 Gy (2x / week) consisting of two fractions of eFlash-RT (2x 9 Gy, average dose rate 216 Gy/s), followed by one fraction of conventional electron RT (average dose rate 0.17 Gy/s). Primary endpoint was safety, defined as a maximum of two patients developing dose limiting toxicity (DLT). RESULTS: Between January and June 2025, seven patients were treated. Median age was 80 years. In six patients, metastases were located on the extremities and in one above the clavicle, with a median diameter of 11 mm. All RT fractions were delivered successfully with dose accuracy within 4.6% for single UHDR fractions and within 2.8% for total dose. Median follow-up was 380 days (49 - 466), with three patients deceased due to metastatic progression. No DLT was observed. Five patients experienced grade I-II skin toxicity, one patient reported grade I pain. One complete remission and three partial responses were observed while three lesions remained stable. CONCLUSION: Hybrid-RT using a modified C-arm Linac was tolerable and feasible. This report represents an initial report to guide for broader implementation of this technology into clinical trials.",
-      "journal": "Radiother Oncol",
-      "date": "2026-12-26",
-      "authors": [
-        "von der Grün J",
-        "Bello RD",
-        "Herrera FG",
-        "Kinj R",
-        "Psoroulas S",
-        "Krayenbuehl J",
-        "Egloff AO",
-        "Ramelyte E",
-        "Mangana J",
-        "McNeur J",
-        "Tirpak L",
-        "Smith W",
-        "Vilalta M",
-        "Sharma RA",
-        "Krishnamurthi V",
-        "Guckenberger M",
-        "Tanadini-Lang S",
-        "Balermpas P"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.radonc.2026.111918",
-      "journal_tier": 2,
-      "impact": 4.9,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243107",
-      "title": "Temporal non-overlap between sequential representations associated with conscious access in rapid visual streams.",
-      "abstract": "During rapid visual processing, representations of successive events can overlap in time, yet the relationship between this overlap and conscious report remains unclear. We examined this relationship during the attentional blink (AB), in which a second target (T2) is often not reported when presented shortly after a first target (T1). Thirty-eight participants viewed object targets separated by 300 or 800 ms while undergoing magnetoencephalography. Correct category report served as the behavioral index of access to target-category information. Source-space searchlight decoding revealed a larger T2-minus-T1 decoding contrast for successful than unsuccessful T2 category reports at the short lag, first in predominantly right frontal regions at 250-300 ms and later in predominantly left temporoparietal regions at 400-450 ms after T2 onset. Successful T2 category report was associated with greater temporal non-overlap between T2 and T1 decoding. When the T2 category was not correctly reported, its information remained decodable during the first 250 ms after onset, and the significant T2 decoding interval largely overlapped with T1 decoding. In successful-report trials, T2 decoding extended beyond the main T1 decoding interval. Exploratory connectivity analyses linked stronger frontal-to-temporal beta-band transfer (12-25 Hz) to a larger behavioral AB effect and stronger theta-band frontal-to-temporal transfer (3-7 Hz) to a smaller effect. Band-averaged theta and beta power did not differ significantly between short-lag report conditions after correction for multiple comparisons. Together, these findings characterize temporal and regional decoding patterns related to T2 category report, alongside frequency-specific frontotemporal connectivity related to AB magnitude.",
-      "journal": "Neuroimage",
-      "date": "2026-12-26",
-      "authors": [
-        "Shen X",
-        "Guo X",
-        "Lu Y",
-        "Xu K",
-        "Liu G",
-        "Jiang H",
-        "Wu P"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122401",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243054",
-      "title": "AI-assisted fracture detection by radiology residents in emergency radiography: a prospective before-after study.",
-      "abstract": "PURPOSE: Prospective evidence on Artificial Intelligence (AI)-assisted fracture detection during emergency radiography remains limited. It was hypothesized that AI-assisted reporting would improve diagnostic performance and increase trust in routine clinical practice. METHODS: In this prospective single-center before-after study, four radiology residents interpreted emergency radiographs during seven weeks without AI support followed by seven weeks with AI assistance. Primary outcomes were diagnostic performance relative to the final clinical radiology report and trust. Secondary outcomes included doubtful classifications, recommendations for additional imaging, senior radiologist consultation, resident-initiated communication with emergency department staff, and perceived usability. Subgroup analyses compared regular working hours and on-call service. RESULTS: A total of 1,167 examinations were included (473 without AI, 694 with AI). In the primary binary analysis, sensitivity was 92.0% without AI and 96.7% with AI, specificity 99.4% and 99.8%, and accuracy 97.4% and 98.8%, respectively; none of the overall differences reached statistical significance. Exploratory on-call sensitivity increased from 90.5% to 96.8% (unadjusted p = 0.039), but the AI-by-setting interaction was not significant (p = 0.620). Resident-initiated communication with emergency department staff was less frequent during the AI-supported phase (6.3% vs. 1.2%, p < 0.001). Mean Trust in Automation Scale scores were numerically higher with AI support (5.59 vs. 6.17), while the mean System Usability Scale was 90.0 ± 7.9. CONCLUSION: AI-supported resident reporting showed numerically higher overall sensitivity without statistically significant differences in overall diagnostic performance. The observed on-call sensitivity increase warrants further investigation. Trust scores were numerically higher and communication with emergency department staff was less frequent.",
+      "pmid": "43243681",
+      "title": "Ultrafast multi-arterial phase acquisition for gadoxetic acid-enhanced liver MRI: Improved arterial-phase imaging success rate.",
+      "abstract": "PURPOSE: To evaluate the success rate of arterial phase imaging with ultrafast multi-arterial phase gadoxetic acid-enhanced MRI using artificial intelligence-accelerated compressed sensing. METHODS: This single-center retrospective study included consecutive patients who underwent gadoxetic acid-enhanced MRI. Seventeen patients underwent single-arterial phase imaging (13 s/phase), and 37 underwent triple-arterial phase imaging acquired within a single 12-second breath-hold (4 s/phase). Two independent radiologists qualitatively assessed motion artifacts using a 4-point scale and evaluated the adequacy of scan timing using a 3-point scale. The contrast-to-noise ratios (CNRs) of the liver, portal vein, pancreas, renal cortex, and aorta were compared between the single- and multi-arterial phase groups. RESULTS: Among 54 patients (mean age, 68.2 years; 33 men and 21 women), the success rate for obtaining an optimal arterial phase was significantly higher in the multi-phase group than in the single-phase group for both readers (reader 1: 89.2% vs. 52.9%, P = 0.005; reader 2: 94.6% vs. 70.6%, P = 0.03). Transient severe motion artifacts were observed in 5.4% vs. 23.5% of examinations for reader 1 (P = 0.07) and 0% vs. 17.6% for reader 2 (P = 0.03). The CNR did not differ significantly between groups for any structure (all P ≥ 0.12). CONCLUSION: An ultrafast multi-arterial phase protocol using artificial intelligence-accelerated compressed sensing was associated with a significantly higher success rate of arterial phase in gadoxetic acid-enhanced MRI.",
       "journal": "Eur J Radiol",
       "date": "2026-12-23",
       "authors": [
-        "Salzmann M",
-        "Ilic M",
-        "Gwizdon M",
-        "Mertens D",
-        "Teich T",
-        "Prill R",
-        "Ramadanov N",
-        "Becker R",
-        "Schreyer AG"
+        "Suzuki R",
+        "Funayama S",
+        "Ozaki K",
+        "Tanahashi Y",
+        "Kutsuna M",
+        "Yoshizawa N",
+        "Ichikawa S",
+        "Goshima S"
       ],
       "pubtypes": [
         "Journal Article"
       ],
-      "doi": "10.1016/j.ejrad.2026.113431",
+      "doi": "10.1016/j.ejrad.2026.113432",
       "journal_tier": 2,
       "impact": 3.2,
-      "section": "kas",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243053",
-      "title": "Deep learning-assisted detection of clinically significant prostate cancer using conventional transrectal ultrasound.",
-      "abstract": "INTRODUCTION: Conventional transrectal ultrasound (TRUS) has limited accuracy for clinically significant prostate cancer (csPCa). We developed and externally validated a cascaded deep learning (DL) framework for prostate segmentation and csPCa classification using routine greyscale TRUS. METHODS: We analyzed 418 biopsy patients (276 internal and 142 external). A TRUS-based DL model was evaluated at image and patient levels, and prostate-specific antigen (PSA) was integrated into a combined model. Performance was assessed using diagnostic accuracy metrics and area under the curve (AUC). Grad-CAM and decision curve analysis assessed model attention and potential clinical utility. RESULTS: Patient-level DL AUCs were 0.77 (95% CI 0.66-0.88) internally and 0.70 (95% CI 0.63-0.77) externally. In an exploratory internal subgroup (n = 43), the combined model had a higher AUC than multiparametric MRI (mpMRI): 0.86 (95% CI 0.75-0.97) versus 0.63 (95% CI 0.53-0.73; P value = 0.003). Externally, AUCs were 0.73 (95% CI 0.66-0.81) and 0.77 (95% CI 0.71-0.84), respectively (P value = 0.44). Grad-CAM highlighted image regions contributing to model predictions. CONCLUSION: DL-assisted conventional TRUS showed potential as an adjunctive tool for patient-level csPCa risk assessment and pre-biopsy risk stratification. Further validation and refinement of patient-level predictions are needed before clinical implementation.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-23",
-      "authors": [
-        "Yao JQ",
-        "Qi XY",
-        "Lin JH",
-        "Ren F",
-        "Huang TY",
-        "Zhang R",
-        "Xie XY",
-        "Zhao Z",
-        "Xu M"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113429",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243052",
-      "title": "Agreement between pretreatment CT perfusion ischemic core and follow-up diffusion lesion volumes at four apparent diffusion coefficient thresholds after thrombectomy.",
-      "abstract": "PURPOSE: To compare the pretreatment CT perfusion (CTP) ischemic core with follow-up diffusion-weighted imaging (DWI) volumes below four apparent diffusion coefficient (ADC) thresholds after successful thrombectomy and to identify factors associated with core overestimation. METHODS: We retrospectively analyzed single-center registry patients with pretreatment CTP, follow-up DWI after thrombectomy, and Thrombolysis in Cerebral Infarction grade 2b-3. The CTP core (relative cerebral blood flow < 30%) was compared with DWI volumes below ADC 540, 580, 620, and 660 × 10⁻6 mm2/s by bias, limits of agreement, intraclass correlation coefficient, and mean absolute error (MAE). Logistic regression examined factors associated with overestimation, a core exceeding the ADC < 620 volume by more than 10 mL. RESULTS: Of 442 patients, 214 were analyzed. The point estimates of all three criteria indicated ADC < 540 (bias - 0.10 mL; 95% confidence interval [CI], -5.09 to 4.55; MAE 20.95 mL; 95% limits of agreement, -72.64 to 72.44 mL). The CTP core averaged 8.56 mL less than the ADC < 620 volume (95% CI, 3.32-14.29). Only the MAE distinguished ADC < 540 from ADC < 580, by 1.84 mL (95% CI, 0.99-2.76). Overestimation occurred in 38 patients (17.8%) and was less frequent with good collaterals (adjusted odds ratio, 0.20; 95% CI, 0.08-0.51; 155 patients). CONCLUSION: After successful reperfusion, the pretreatment CTP core was closest in volume to the follow-up ADC < 540 volume, but differences in agreement between thresholds were small, and wide limits of agreement precluded interchangeability in individual patients. Comparisons with follow-up DWI should consider the reference ADC threshold and collateral status.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-19",
-      "authors": [
-        "Kim SY",
-        "Shin BS",
-        "Kang HG"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113400",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243051",
-      "title": "Imaging response assessment in metastatic breast cancer using RECIST 1.1 and PERCIST: A call for dual time-frame reporting.",
-      "abstract": "BACKGROUND: RECIST 1.1 (CT) and PERCIST (FDG-PET) provide standardized frameworks for oncologic response assessment, but their use in routine longitudinal imaging may be difficult to translate into clinically intuitive reports. We aimed to describe an interpretational challenge observed during structured response evaluation in metastatic breast cancer (mBC) and to propose a complementary reporting approach. METHODS: This exploratory retrospective analysis included patients with mBC undergoing serial FDG-PET/CT examinations at a tertiary referral center between 2017 and 2025. Inclusion required at least two FDG-PET examinations. Time-matched CT examinations were included when available. Response was retrospectively categorized according to RECIST 1.1 and PERCIST during chronological review of imaging examinations. RESULTS: Fifty-one patients with 183 FDG-PET and 192 CT scans were included. During longitudinal assessment, formal progression according to RECIST 1.1 or PERCIST did not always correspond to deterioration compared with the immediately preceding examination. This discrepancy reflects that progression is defined relative to baseline or nadir, whereas clinical interpretation often relies on interval change. We therefore propose a complementary dual time-frame reporting approach communicating both interval change and formal response status. In exploratory review, 6 of 24 FDG-PET examinations classified as progressive metabolic disease could be described using the proposed term \"unchanged-within-progressive metabolic disease\", reflecting unchanged findings since the prior examination despite persistent overall progression status. CONCLUSION: Derived in a mBC setting, a dual time-frame reporting approach may improve longitudinal interpretability and communication of treatment response without altering established RECIST 1.1 or PERCIST criteria. Further validation in larger oncologic cohorts is warranted.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-23",
-      "authors": [
-        "Andersson VL",
-        "Johnson K",
-        "Altena R",
-        "Skarping I"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113407",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242876",
-      "title": "A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.",
-      "abstract": "Directed forgetting is an active cognitive process that relies on both active inhibition of to‑be‑forgotten (TBF) information and selective rehearsal of to‑be‑remembered (TBR) information. However, whether these mechanisms are preserved in older adults remains unclear. We investigated the neural dynamics of directed forgetting in healthy older adults using electroencephalography (EEG) combined with representational similarity analysis (RSA) and time frequency analysis. Behaviorally, older adults showed a robust directed forgetting effect, with lower recognition accuracy for TBF than for TBR items. However, the RSA revealed no evidence of active downregulation of item-specific representations for TBF-forgotten (TBF-F) compared to TBR-forgotten (TBR-F) items. Instead, an early (0.1-0.3 s post‑cue) upregulation of item‑specific representations for TBR‑remembered (TBR-R) compared to TBF‑remembered (TBF-R) items was observed, accompanied by an increased theta/delta (2-7 Hz) activity. The theta/delta activity of the TBR-R in the left temporal pole predicted individual TBR recognition accuracy, whereas the theta/delta activity of the TBF-R in the right fusiform and precentral gyrus predicted TBF recognition accuracy, revealing a dissociation between intentional and unintentional memory. An alpha power (8-13 Hz) increase was observed for TBF cues, suggesting that alpha enhancement indexes a forgetting attempt that does not guarantee successful forgetting. These findings indicate that older adults preserve the behavioral forgetting effect but achieve it through a different mechanism, shifting from active inhibition to rapid early encoding pathways via selective rehearsal. This may reflect a compensatory strategy that preserves memory control in the aging brain despite age-related inhibitory decline.",
-      "journal": "Neuroimage",
-      "date": "2026-12-26",
-      "authors": [
-        "Pan C",
-        "Li F"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122411",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242747",
-      "title": "Intra-arterial oxidised cellulose: utility in endovascular haemorrhage control.",
-      "abstract": "OBJECTIVES: To describe the preparation and use of injectable oxidised cellulose slurry as a temporary intra-arterial embolic option for haemorrhage control, supported by retrospective service-evaluation data and clinical examples. METHODS: This single-centre retrospective service evaluation covered January 2010 to July 2026. Procedure reports were searched case-insensitively for \"surgicel\" to identify endovascular haemorrhage-control procedures using intra-arterial oxidised cellulose (Surgicel; Ethicon, Raritan, NJ, USA). Cases were categorised as monotherapy or adjunctive therapy. Immediate angiographic outcome, recurrent bleeding or reintervention within 30 days, and recorded complications were obtained from routine records. Follow-up to 30 days was complete for all included patients. RESULTS: Fifty-seven patients (29 male, 28 female; median age 66 years, range 8-92) underwent embolisation including oxidised cellulose slurry. It was used alone in 14 (25%) and adjunctively in 43 (75%). Technical success, defined as cessation of extravasation or target-vessel occlusion, was achieved in all 57 procedures. Rebleeding or reintervention within 30 days occurred in 9 (16%): 6 at another site, 2 target-territory recurrences associated with collateral supply, and 1 clinical bleed without a radiological source. One procedure-related complication was recorded (2%). Outcomes cannot be attributed to oxidised cellulose alone where another agent was used. CONCLUSIONS: Intra-arterial oxidised cellulose slurry is a practical, readily available option that may provide temporary endovascular haemorrhage control in selected cases. Prospective comparative data are required before broader safety or efficacy claims can be made. ADVANCES IN KNOWLEDGE: This report describes a stepwise preparation method and summarises early clinical service experience with oxidised cellulose slurry.",
-      "journal": "Br J Radiol",
-      "date": "2026-12-26",
-      "authors": [
-        "Alsusa H",
-        "Clackett W",
-        "White R",
-        "Zealley IA"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1093/bjr/tqag305",
-      "journal_tier": 2,
-      "impact": 2.8,
-      "section": "girisim",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242737",
-      "title": "Region-specific neurovascular coupling alterations after myocardial infarction: a multiparametric PET/MRI study.",
-      "abstract": "OBJECTIVES: To characterize regional neurovascular coupling (NVC) alterations after myocardial infarction (MI) and examine their associations with cerebral glucose metabolism, cognition, and cardiac remodeling. MATERIALS & METHODS: This study included patients with MI after percutaneous coronary intervention (PCI) and age-, sex-, and education-matched healthy controls (HCs). All participants underwent hybrid 18F-FDG brain PET/MR and neuropsychological assessment; patients with MI also underwent cardiac MR. Baseline brain PET/MR was performed approximately 2 months after PCI, and a subset underwent exploratory 1-year reassessment. NVC was quantified using the amplitude of low-frequency fluctuation-based neurovascular coupling index (NCIALFF). RESULTS: Forty-six patients with MI and 35 HCs were included; 24 patients completed follow-up. At baseline, patients with MI showed reduced cortical and increased cerebellar NCIALFF (all FDR-corrected p < 0.05). Regional NCI_ALFF correlated with cerebral glucose metabolism, Montreal Cognitive Assessment scores, and cardiac remodeling indices (r = -0.423 to 0.458; all p < 0.05). In the subgroup with follow-up, cortical NCIALFF increased and cerebellar NCIALFF decreased over 1 year, with the magnitude of the baseline differences generally attenuated at follow-up. MoCA scores improved (21.0 [20.0, 26.0] to 23.0 [21.5, 26.5], p = 0.002). Baseline right medial orbitofrontal NCIALFF showed exploratory discrimination of cognitive impairment (AUC = 0.801). CONCLUSIONS: MI is associated with region-specific NVC alterations related to cerebral metabolism, cognition, and cardiac remodeling. ADVANCES IN KNOWLEDGE: Multiparametric PET/MR may help detect early region-specific CBF-ALFF coupling alterations after myocardial infarction, even in the absence of overt regional cerebral perfusion abnormalities.",
-      "journal": "Br J Radiol",
-      "date": "2026-12-26",
-      "authors": [
-        "Zheng C",
-        "Si J",
-        "Cui Y",
-        "Qin R",
-        "Xiao K",
-        "Ma J",
-        "Sun C",
-        "PhD YY",
-        "Li J",
-        "Lu J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1093/bjr/tqag310",
-      "journal_tier": 2,
-      "impact": 2.8,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242734",
-      "title": "Diffusion Tensor Imaging-Derived Quantitative Microstructural Metrics for Assessment of Histological Grade and Muscle Invasion Status in Bladder Cancer.",
-      "abstract": "OBJECTIVES: Accurate preoperative determination of tumor grade and muscle invasion is essential for optimal management of bladder cancer (BC). This study evaluated the diagnostic performance of diffusion tensor imaging (DTI)-derived parameters in differentiating histological grade and muscle invasion in BC. METHODS: This prospective study included 102 patients with pathologically confirmed BC who underwent preoperative 3.0 T MRI, including DTI. Quantitative maps of mean diffusivity (MD), apparent diffusion coefficient (ADC), axial diffusivity (AD), radial diffusivity (RD), and fractional anisotropy (FA) were generated. Group comparisons were performed using the independent t test or Mann-Whitney U test and diagnostic performance was assessed using receiver operating characteristic (ROC) analysis. RESULTS: High-grade BC and muscle-invasive BC (MIBC) showed significantly lower MD, ADC, AD, and RD values than low-grade and non-muscle-invasive BC (NMIBC) (all P < .001). RD achieved the highest area under the ROC curve (AUC = 0.82) for grading, while AD demonstrated the best performance for identifying muscle invasion (AUC = 0.85). FA was higher in high-grade BC (P = .001), but not significant difference between MIBC and NMIBC (P = .105). CONCLUSIONS: DTI-derived quantitative parameters, particularly AD and RD, effectively differentiate tumor grade and invasion depth in BC. It may enhance diagnostic confidence and provide complementary microstructural insights. ADVANCES IN KNOWLEDGE: DTI-derived diffusivity metrics showed discriminatory performance for histological grade and muscle invasion in BC. RD and AD yielded the highest observed AUCs for distinguishing high-grade from low-grade tumours and MIBC from NMIBC, respectively.",
-      "journal": "Br J Radiol",
-      "date": "2026-12-26",
-      "authors": [
-        "Weng B",
-        "Zhang K",
-        "Kong L",
-        "Wen Z",
-        "Chen Y",
-        "Li M",
-        "Wang H",
-        "Guo Y",
-        "Cai Q"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1093/bjr/tqag274",
-      "journal_tier": 2,
-      "impact": 2.8,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242733",
-      "title": "Abdominopelvic Involvement of Burkitt Lymphoma in Children.",
-      "abstract": "Burkitt lymphoma is a highly aggressive subtype of non-Hodgkin lymphoma that commonly affects children and frequently involves the abdominopelvic region. Since it grows rapidly yet responds well to chemotherapy, early and accurate diagnosis is critical for achieving optimal outcomes. Burkitt lymphoma typically demonstrates a wide spectrum of abdominopelvic involvement. This pictorial essay retrospectively evaluates paediatric patients with histopathologically confirmed Burkitt lymphoma, accompanied by a review of the relevant literature. Here, our aim is to present the characteristic imaging findings of abdominopelvic Burkitt lymphoma in children using an organ-based approach. Additionally, this review outlines disease staging, differential diagnoses, and the comparative utility of current imaging modalities.",
-      "journal": "Br J Radiol",
-      "date": "2026-12-26",
-      "authors": [
-        "Togrul I",
-        "Ozcan HN",
-        "Oguz B",
-        "Haliloğlu M"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1093/bjr/tqag307",
-      "journal_tier": 2,
-      "impact": 2.8,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242308",
-      "title": "Accelerated Neuromelanin-Sensitive MRI at 3.0 and 5.0 T: Protocol Optimization and Quantitative Feasibility Using AI-Assisted Compressed Sensing and Deep Learning Reconstruction.",
-      "abstract": "BACKGROUND: Neuromelanin-sensitive MRI (NM-MRI) enables locus coeruleus (LC) assessment, but long scan times limit clinical use. The quantitative feasibility of accelerated NM-MRI using AI-assisted compressed sensing (ACS) with deep learning reconstruction (DLR) remains unclear. PURPOSE: To optimize ACS-DLR NM-MRI at 3.0 and 5.0 T and evaluate the quantitative feasibility of LC measures at 5.0 T. STUDY TYPE: Prospective. POPULATION: Thirty nine healthy volunteers (10 males, 29 females; range: 22-55 years). FIELD STRENGTH/SEQUENCE: 3.0 and 5.0 T NM-MRI: parallel imaging with acceleration factor 2 and ACS2-ACS5 with/without DLR; 3D gradient echo T1WI. ASSESSMENT: Objective image quality was assessed by two readers using signal-to-noise ratio (SNR) and contrast-to-noise ratio (CNR) in bilateral LC and substantia nigra. Subjective image quality was independently evaluated by three readers using a 5-point Likert scale. LC integrity and volume were quantified using peak signal difference and mask-based thresholding. STATISTICAL TESTS: Intraclass correlation coefficient (ICC), Fleiss' kappa, and Dice similarity coefficient (DSC) for inter-reader agreement; ANOVA or Friedman test; paired t-tests; correlation, and Bland-Altman analyses. p < 0.05 was considered statistically significant. RESULTS: Inter-reader agreement was good to excellent (ICC, 0.714-0.951; Fleiss' kappa, 0.714-0.897; DSC, 0.769-0.968). ACS2-DLR was selected at 3.0 T (42.6% time reduction) based on image quality and acquisition time. At 5.0 T, ACS2-DLR and ACS3-DLR were selected as quality-priority and efficiency-priority protocols (38.8% and 46.0% time reductions, respectively). Both optimized 5.0 T protocols showed significantly higher SNR (50.67-58.83 vs. 27.64-28.42), CNR (10.22-13.48 vs. 5.02-6.10), and subjective scores than 3.0 T ACS2-DLR. LC integrity and volume were lower at 3.0 T than at 5.0 T, with strong correlations (r = 0.742-0.845); no significant differences existed between the two 5.0 T protocols (p = 0.227 and 0.148). DATA CONCLUSION: ACS-DLR enables accelerated NM-MRI at both field strengths. Optimized 5.0 T protocols provide superior image quality and demonstrate preliminary feasibility for quantitative LC assessment in healthy volunteers. EVIDENCE LEVEL: 3. TECHNICAL EFFICACY: Stage: 2.",
-      "journal": "J Magn Reson Imaging",
-      "date": "2026-12-25",
-      "authors": [
-        "Bai M",
-        "Mei T",
-        "Liu Z",
-        "Zheng Y",
-        "Song Q",
-        "Miao Y",
-        "Zhou Y",
-        "Wang W"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jmri.70664",
-      "journal_tier": 2,
-      "impact": 3.3,
-      "section": "yapayzeka",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242259",
-      "title": "Practical Trade-Offs in Rapid Spoiled Gradient-Echo Protocols for Non-Contrast Functional Lung MRI at 3 T.",
-      "abstract": "PURPOSE: To assess practical trade-offs in flip angle, acquisition duration and receive RF coil configuration for rapid free-breathing 2D spoiled gradient-echo 1H functional lung MRI at 3 T. METHODS: Eight healthy volunteers and five participants with chronic obstructive pulmonary disease (COPD) underwent three repeat acquisitions at flip angles of 3°-18°. Ventilation and perfusion measures were derived using VOLVE and PREFUL MRI. At 5°, 250-image series were retrospectively truncated to 200, 150, 100, 50, 30, and 15 images, and each compared to the 250-image series using the intraclass correlation coefficient (ICC) and Pearson correlation. Three receive RF coil configurations were assessed across three coronal slices. RESULTS: Ventilation measures decreased with increasing flip angle, whereas perfusion measures increased using both analysis methods (∣r∣ ≥ 0.97 for ventilation and r = 0.83-0.98 for perfusion). Repeat variability generally increased with flip angle for ventilation measures and decreased for perfusion measures. A 5°-7° flip angle provided a balance for ventilation and perfusion assessment. Several ventilation measures remained robust at 150 images (34 s), while timing and perfusion measures required longer series; very short series produced unstable values. Supporting the anterior coil caused small slice-dependent changes in SNR and ventilation measures with negligible breathing-associated modulation of phantom signal. CONCLUSION: A 5°-7° flip angle and 250 images (~1 minute per slice) are recommended as a practical trade-off for ventilation and perfusion assessment; 150 images (34 s) may suffice for ventilation-only studies. The anterior receive RF coil may be supported for participant comfort if coil geometry is standardized across participants and visits.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Peggs ZJT",
-        "Bolton CE",
-        "Hall IP",
-        "Gowland PA",
-        "Francis ST"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70732",
-      "journal_tier": 2,
-      "impact": 3.0,
       "section": "toraks",
       "score": 60.0,
       "score_parts": {
@@ -511,275 +95,159 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43242257",
-      "title": "Accelerated Quantitative T1 and Macromolecular Proton Fraction in the Human Brain at 3 T.",
-      "abstract": "PURPOSE: To compare CAIPIRINHA Deep Learning (CAIPI-DL) and Compressed Sensing (CS) acceleration strategies against conventional CAIPIRINHA (CAIPI) with the goal of enabling substantial acceleration of a 1-mm isotropic joint T1-Macromolecular Proton Fraction (MPF) quantitative brain protocol. METHODS: A prototype SPGR multi-echo sequence with optional, tunable MT preparation was used with B1 + mapping correction. Six healthy subjects underwent the protocol and one completed three sessions. Joint T1-MPF fitting accounted for dipolar order cancellation and macromolecular RF saturation effects. CAIPI, CAIPI-DL, and CS were evaluated at three progressively increasing acceleration factors. Performances were compared through noise estimation in the weighted dataset, dispersion analysis in quantitative maps plus inter-strategy and inter-session reproducibility of median estimates. RESULTS: CAIPI-DL achieved the greatest noise reduction in the weighted images, followed by CS. Both CAIPI-DL and CS reduced dispersion in quantitative maps. All strategies showed noise and dispersion amplification in deeper brain regions. CAIPI-DL T1-MPF ROI-wise median estimates agreed with CAIPI's. CS demonstrated the highest single-subject inter-session reproducibility, with variations under 2.9%. Higher lesion and lower NAWM T1-MPF estimates were preserved across CAIPI and CAIPI-DL 3 × 3 in preliminary clinical assessment. CONCLUSION: At the highest acceleration, CS 9 provided the best quantitative robustness, with superior single-subject reproducibility and lower dispersion of regional quantitative estimates compared to CAIPI. In contrast, CAIPI-DL 9 showed reduced reproducibility, particularly in deeper brain regions, but remained advantageous for high-SNR applications by improving noise levels in weighted images and lowering apparent dispersion in quantitative maps while preserving consistency with conventional CAIPI reconstructions.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Masliah A",
-        "Soustelle L",
-        "Girard OM",
-        "Guye M",
-        "Nickel D",
-        "Duhamel G",
-        "Anders R",
-        "Rapacchi S",
-        "Troalen T"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70718",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242239",
-      "title": "Free-Breathing Dynamic Approach for Rapid T1 Measurement (DART) of Whole-Heart Myocardium During Early Gadolinium Enhancement Phase: A Feasibility and Pilot Study.",
-      "abstract": "PURPOSE: Cardiac MRI during the early gadolinium enhancement (EGE) period shows promise for quantifying myocardial salvage and microvascular injuries. This study aims to develop a Dynamic Approach for Rapid T1 mapping (DART) to quantify dynamic T1 values with whole-heart coverage, improving the capability of myocardial tissue characterization during EGE. METHODS: Free-breathing DART utilizes saturation-recovery prepared multi-slice single-shot imaging with a balanced steady-state free precession readout and incorporates slice tracking for respiratory motion compensation. Nine slices are interleaved during acquisition to span the ventricles. DART captures the rapid dynamic signal enhancement observed early in EGE with a fixed saturation recovery time. After contrast agent concentration stabilizes, equilibrium magnetization is estimated using multiple T1 weightings achieved with variable saturation delays. The estimated equilibrium magnetization is then used to bolster the dynamic T1 calculation. The sequence was optimized and validated through simulation, phantom experiments, and in vivo normal volunteers. A pilot study was conducted in patients with diverse cardiac pathologies. RESULTS: Phantom experiments showed good agreement in measured T1 with IR-SE (r = 0.92, R2 = 0.99) and T1 remained stable across the 10-minute acquisition. Homogeneous dynamic T1 maps were obtained in non-contrast in vivo scans, with an average myocardial T1 of 1474.6 ±  45.6 ms at 3.0 T. DART identified differences in contrast agent kinetics during EGE in patients from normal cohort. Focal LGE-positive lesions differed from remote myocardium and diffuse changes showed global disparities. CONCLUSIONS: DART enables dynamic T1 mapping with whole-heart coverage during EGE, demonstrating distinct dynamic responses across myocardial pathologies.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Liu B",
-        "Guo R",
-        "Xiang Z",
-        "Xiao J",
-        "Wang Y",
-        "Peng Y",
-        "Jiang Y",
-        "Guo R",
-        "Kong X",
-        "Herzka DA",
-        "Ding H"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70726",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "toraks",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242191",
-      "title": "Peripheral Nerve Stimulation Optimized Pulses for EPI (POPE) Allows High-Resolution fMRI.",
-      "abstract": "PURPOSE: Thanks to recent improvements in MRI gradient design and amplifiers, advanced MRI scanners are now routinely utilizing slew rates of several hundred T/m/s. However, full gradient performance cannot be exploited in high-resolution EPI due to peripheral nerve stimulation (PNS) limits. We aim to characterize and mitigate these PNS constraints using a simple sequence modification: PNS-optimized EPI gradient pulse shapes. METHODS: PNS-Optimized Pulses for EPI (POPE): we selectively reduce the slew rate of gradient pulses at periods of high predicted PNS spikes, while leaving the rest of the waveform unchanged. PNS sensation was evaluated. RESULTS: POPE allows 7%-39% faster EPI imaging at 1-0.3 mm resolutions without exceeding predicted PNS. With such improvements, POPE allows robust 0.3 mm isotropic fMRI protocols on a clinical 7 T with whole-body gradients that would have exceeded safety limits without it. CONCLUSION: POPE facilitates locally precise fMRI activation mapping on clinical 7 T scanners within regularly approved limits at a spatial resolution that was previously unattainable due to PNS limitations.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Huber RL",
-        "Rattenbacher D",
-        "Guerin B",
-        "Hong H",
-        "Pizzuti A",
-        "Gulban OF",
-        "Lo WC",
-        "Mareyam A",
-        "Droppa K",
-        "Yao J",
-        "Analoro C",
-        "Wighton P",
-        "Feinberg D",
-        "Wald LL",
-        "Stirnberg R"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70723",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242190",
-      "title": "ArbEPI: 3D-EPI Sequences From Arbitrary 2D Sampling Masks, With Multiscale Low-Rank Reconstruction for fMRI.",
-      "abstract": "Three-dimensional echo-planar imaging (3D-EPI) enables whole-brain fMRI with intrinsic SNR advantages and a 2D phase-encoding plane that admits arbitrary, time-varying   k y    -   k z    sampling. Time-varying sampling with incoherent (e.g., pseudorandom) patterns produces spatiotemporally incoherent aliasing that is well-suited to multiscale low-rank (MSLR) reconstruction, but two barriers limit progress: implementing arbitrary   k y    -   k z    - t  sampling requires nontrivial pulse sequence programming, and the question of how to exploit MSLR reconstruction in 3D-EPI fMRI (e.g., which sampling patterns are most effective, which low-rank model suits fMRI, and how the regularization should be chosen) remains open and difficult to investigate without flexible tools. We present ArbEPI, a MATLAB/Pulseq toolbox that converts 2D   k y    -   k z    sampling masks into gradient-feasible sequences executable on any Pulseq-compatible scanner. We also present an open-source Julia toolbox for exploring global, local, and multiscale low-rank models in 3D-EPI fMRI reconstruction. We validate the framework on a GE 3 T scanner using conventional CAIPI and time-varying Poisson-disc (PD) sampling. Sharing a single scaled blip waveform keeps the sequence representation compact for arbitrary masks, and both sequences run at the same 0.8 s volume TR despite fundamentally different   k y    -   k z    structures. PD sampling produces more incoherent, noise-like aliasing than CAIPI, and preliminary finger-tapping results suggest that MSLR reconstruction can suppress the resulting time-varying aliasing, though a systematic study of sampling patterns and reconstruction parameters remains important future work. Together, these vendor-neutral, open tools are designed to enable rapid experimentation with arbitrary sampling and low-rank reconstruction in 3D-EPI fMRI.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Fung RTL",
-        "Lobos RA",
-        "Fessler JA",
-        "Zaitsev M",
-        "Noll DC",
-        "Nielsen JF"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70725",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242861",
-      "title": "DCa-CMCT: Dynamic confidence-aware CNN-Mamba cross-teaching for semi-supervised medical image segmentation.",
-      "abstract": "Precise medical image annotation requires expertise and is labor-intensive and costly. Semi-supervised medical image segmentation reduces this annotation burden but faces two challenges. First, single or homogeneous models may struggle to capture local details and long-range dependencies, while CNN-Transformer cross-teaching adds computational demands. Second, noisy pseudo-labels can compromise learning from unlabeled images, particularly around ambiguous anatomical boundaries. To address these challenges, we propose Dynamic Confidence-Aware CNN-Mamba Cross-Teaching (DCa-CMCT). The framework combines U-Net and U-Mamba to learn complementary local and global representations through output-level cross-teaching. A dynamic confidence threshold and threshold-relative ReLU soft weighting exclude low-confidence pseudo-labels and assign graded supervision weights to accepted regions. Experiments on ACDC, CLCPS, and Airways evaluate 5% and 10% labeling budgets. At 10% labeling, DCa-CMCT achieves the highest mean Dice among the compared semi-supervised methods on all three datasets and the lowest mean 95th-percentile Hausdorff distance (HD95) on CLCPS and Airways. On ACDC, it achieves 90.37% Dice, 82.87% Jaccard, 3.46-voxel HD95, and 0.96-voxel average surface distance (ASD) using seven labeled training patients. Compared with ALHVR, HD95 and ASD are lower by 0.36 and 0.25 voxels, respectively. These results demonstrate the effectiveness of DCa-CMCT for semi-supervised medical image segmentation under limited annotation.",
-      "journal": "Comput Med Imaging Graph",
-      "date": "2026-12-16",
-      "authors": [
-        "Wang H",
-        "Wu Z",
-        "Zhang W",
-        "Ma C",
-        "Han S",
-        "Wu D"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.compmedimag.2026.102851",
-      "journal_tier": 3,
-      "impact": 5.4,
-      "section": "egitim",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242343",
-      "title": "Low-Intensity Focused Ultrasound Attenuates Migraine-Like Behaviors with Associated Reductions in Neuroinflammatory Responses in Mice.",
-      "abstract": "OBJECTIVES: Migraine is a highly disabling neurological disorder that markedly impairs daily functioning and quality of life, and inflammatory signaling is closely associated with migraine-related pain sensitization. Low-intensity focused ultrasound (LIFU) is a noninvasive neuromodulation technique with the potential to modulate pain-related neural activity. This study therefore investigated whether LIFU could attenuate migraine-like behaviors in mice and characterized the accompanying inflammatory and activity-associated neuronal responses. METHODS: Twenty-four female C57BL/6J mice were assigned to the Control, CGRP, and CGRP + LIFU groups. Migraine-like behaviors were induced by intraperitoneal administration of α-CGRP. LIFU was targeted bilaterally to the primary motor cortex (M1). Periorbital and hind paw mechanical thresholds were assessed at baseline and after model induction/intervention using von Frey filaments, and facial scratching and grooming behaviors were recorded. Tumor necrosis factor α (TNF-α) and interleukin 6 (IL-6) levels in serum and cortical tissue were measured by enzyme-linked immunosorbent assay. c-Fos immunofluorescence was evaluated in the M1 and the trigeminal nucleus caudalis (TNC). The expression of TNF-α and IL-6 mRNA in the TNC was determined by quantitative polymerase chain reaction. Hematoxylin and eosin staining and semiquantitative histopathological scoring were performed in the M1 target region and TNC to assess detectable histopathological injury. RESULTS: Baseline periorbital and hind paw mechanical thresholds were comparable among the 3 groups. Compared with the Control group, model induction decreased periorbital and hind paw mechanical thresholds and increased facial scratching/grooming behaviors (p < .05). Serum and cortical TNF-α and IL-6 levels, c-Fos expression in M1 and the TNC, and TNF-α and IL-6 mRNA expression in the TNC were also increased (p < .05). Compared with the model group, LIFU treatment increased mechanical thresholds, reduced facial scratching/grooming behaviors, and decreased these inflammatory and activity-associated neuronal responses (p < .05). H&E staining and semiquantitative histopathological assessment showed no detectable histopathological injury in M1 or the TNC under the applied LIFU conditions. CONCLUSION: LIFU reduced α-CGRP-induced migraine-like behaviors in mice and was associated with reduced inflammatory and neuronal activity-related responses in M1 and the TNC. These findings provide an experimental basis for further investigation of LIFU as a potential noninvasive intervention for migraine-related pain.",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-26",
-      "authors": [
-        "Chen J",
-        "Xiang Y",
-        "Chen Y",
-        "Zhan J",
-        "Liu Q",
-        "Wang Y"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70609",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "genel",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43242296",
-      "title": "Making Diagnostic Reasoning Visible in Ultrasound Case Discussions.",
-      "abstract": "",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-25",
-      "authors": [
-        "Lu K"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70605",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "genel",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243050",
-      "title": "High diagnostic accuracy, but what about measurement comparability? A comment on pediatric ultrasound-derived fat fraction.",
-      "abstract": "",
+      "pmid": "43243680",
+      "title": "Prognostic value of contrast-enhanced CT-based three-dimensional body composition metrics for recurrence-free and overall survival in gastric cancer: A multicenter study.",
+      "abstract": "OBJECTIVE: To assess associations of contrast-enhanced CT (CE-CT)-derived three-dimensional (3D) body composition metrics with recurrence-free survival (RFS) and overall survival (OS) in gastric cancer and their incremental value over conventional L3 two-dimensional (2D) metrics. METHODS: This multicenter retrospective study included patients who underwent radical gastrectomy for gastric cancer at two institutions from June 2014 to May 2024. Automated segmentation of portal venous CE-CT images quantified T10-L3 3D skeletal muscle (SM), subcutaneous adipose tissue (SAT), visceral adipose tissue (VAT), intermuscular adipose tissue (IMAT), and total adipose tissue, normalized to T10-L3 body volume. Cox models evaluated associations with RFS and OS. Incremental value over 2D metrics was assessed in terms of model fit using the Akaike information criterion (AIC) and likelihood ratio tests (LRTs), and discrimination using the C-index. RESULTS: Among 1,130 patients, higher 3D normalized SM was associated with better RFS (HR, 0.86; 95% CI, 0.77-0.97; p = 0.013) and OS (HR, 0.86; 95% CI, 0.75-0.99; p = 0.032) in univariate analysis. Higher 3D normalized SAT, IMAT, and total adipose tissue were associated with better RFS (HR range, 0.81-0.85; all p < 0.05) and OS (HR range, 0.72-0.83; all p < 0.05) in models adjusted for 3D normalized SM alone or for both 3D normalized SM and clinical factors. For 3D normalized VAT, the associations with better RFS (HR, 0.85; p = 0.024) and OS (HR, 0.84; p = 0.040) were statistically significant only after adjustment for both 3D normalized SM and clinical factors. Compared with 2D models, 3D models showed greater AIC reductions relative to the clinical base model, with ΔAIC ranging from - 10.78 (95% CI, -31.93 to - 0.45) to - 5.00 (95% CI, -20.41 to 1.57) for RFS (LRT p ≤ 0.008) and from - 9.81 (95% CI, -31.57 to 0.23) to - 2.65 (95% CI, -16.01 to 1.95) for OS (LRT p ≤ 0.031). Clinical models incorporating 3D metrics had C-indices of 0.756-0.759 for RFS and 0.767-0.774 for OS, with limited gains over those incorporating corresponding 2D metrics (ΔC-index ranging from 0.002 [95% CI, -0.001 to 0.005] to 0.004 [95% CI, -0.002 to 0.013]; all p ≥ 0.05). CONCLUSION: CE-CT-derived 3D body composition metrics, particularly adipose-related metrics adjusted for skeletal muscle reserve, were associated with RFS and OS after radical gastrectomy for gastric cancer. Multi-segment 3D analysis provided more prognostic information than single-slice 2D analysis.",
       "journal": "Eur J Radiol",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "authors": [
+        "Zhang J",
+        "Wang X",
+        "Wang L",
+        "Wang B",
+        "Jiang S",
         "Zhang Z",
-        "MMed QL"
+        "Zhang D",
+        "Lu Y",
+        "Yu J"
       ],
       "pubtypes": [
-        "Letter"
+        "Journal Article"
       ],
-      "doi": "10.1016/j.ejrad.2026.113428",
+      "doi": "10.1016/j.ejrad.2026.113409",
       "journal_tier": 2,
       "impact": 3.2,
-      "section": "pediatri",
-      "score": 30.0,
+      "section": "abdomen",
+      "score": 60.0,
       "score_parts": {
         "journal": 60,
-        "pubtype": -30,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
       "abstract_tr": ""
     },
     {
-      "pmid": "43242338",
-      "title": "Predictor Scaling and Performance Reporting in an Ultrasound-Based Kidney Transplant Prognostic Model.",
-      "abstract": "",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-26",
+      "pmid": "43243678",
+      "title": "Multimodal prediction and rapid risk scoring for early hematoma expansion in deep spontaneous intracerebral hemorrhage.",
+      "abstract": "AIMS: Early hematoma expansion (HE) prediction in intracerebral hemorrhage (ICH) requires image processing and has limited cross-center generalizability. We aimed to evaluate routine CT report text for multimodal HE prediction and develop a bedside score. METHODS: This multicenter retrospective study included patients with deep spontaneous ICH from three hospitals. Two centers formed the development cohort and one served as the external test cohort. Six models using Clinical, Report Text, deep learning (DL) Imaging, and their combinations were compared. SHAP guided model interpretation, and a seven-item bedside score was derived from clinically interpretable, routinely available predictors and compared with emergency physicians. Comparisons included established HE scores and emergency physician judgments. RESULTS: Among 478 patients, Report Text achieved an area under the curve (AUC) of 0.717 in external testing, similar to Clinical (0.715) and DL Imaging (0.714). Full Multimodal achieved the highest AUC of 0.808 (95% CI, 0.720-0.896) with specificity of 0.908. The bedside score achieved an AUC of 0.736 (95% CI, 0.642-0.831), sensitivity of 0.784, and negative predictive value of 0.925. Its AUC exceeded those of the BRAIN (0.606) and HEP (0.554) scores. Full Multimodal outperformed all junior physicians after Holm correction. CONCLUSIONS: Our Multimodal model supported individualized HE risk estimation, while the bedside score enabled rapid risk stratification without additional computational image processing. Report Text provided complementary predictive information.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-25",
       "authors": [
-        "Chen X",
-        "Huang P",
-        "Xu Z"
+        "Mo Q",
+        "Wu R",
+        "Yang S",
+        "Chen Y",
+        "Tao Y",
+        "Jin S",
+        "Wang Y",
+        "Lv X",
+        "Hu S",
+        "Mo J",
+        "Yan Z",
+        "Zhao G"
       ],
       "pubtypes": [
-        "Letter"
+        "Journal Article"
       ],
-      "doi": "10.1002/jum.70611",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "abdomen",
-      "score": 5.0,
+      "doi": "10.1016/j.ejrad.2026.113442",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "neuro",
+      "score": 60.0,
       "score_parts": {
-        "journal": 35,
-        "pubtype": -30,
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43243677",
+      "title": "The clinical risks of withholding or delaying CT: a full-text extraction method for mapping the evidence.",
+      "abstract": "PURPOSE: Limited published evidence compares the clinical risks of not performing or delaying CT with those associated with radiation exposure. This study tests a methodology for extracting and mapping published estimates of these consequences. METHODS: We identified 1314 PubMed records covering seven acute conditions and eight lower-yield CT indications. A locally run large language model (Qwen2.5, 7 billion parameters) extracted quote-grounded estimates, classified as delay-related harm, diagnostic yield or other by the model and a keyword rule. Values were checked automatically against their quotations, and recovery of hand-curated reference estimates was assessed. RESULTS: Full texts were obtained for 1230 records (93.6%), yielding 654 quote-grounded estimates. The classifiers agreed on 50.0% (kappa = 0.28); the keyword rule matched human labels more often than the model (31 versus 17 of 40). Of 187 direct estimates, 29 were removed because their values were absent from their quotations, leaving 158 from 107 studies: 145 on diagnostic yield, none measuring changes in management, and 13 on harm (10 studies). Only 30 of 75 hand-curated reference estimates were recovered. Two harm estimates, from one whole-body CT study in major trauma, compared performing with withholding CT; six addressed delayed diagnosis and five delayed treatment. CONCLUSIONS: Quote-grounded extraction with automated source checks offers an auditable method for mapping this evidence but recovered fewer than half of reference estimates. Evidence on withholding CT was limited in the retrieved sample, which does not show that it is absent, and the findings do not permit quantitative comparison with radiation risk.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Surdas S",
+        "Rehani MM"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113437",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "yapayzeka",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43243675",
+      "title": "Differentiating T2WI-hypointense transition zone lesions at 5 T: an exploratory comparison of time-dependent diffusion MRI with other quantitative techniques.",
+      "abstract": "BACKGROUND: Distinguishing prostate cancer (PCa) from benign prostatic hyperplasia (BPH) in T2WI-hypointense transition zone (TZ) lesions remains challenging due to overlapping signal characteristics and apparent diffusion coefficient values. METHODS: In this prospective study, 42 patients (mean age, 68 ± 7 years) with 46 histologically confirmed TZ lesions (31 BPH, 15 PCa) underwent 5 T MRI including multi-b-value DWI, time-dependent diffusion MRI (td-d MRI), comprising pulsed gradient spin-echo (PGSE; 0 Hz) and oscillating gradient spin-echo (OGSE) at 36 and 57 Hz, and amide proton transfer-weighted imaging (APTWI). Two blinded radiologists delineated lesions on T2WI and extracted quantitative parameters. Histopathological correlation was established via systematic 24-core biopsy with sector matching. Diagnostic performance was assessed using receiver operating characteristic (ROC) curve analysis with DeLong's test for area under the curve (AUC) comparison. Spearman correlation and intraclass correlation coefficients (ICC) were used for inter-parameter relationships and inter-reader agreement. Significance level: P < 0.05. RESULTS: DKI-derived mean diffusivity (MD) and td-d MRI-derived D36Hz demonstrated numerically higher AUCs than standard ADC (0.928), although the incremental diagnostic differences were not statistically significant. PSAD yielded moderate diagnostic value (AUC = 0.804), while APTWI parameters showed limited discriminative ability (AUCs: 0.560-0.592). Correlation analysis showed that MD and D36Hz were moderately correlated (ρ = 0.580), whereas APT_min was statistically independent of all diffusion-derived parameters (all |ρ| < 0.10). Inter-reader agreement was good to excellent for most parameters (ICC range: 0.701-0.986). CONCLUSION: In this exploratory 5 T cohort, MD and D36Hz provided preliminary microstructural characterization and showed numerically higher AUCs than standard ADC, but no significant differences were observed among the three. They may serve as exploratory adjunctive tools but are not yet ready for clinical scoring systems and require further validation for distinguishing low-grade tumors from benign lesions.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Shen L",
+        "Zhang Z",
+        "Xiong T",
+        "Niu Y",
+        "Wang L",
+        "Xu H",
+        "Wang K",
+        "Yu D",
+        "Li H",
+        "Yang Z"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113421",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "abdomen",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43243995",
+      "title": "Corrigendum to \"Dynamic MR imaging of cerebrovascular perfusion during bicycling exercise\" [NeuroImage 250 (2022) 118961].",
+      "abstract": "",
+      "journal": "Neuroimage",
+      "date": "2026-12-27",
+      "authors": [
+        "Mast IH",
+        "Baas KPA",
+        "Jørstad HT",
+        "Wood JC",
+        "Nederveen AJ",
+        "Bakermans AJ"
+      ],
+      "pubtypes": [
+        "Published Erratum"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122412",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "neuro",
+      "score": -40.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -100,
         "recency": 0.0
       },
       "tier": 3,
