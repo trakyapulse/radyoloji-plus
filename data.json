@@ -1,253 +1,69 @@
 {
-  "updated": "2026-12-28T15:12:18+00:00",
+  "updated": "2026-12-29T14:17:38+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 8,
+  "count": 2,
   "tier1_count": 0,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
     {
-      "pmid": "43243679",
-      "title": "Wearable ultrasound devices for assessing volume status and fluid responsiveness in adults: A systematic review.",
-      "abstract": "BACKGROUND AND OBJECTIVES: About half of haemodynamically unstable patients do not increase stroke volume in response to fluid, yet fluid is given without measuring its effect. Wearable ultrasound patches applied to the neck or chest could provide continuous, operator-independent haemodynamic information. We reviewed evidence for three distinct endpoints: volume status, preload assessment and fluid responsiveness. METHODS: We searched Europe PMC to 1 November 2026 and, on 13 December 2026, Embase, IEEE Xplore and backward and forward citation searching in OpenAlex (PROSPERO CRD420261558932). Adults were eligible if a wearable, patch-based or conformal ultrasound device measured a volume-related variable. Risk of bias was appraised with design-matched tools. Heterogeneity and dataset overlap precluded meta-analysis; synthesis was narrative. RESULTS: Forty-seven reports (2018-2026) were included; most new reports mapped to existing cohorts and overlapping publications were traced to eight cohorts. In volunteers (two cohorts, maxima 27 and 20 participants), carotid indices tracked stroke-volume change (AUC 0.77-0.98); in one cohort (n = 11) they detected moderate-to-severe hypovolaemia. In stable patients, post-induction hypotension was predicted in one cohort of 75 and non-invasive central venous pressure estimated in two cohorts of 349 and 65; trauma deployment was feasible in 33. No study measured patient-important outcomes; level-C evidence in unstable patients was absent. CONCLUSIONS: Wearable ultrasound tracks preload-related variables accurately in controlled settings, but one device and one research group dominate and datasets overlap. No evidence supports clinical utility in haemodynamically unstable patients. Multicentre, outcome-linked studies with standardised reporting are needed.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-25",
+      "pmid": "43245335",
+      "title": "Parsimonious Evidence Modeling for Retrieval-Based Multimodal Medical Diagnosis.",
+      "abstract": "Retrieval-based systems support medical diagnosis by retrieving similar historical patients as exemplar evidence, mirroring how clinicians refer to prior cases during decision-making. However, most existing methods rely on coarse aggregation mechanisms that indiscriminately fuse retrieved features, often mixing shared and modality-specific diagnostic information while introducing redundant support and conflicting evidence into the final prediction. To address this issue, we propose MedEviX, a parsimonious evidence modeling framework for retrieval-based multimodal medical diagnosis, which encourages the model to retain compact yet diagnostically sufficient evidence from retrieved cohorts. Specifically, MedEviX disentangles multimodal representations to separately model shared and modality-specific diagnostic information, compresses the diagnostic context to facilitate selective evidence utilization, and quantifies the diagnostic contribution of each retrieved case. By distilling compact, diagnosis-relevant evidence rather than indiscriminately aggregating all retrieved cases, MedEviX achieves reliable prediction with granular, instance-level evidence attribution. On OASIS-3, ABIDE, and CMMD, MedEviX achieves test-set Macro-F1 scores of 0.356±0.010, 0.787±0.022, and 0.795±0.006, exceeding the best competing Macro-F1 scores by 0.075, 0.031, and 0.064, respectively. These findings highlight the effectiveness of parsimonious evidence modeling in improving diagnostic performance while providing quantified and interpretable neighbor-level evidence.",
+      "journal": "IEEE Trans Med Imaging",
+      "date": "2026-12-28",
       "authors": [
-        "Kong S",
-        "Ma Y"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113441",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "neuro",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243676",
-      "title": "Quantitative CT and related image analyses for body composition and skeletal assessment in type 2 diabetes mellitus: A narrative review.",
-      "abstract": "Adults with type 2 diabetes mellitus (T2DM) have an increased risk of fragility fractures even when areal bone mineral density is normal or elevated. This narrative review examines the clinical value of axial quantitative computed tomography (QCT) and related image analyses for assessing body composition and skeletal health in T2DM. Calibrated QCT measures vertebral volumetric bone mineral density. On the same abdominal CT images, tissue segmentation delineates visceral fat, subcutaneous fat and skeletal muscle, while muscle attenuation provides additional information about muscle composition. CT estimates of liver and pancreatic fat have been associated with markers of insulin resistance, although absolute values depend on the measurement method. In selected cohorts undergoing coronary imaging, adding CT measures of hepatic steatosis or intrathoracic adiposity to models incorporating coronary imaging findings improved discrimination for cardiovascular events. Within vertebral bodies, regional analysis can reveal focal areas of low density despite a normal mean density. Finite element models combine bone geometry and density to estimate strength under specified loads. Whether these measures improve fracture prediction beyond clinical risk factors and dual-energy X-ray absorptiometry remains uncertain. Reviewing existing CT scans for vertebral fractures can identify skeletal fragility that densitometry alone may miss. Prospective studies should determine whether combining skeletal and body composition measures improves the selection of patients for further fracture risk evaluation.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-24",
-      "authors": [
-        "Li Y",
-        "Liu Y",
-        "Zhang L",
-        "Zhao J"
-      ],
-      "pubtypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113439",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "toraks",
-      "score": 70.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 10,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243681",
-      "title": "Ultrafast multi-arterial phase acquisition for gadoxetic acid-enhanced liver MRI: Improved arterial-phase imaging success rate.",
-      "abstract": "PURPOSE: To evaluate the success rate of arterial phase imaging with ultrafast multi-arterial phase gadoxetic acid-enhanced MRI using artificial intelligence-accelerated compressed sensing. METHODS: This single-center retrospective study included consecutive patients who underwent gadoxetic acid-enhanced MRI. Seventeen patients underwent single-arterial phase imaging (13 s/phase), and 37 underwent triple-arterial phase imaging acquired within a single 12-second breath-hold (4 s/phase). Two independent radiologists qualitatively assessed motion artifacts using a 4-point scale and evaluated the adequacy of scan timing using a 3-point scale. The contrast-to-noise ratios (CNRs) of the liver, portal vein, pancreas, renal cortex, and aorta were compared between the single- and multi-arterial phase groups. RESULTS: Among 54 patients (mean age, 68.2 years; 33 men and 21 women), the success rate for obtaining an optimal arterial phase was significantly higher in the multi-phase group than in the single-phase group for both readers (reader 1: 89.2% vs. 52.9%, P = 0.005; reader 2: 94.6% vs. 70.6%, P = 0.03). Transient severe motion artifacts were observed in 5.4% vs. 23.5% of examinations for reader 1 (P = 0.07) and 0% vs. 17.6% for reader 2 (P = 0.03). The CNR did not differ significantly between groups for any structure (all P ≥ 0.12). CONCLUSION: An ultrafast multi-arterial phase protocol using artificial intelligence-accelerated compressed sensing was associated with a significantly higher success rate of arterial phase in gadoxetic acid-enhanced MRI.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-23",
-      "authors": [
-        "Suzuki R",
-        "Funayama S",
-        "Ozaki K",
-        "Tanahashi Y",
-        "Kutsuna M",
-        "Yoshizawa N",
-        "Ichikawa S",
-        "Goshima S"
+        "Wu F",
+        "Zhang H",
+        "Yang P",
+        "Wang J",
+        "Zhou F",
+        "Yin J",
+        "Jing J"
       ],
       "pubtypes": [
         "Journal Article"
       ],
-      "doi": "10.1016/j.ejrad.2026.113432",
+      "doi": "10.1109/TMI.2026.3768678",
+      "journal_tier": 1,
+      "impact": 10.6,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43245089",
+      "title": "Respiratory-gated total-body positron emission tomography: the feasibility of fast imaging.",
+      "abstract": "OBJECTIVES: Respiratory-gated imaging traditionally requires prolonged acquisitions due to limited count statistics, preventing clinical use. The high-sensitivity long axial field-of-view (LAFOV) PET/CT scanner provides sufficient counts enabling fast imaging. This study investigates the feasibility of a fast respiratory-gated protocol using a LAFOV scanner in patients with suspected malignancies. METHODS: Seventy-six patients underwent 10-minute list-mode total-body [18F]FDG PET/CT with respiratory waveforms recorded. Four reconstructions were performed: Ungated-10 and Ungated-5 (standard 10- and 5-minute data), and Gated-10 and Gated-2 (10- and 2-minute respiratory-gated data). Respiratory gating utilized ∼50% of coincidences (quiescent phase). Image quality and lesion quantification were compared using both objective metrics and 6-point Likert visual scores from two board-certified nuclear-medicine physicians. RESULTS: Gate-10 detected more lesions (96.2%) than Ungated-10 (92.1%) and Ungated-5 (90.9%; both P < 0.001), with no significant difference compared with Gated-2 (94.0%, P = 0.121). Compared with ungated images, Gated-10 yielded larger SUVmax/mean/peak, tumor-to-background contrasts, but smaller metabolic tumor volume (P < 0.05), particularly for lesions in lower lung and upper liver. No significant differences in these quantifications were observed between Gated-10 and Gated-2. Gated images exhibited higher background noise but remained clinically acceptable. CONCLUSION: Two-minute respiratory-gated total-body PET demonstrates technical feasibility, yielding lesion detectability and quantitative metrics similar to 10-minute gated imaging under the studied conditions. While these findings are promising, further comprehensive clinical validation is required before routine clinical implementation. ADVANCES IN KNOWLEDGE: The high-sensitivity LAFOV PET/CT scanner demonstrates the technical feasibility of 2-minute respiratory-gating protocol, providing preliminary data to support further clinical evaluation.",
+      "journal": "Br J Radiol",
+      "date": "2026-12-28",
+      "authors": [
+        "Liu G",
+        "Hou X",
+        "Shi Y",
+        "Yu H",
+        "Spencer BA",
+        "Nardo L",
+        "Chen S",
+        "Shi H"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1093/bjr/tqag308",
       "journal_tier": 2,
-      "impact": 3.2,
+      "impact": 2.8,
       "section": "toraks",
       "score": 60.0,
       "score_parts": {
         "journal": 60,
         "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243680",
-      "title": "Prognostic value of contrast-enhanced CT-based three-dimensional body composition metrics for recurrence-free and overall survival in gastric cancer: A multicenter study.",
-      "abstract": "OBJECTIVE: To assess associations of contrast-enhanced CT (CE-CT)-derived three-dimensional (3D) body composition metrics with recurrence-free survival (RFS) and overall survival (OS) in gastric cancer and their incremental value over conventional L3 two-dimensional (2D) metrics. METHODS: This multicenter retrospective study included patients who underwent radical gastrectomy for gastric cancer at two institutions from June 2014 to May 2024. Automated segmentation of portal venous CE-CT images quantified T10-L3 3D skeletal muscle (SM), subcutaneous adipose tissue (SAT), visceral adipose tissue (VAT), intermuscular adipose tissue (IMAT), and total adipose tissue, normalized to T10-L3 body volume. Cox models evaluated associations with RFS and OS. Incremental value over 2D metrics was assessed in terms of model fit using the Akaike information criterion (AIC) and likelihood ratio tests (LRTs), and discrimination using the C-index. RESULTS: Among 1,130 patients, higher 3D normalized SM was associated with better RFS (HR, 0.86; 95% CI, 0.77-0.97; p = 0.013) and OS (HR, 0.86; 95% CI, 0.75-0.99; p = 0.032) in univariate analysis. Higher 3D normalized SAT, IMAT, and total adipose tissue were associated with better RFS (HR range, 0.81-0.85; all p < 0.05) and OS (HR range, 0.72-0.83; all p < 0.05) in models adjusted for 3D normalized SM alone or for both 3D normalized SM and clinical factors. For 3D normalized VAT, the associations with better RFS (HR, 0.85; p = 0.024) and OS (HR, 0.84; p = 0.040) were statistically significant only after adjustment for both 3D normalized SM and clinical factors. Compared with 2D models, 3D models showed greater AIC reductions relative to the clinical base model, with ΔAIC ranging from - 10.78 (95% CI, -31.93 to - 0.45) to - 5.00 (95% CI, -20.41 to 1.57) for RFS (LRT p ≤ 0.008) and from - 9.81 (95% CI, -31.57 to 0.23) to - 2.65 (95% CI, -16.01 to 1.95) for OS (LRT p ≤ 0.031). Clinical models incorporating 3D metrics had C-indices of 0.756-0.759 for RFS and 0.767-0.774 for OS, with limited gains over those incorporating corresponding 2D metrics (ΔC-index ranging from 0.002 [95% CI, -0.001 to 0.005] to 0.004 [95% CI, -0.002 to 0.013]; all p ≥ 0.05). CONCLUSION: CE-CT-derived 3D body composition metrics, particularly adipose-related metrics adjusted for skeletal muscle reserve, were associated with RFS and OS after radical gastrectomy for gastric cancer. Multi-segment 3D analysis provided more prognostic information than single-slice 2D analysis.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-24",
-      "authors": [
-        "Zhang J",
-        "Wang X",
-        "Wang L",
-        "Wang B",
-        "Jiang S",
-        "Zhang Z",
-        "Zhang D",
-        "Lu Y",
-        "Yu J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113409",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243678",
-      "title": "Multimodal prediction and rapid risk scoring for early hematoma expansion in deep spontaneous intracerebral hemorrhage.",
-      "abstract": "AIMS: Early hematoma expansion (HE) prediction in intracerebral hemorrhage (ICH) requires image processing and has limited cross-center generalizability. We aimed to evaluate routine CT report text for multimodal HE prediction and develop a bedside score. METHODS: This multicenter retrospective study included patients with deep spontaneous ICH from three hospitals. Two centers formed the development cohort and one served as the external test cohort. Six models using Clinical, Report Text, deep learning (DL) Imaging, and their combinations were compared. SHAP guided model interpretation, and a seven-item bedside score was derived from clinically interpretable, routinely available predictors and compared with emergency physicians. Comparisons included established HE scores and emergency physician judgments. RESULTS: Among 478 patients, Report Text achieved an area under the curve (AUC) of 0.717 in external testing, similar to Clinical (0.715) and DL Imaging (0.714). Full Multimodal achieved the highest AUC of 0.808 (95% CI, 0.720-0.896) with specificity of 0.908. The bedside score achieved an AUC of 0.736 (95% CI, 0.642-0.831), sensitivity of 0.784, and negative predictive value of 0.925. Its AUC exceeded those of the BRAIN (0.606) and HEP (0.554) scores. Full Multimodal outperformed all junior physicians after Holm correction. CONCLUSIONS: Our Multimodal model supported individualized HE risk estimation, while the bedside score enabled rapid risk stratification without additional computational image processing. Report Text provided complementary predictive information.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-25",
-      "authors": [
-        "Mo Q",
-        "Wu R",
-        "Yang S",
-        "Chen Y",
-        "Tao Y",
-        "Jin S",
-        "Wang Y",
-        "Lv X",
-        "Hu S",
-        "Mo J",
-        "Yan Z",
-        "Zhao G"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113442",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243677",
-      "title": "The clinical risks of withholding or delaying CT: a full-text extraction method for mapping the evidence.",
-      "abstract": "PURPOSE: Limited published evidence compares the clinical risks of not performing or delaying CT with those associated with radiation exposure. This study tests a methodology for extracting and mapping published estimates of these consequences. METHODS: We identified 1314 PubMed records covering seven acute conditions and eight lower-yield CT indications. A locally run large language model (Qwen2.5, 7 billion parameters) extracted quote-grounded estimates, classified as delay-related harm, diagnostic yield or other by the model and a keyword rule. Values were checked automatically against their quotations, and recovery of hand-curated reference estimates was assessed. RESULTS: Full texts were obtained for 1230 records (93.6%), yielding 654 quote-grounded estimates. The classifiers agreed on 50.0% (kappa = 0.28); the keyword rule matched human labels more often than the model (31 versus 17 of 40). Of 187 direct estimates, 29 were removed because their values were absent from their quotations, leaving 158 from 107 studies: 145 on diagnostic yield, none measuring changes in management, and 13 on harm (10 studies). Only 30 of 75 hand-curated reference estimates were recovered. Two harm estimates, from one whole-body CT study in major trauma, compared performing with withholding CT; six addressed delayed diagnosis and five delayed treatment. CONCLUSIONS: Quote-grounded extraction with automated source checks offers an auditable method for mapping this evidence but recovered fewer than half of reference estimates. Evidence on withholding CT was limited in the retrieved sample, which does not show that it is absent, and the findings do not permit quantitative comparison with radiation risk.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-23",
-      "authors": [
-        "Surdas S",
-        "Rehani MM"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113437",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "yapayzeka",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243675",
-      "title": "Differentiating T2WI-hypointense transition zone lesions at 5 T: an exploratory comparison of time-dependent diffusion MRI with other quantitative techniques.",
-      "abstract": "BACKGROUND: Distinguishing prostate cancer (PCa) from benign prostatic hyperplasia (BPH) in T2WI-hypointense transition zone (TZ) lesions remains challenging due to overlapping signal characteristics and apparent diffusion coefficient values. METHODS: In this prospective study, 42 patients (mean age, 68 ± 7 years) with 46 histologically confirmed TZ lesions (31 BPH, 15 PCa) underwent 5 T MRI including multi-b-value DWI, time-dependent diffusion MRI (td-d MRI), comprising pulsed gradient spin-echo (PGSE; 0 Hz) and oscillating gradient spin-echo (OGSE) at 36 and 57 Hz, and amide proton transfer-weighted imaging (APTWI). Two blinded radiologists delineated lesions on T2WI and extracted quantitative parameters. Histopathological correlation was established via systematic 24-core biopsy with sector matching. Diagnostic performance was assessed using receiver operating characteristic (ROC) curve analysis with DeLong's test for area under the curve (AUC) comparison. Spearman correlation and intraclass correlation coefficients (ICC) were used for inter-parameter relationships and inter-reader agreement. Significance level: P < 0.05. RESULTS: DKI-derived mean diffusivity (MD) and td-d MRI-derived D36Hz demonstrated numerically higher AUCs than standard ADC (0.928), although the incremental diagnostic differences were not statistically significant. PSAD yielded moderate diagnostic value (AUC = 0.804), while APTWI parameters showed limited discriminative ability (AUCs: 0.560-0.592). Correlation analysis showed that MD and D36Hz were moderately correlated (ρ = 0.580), whereas APT_min was statistically independent of all diffusion-derived parameters (all |ρ| < 0.10). Inter-reader agreement was good to excellent for most parameters (ICC range: 0.701-0.986). CONCLUSION: In this exploratory 5 T cohort, MD and D36Hz provided preliminary microstructural characterization and showed numerically higher AUCs than standard ADC, but no significant differences were observed among the three. They may serve as exploratory adjunctive tools but are not yet ready for clinical scoring systems and require further validation for distinguishing low-grade tumors from benign lesions.",
-      "journal": "Eur J Radiol",
-      "date": "2026-12-23",
-      "authors": [
-        "Shen L",
-        "Zhang Z",
-        "Xiong T",
-        "Niu Y",
-        "Wang L",
-        "Xu H",
-        "Wang K",
-        "Yu D",
-        "Li H",
-        "Yang Z"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1016/j.ejrad.2026.113421",
-      "journal_tier": 2,
-      "impact": 3.2,
-      "section": "abdomen",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43243995",
-      "title": "Corrigendum to \"Dynamic MR imaging of cerebrovascular perfusion during bicycling exercise\" [NeuroImage 250 (2022) 118961].",
-      "abstract": "",
-      "journal": "Neuroimage",
-      "date": "2026-12-27",
-      "authors": [
-        "Mast IH",
-        "Baas KPA",
-        "Jørstad HT",
-        "Wood JC",
-        "Nederveen AJ",
-        "Bakermans AJ"
-      ],
-      "pubtypes": [
-        "Published Erratum"
-      ],
-      "doi": "10.1016/j.neuroimage.2026.122412",
-      "journal_tier": 2,
-      "impact": 4.7,
-      "section": "neuro",
-      "score": -40.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": -100,
         "recency": 0.0
       },
       "tier": 3,
