@@ -1,11 +1,139 @@
 {
-  "updated": "2027-01-01T14:14:49+00:00",
+  "updated": "2027-01-02T12:50:38+00:00",
   "window_days": 1,
   "datetype": "edat",
-  "count": 21,
+  "count": 28,
   "tier1_count": 0,
   "source": "PubMed (NCBI E-utilities)",
   "articles": [
+    {
+      "pmid": "43265565",
+      "title": "Learning volumetric neural deformable models to recover normal 3D regional heart wall motion from multi-planar 2D tagged MRI.",
+      "abstract": "Multi-planar 2D tagged MRI is the gold standard for regional heart wall motion evaluation. However, accurate recovery of the 3D true heart wall motion from a set of 2D apparent motion cues is challenging, due to incomplete sampling of the true motion and difficulty in information fusion from apparent motion cues observed on multiple imaging planes. To solve these challenges, we introduce a novel class of volumetric neural deformable models (υNDMs). Our υNDMs represent heart wall geometry and motion through a set of low-dimensional global deformation parameter functions and a diffeomorphic point flow regularized local deformation field. To learn such global and local deformation for 2D apparent motion mapping to 3D true motion, we design a hybrid point transformer, which incorporates both point cross-attention and self-attention mechanisms. While use of point cross-attention can learn to fuse 2D apparent motion cues into material point true motion hints, point self-attention hierarchically organized as an encoder-decoder structure can further learn to refine these hints and map them into 3D true motion. We have performed experiments on both synthetic and in vivo real 2D tagged cine MRI dataset of normal healthy subjects. The results demonstrated the high accuracy of our method for the recovery of dense 3D true motion from sparse 2D apparent motion cues.",
+      "journal": "Med Image Anal",
+      "date": "2026-12-31",
+      "authors": [
+        "Ye M",
+        "Xin B",
+        "Guo B",
+        "Axel L",
+        "Metaxas DN",
+        "Jiang J"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.media.2026.104448",
+      "journal_tier": 1,
+      "impact": 10.7,
+      "section": "genel",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265564",
+      "title": "SMILE-UHURA challenge - Small vessel segmentation at mesoscopic scale from ultra-high resolution 7T magnetic resonance angiograms.",
+      "abstract": "Small vessels at the mesoscopic scale are a weak point of the cerebral blood supply, and their pathology underlies conditions such as cerebral small vessel disease. 7 Tesla MRI can now resolve them, but without publicly available annotated data, machine learning methods for segmenting them have been slow to develop. The SMILE-UHURA challenge, held with the IEEE International Symposium on Biomedical Imaging (ISBI) 2023 in Cartagena de Indias, Colombia, was organised to close that gap and to tackle the high noise and poor vessel-to-background contrast of ultra-high-resolution data. It released an annotated dataset of 7T Time-of-Flight (ToF) angiograms, built by automated pre-segmentation and then extensive manual refinement. Sixteen submitted methods and two baselines were compared, quantitatively and qualitatively, on two test sets: held-out volumes from the training dataset, with labels kept secret, and a separate 7T ToF MRA dataset whose images and labels were both kept secret. Most of the submitted deep learning methods segmented the vessels reliably. The highest median Dice scores (± interquartile range) were 0.838 ± 0.066 on the first test set and 0.804 ± 0.150 on both combined; on the second, acquired with a different protocol, the best was 0.716 ± 0.125. The dataset remains public for training and benchmarking, and the evaluation pipeline is released as an open toolkit.",
+      "journal": "Med Image Anal",
+      "date": "2026-12-31",
+      "authors": [
+        "Chatterjee S",
+        "Mattern H",
+        "Dörner M",
+        "Sciarra A",
+        "Dubost F",
+        "Schnurre H",
+        "Khatun R",
+        "Yu CC",
+        "Hsieh TL",
+        "Tsai YS",
+        "Fang YZ",
+        "Yang YC",
+        "Huang JD",
+        "Xu M",
+        "Liu S",
+        "Ribeiro FL",
+        "Bollmann S",
+        "Chintalapati KV",
+        "Radhakrishna CM",
+        "Kumar SCHR",
+        "Sutrave R",
+        "Qayyum A",
+        "Mazher M",
+        "Razzak I",
+        "Rodero C",
+        "Niederer SA",
+        "Lin F",
+        "Xia Y",
+        "Wang J",
+        "Qiu R",
+        "Wang L",
+        "Panah AY",
+        "Jurdi RE",
+        "Fu G",
+        "Arslan J",
+        "Vaillant G",
+        "Valabregue R",
+        "Dormont D",
+        "Stankoff B",
+        "Colliot O",
+        "Vargas L",
+        "Chacón ID",
+        "Pitsiorlas I",
+        "Arbeláez P",
+        "Zuluaga MA",
+        "Schreiber S",
+        "Speck O",
+        "Nürnberger A"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.media.2026.104451",
+      "journal_tier": 1,
+      "impact": 10.7,
+      "section": "neuro",
+      "score": 100.0,
+      "score_parts": {
+        "journal": 100,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 2,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265557",
+      "title": "Molecular imaging of atherosclerosis: a comprehensive review of contrast agents and radiotracers across multiple modalities.",
+      "abstract": "Atherosclerosis remains a leading cause of cardiovascular morbidity and mortality worldwide. The ability to detect and characterize atherosclerotic plaques, particularly vulnerable plaques prone to rupture, has advanced significantly with the development of molecular imaging techniques. This review comprehensively examines imaging agents across positron emission tomography (PET), magnetic resonance imaging (MRI), computed tomography (CT), single-photon emission computed tomography (SPECT), ultrasound, and optical imaging modalities. We discuss the mechanisms, applications, and clinical utility of over forty specific contrast agents and radiotracers, organized by their molecular targets and imaging platforms. Emerging multimodal approaches that combine imaging with therapeutic capabilities are also explored.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-26",
+      "authors": [
+        "Woodard GE"
+      ],
+      "pubtypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113418",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "genel",
+      "score": 70.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
     {
       "pmid": "43263067",
       "title": "Radiomics for noninvasive prediction of tumor molecular biomarkers: quality appraisal and roadmap for clinical translation.",
@@ -31,6 +159,258 @@
       "score_parts": {
         "journal": 60,
         "pubtype": 10,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43266572",
+      "title": "Breast Cancer Characterization With Quantitative T1 and T2 Mapping Using Magnetic Resonance Fingerprinting.",
+      "abstract": "To investigate the association between magnetic resonance fingerprinting (MRF)-derived T1/T2 relaxation times and the molecular and pathological characteristics of breast cancer. A total of 72 female participants (51.3 ± 11.6 years; 26-83 years) with unilateral, treatment-naïve breast cancer was enrolled in this study. All participants underwent standard clinical MRI, MRF-based T1/T2 mapping, and biopsy, followed by histopathological and immunohistochemical analysis. Region of interest (ROI) analysis was performed on the slice of the maximum enhanced portion of a tumor. One-way ANOVA, Kruskal-Wallis's test, and linear regression analysis were applied to investigate the association between MRF-derived T1/T2 values and molecular receptor status, histologic grade, breast tissue composition, and subject age. Our results suggest that both T1 (p < 0.05) and T2 (p < 0.01) were elevated in breast tumor compared with contralateral normal-appearing fibroglandular tissue. No significant differences in T1 or T2 were observed across receptor statuses or histologic grades. However, higher T1 values were observed in the contralateral fibroglandular tissue with higher tissue density (p < 0.01). Additionally, T1 in both breast tumor and contralateral fibroglandular tissue exhibited negative association with subject age (p < 0.05). MRF mapping demonstrated higher T1 and T2 values in malignant breast tissues compared to contralateral normal-appearing fibroglandular breasts. T1 values were additionally influenced by breast density and exhibited an inverse association with age. However, neither T1 nor T2 values were associated with molecular receptor status or histologic grade.",
+      "journal": "NMR Biomed",
+      "date": "2027-02",
+      "authors": [
+        "Yuan Z",
+        "Marshall H",
+        "Panda A",
+        "Sun Y",
+        "Amin A",
+        "Moftakhar B",
+        "Sodagari F",
+        "Seiberlich N",
+        "Plecha D",
+        "Gulani V",
+        "Griswold M",
+        "Flask C",
+        "Chen Y"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/nbm.70485",
+      "journal_tier": 2,
+      "impact": 2.7,
+      "section": "meme",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265674",
+      "title": "Predicting Phonological And Speaker-Related Information During Speech Comprehension.",
+      "abstract": "Speech comprehension involves predictive processing, enabling listeners to predict upcoming information before it is heard. While extensive research has demonstrated predictive processing at the linguistic level, it remains unclear whether listeners also anticipate properties of the upcoming speaker during speech comprehension. The present study investigated whether listeners pre-activate phonological information and speaker-related information using electroencephalography (EEG) and representational similarity analysis (RSA). Sixty-two native Mandarin speakers listened to four-character Chinese idioms produced by one male and one female speaker. We constructed three types of trial pairs: (1) phonology-related pairs (pairs that predict similar phonological information from distinct speakers), (2) speaker-related pairs (pairs that predict the same speaker despite different phonological information), and (3) unrelated pairs (different phonological forms produced by different speakers). Prior to the onset of the idiom-final segment, both phonology-related pairs and speaker-related pairs elicited greater neural pattern similarity than unrelated pairs, with phonology-related effects emerging earlier than speaker-related effects. These findings extend research on linguistic prediction beyond linguistic representations to speaker-indexical information, highlighting the importance of incorporating paralinguistic information into current accounts of language prediction.",
+      "journal": "Neuroimage",
+      "date": "2027-01-01",
+      "authors": [
+        "Zhou X",
+        "Yu K",
+        "Yin S",
+        "Qu Q",
+        "Wang R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122427",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265673",
+      "title": "Unveiling the Multifaceted Networks of the TMS-Targeted Left Prefrontal Cortex for Precision Neurostimulation.",
+      "abstract": "The left dorsolateral prefrontal cortex (lDLPFC) is the standard transcranial magnetic stimulation (TMS) target for treatment-resistant depression (TRD), yet non-response rates remain high. TMS efficacy has been linked to the stimulation site's functional connectivity, particularly its anti-correlation with the subgenual cingulate cortex (SGC). While this pragmatic strategy has demonstrated clinical utility, it offers limited insight into the functional organization of the lDLPFC, potentially contributing to site-dependent variability in treatment response. Here, we applied connectivity-based parcellation to a region of interest encompassing common TMS targets in the left prefrontal cortex (TMS-PFC). This yielded a TMS-PFC functional atlas in a healthy population, with each subregion characterized by its large-scale networks and behavioral associations. Our results revealed a hierarchical organization: A coarse two-pole antagonism separating anterior-central from superior-posterior subregions, while a finer nine-cluster solution revealed heterogeneity along anterior-posterior and ventral-dorsal axes. Anterior-central areas were strongly anti-correlated with SGC and default-mode network, positively connected with salience, dorsal attention, and control networks, and associated with cognitive control. In contrast, superior-posterior subregions displayed the inverse pattern, while ventral clusters engaged somatomotor and visual networks, and language-related processes. Central and superior-anterior clusters showed associations with inhibition, social cognition, and perceptual functions. Integrating across granularities, we derived a map highlighting the anterior-central subregion as a promising candidate for subsequent targeting studies given its connectivity and behavioral profile, while neighboring subregions showed distinct functions. These findings underscore the hierarchical and heterogeneous organization of TMS-PFC and provide a network-informed atlas for future research on individualized, symptom-specific TMS targeting.",
+      "journal": "Neuroimage",
+      "date": "2027-01-01",
+      "authors": [
+        "Oliveros LKP",
+        "Poeppl TB",
+        "Reuter N",
+        "Patil KR",
+        "Kreuzer S",
+        "Tse NY",
+        "Cash RFH",
+        "Hoffstaedter F",
+        "Eickhoff SB",
+        "Müller VI"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122425",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265672",
+      "title": "Enhanced Temporal Lobe Imaging at 7 T MRI Using an Earphone-Integrated Asymmetric Maze Metasurface.",
+      "abstract": "Functional and clinical neuroimaging at ultra-high field enables precise mapping of cortical and subcortical structures, improved detection of epileptogenic lesions, and enhanced presurgical planning. These advances are driven by the increased signal-to-noise ratio available at 7 T but are often limited by transmit radiofrequency (RF) field inhomogeneity, which reduces signal intensity and sensitivity, particularly in the temporal lobes. Here, we introduce a maze-like metasurface that enhances local B1+ efficiency without requiring high-permittivity materials or lumped elements. The metasurface consists of concentric copper rings with rotationally staggered gaps and can operate either as a resonant local RF coil or as a non-resonant passive element that provides localized transmit enhancement analogous to dielectric pads. The resonant frequency is controlled by the gap dimensions and interlayer angular offsets. To improve temporal lobe neuroimaging, we designed an asymmetric configuration that reduces the electric field near the earlobes while accommodating the earphone within the limited space between the subject and the RF coil. Configured for non-resonant operation as an add-on to an existing transmit coil, the metasurface was designed to achieve approximately 30% increase in local B1+ efficiency. Electromagnetic simulations using a realistic human model and in vivo brain MRI experiments demonstrated a 1.3-fold increase in the local transmit field and improved signal intensity in the temporal lobes, with the greatest gains observed in diffusion-weighted and spin-echo imaging. These results establish a simple, lightweight, and practical approach for improving local B1+ efficiency and signal-to-noise ratio in anatomically challenging brain regions at ultra-high field.",
+      "journal": "Neuroimage",
+      "date": "2027-01-01",
+      "authors": [
+        "Maurya SK",
+        "Goldberg I",
+        "Schmidt R"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122428",
+      "journal_tier": 2,
+      "impact": 4.7,
+      "section": "neuro",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265560",
+      "title": "Automated temporalis muscle volume and 3-month functional outcome after reperfusion therapy for acute ischemic stroke.",
+      "abstract": "BACKGROUND: Temporalis muscle volume (TMV), measurable automatically on routine head computed tomography (CT), is an opportunistic marker of sarcopenia in stroke. Whether its prognostic value depends on disability range or reference framework is unknown. METHODS: This single-center retrospective study included 348 patients with acute ischemic stroke treated with intravenous thrombolysis, endovascular thrombectomy (EVT), or both. TMV was segmented from admission CT using a validated deep learning model and expressed as a T-score referenced to sex-specific young-adult peaks (320-person normative database), absolute volume, and age- and sex-matched Z-score. Multivariate logistic regression for 3-month unfavorable outcome (modified Rankin Scale [mRS] 3-6), adjusted for clinical covariates and stroke severity at admission or at 24-36 h, was repeated across six sliding mRS dichotomies. RESULTS: Unfavorable outcome occurred in 214 patients (61.5%). Lower T-score was independently associated with unfavorable outcome in the admission model (adjusted odds ratio [aOR] 0.58 per unit; 95% confidence interval [CI] 0.42-0.80; p = 0.001) and in the 24-36 h model (aOR 0.53; 95% CI 0.35-0.79; p = 0.002). In exploratory analysis, the association was most evident at mRS ≥ 3 and ≥ 4. Absolute TMV and T-score showed similar discrimination (area under the curve 0.658 vs. 0.657); the Z-score performed worse (0.591; both p ≤ 0.006). The association was also observed in EVT-treated patients with successful recanalization (aOR 0.39; 95% CI 0.19-0.79; p = 0.009). CONCLUSIONS: Automated TMV was independently associated with functional outcome after reperfusion therapy, with similar associations for absolute volume and T-score. Although its added value beyond clinical variables remains to be established, TMV is a candidate prognostic marker available from admission CT at no additional cost.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-27",
+      "authors": [
+        "Yang YC",
+        "Lee MC",
+        "Liao WC",
+        "Yin CH",
+        "Hung KC"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113446",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "girisim",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265559",
+      "title": "Agreement of radiographic parameters between Digitally reconstructed radiographs from Weight-Bearing Cone-Beam CT and Whole-Spine radiographs.",
+      "abstract": "PURPOSE: Current spinal deformity diagnosis relies on whole-spine radiographs, while Weight-bearing Radiology 3D (WR3D) offers standing three-dimensional reconstruction at a lower radiation dose than conventional CT. This study aims to evaluate the potential of digitally reconstructed radiographs (DRRs) generated from WR3D images as a complement to standard whole-spine radiographs. METHODS: In this retrospective comparative study of 67 patients who underwent both WR3D examination and whole-spine radiographs, DRRs were generated using segmentation and projection algorithms. Two observers independently measured coronal and sagittal radiographic parameters of the spine and pelvis on both imaging modalities, with intraclass correlation coefficients (ICCs) calculated. Paired samples t-tests and Bland-Altman analyses were performed, with mean absolute errors (MAEs) and Pearson correlation coefficients calculated. RESULTS: DRRs showed higher interobserver reliability for most parameters, particularly for pelvic incidence (PI, ICC = 0.95 vs. 0.70), pelvic tilt (PT, ICC = 0.98 vs. 0.83), sacral slope (SS, ICC = 0.94 vs. 0.79), and upper thoracic parameters. No significant mean bias was detected for most coronal and several sagittal parameters. Margin-based adjudication supported group-level comparability for most structural parameters, whereas CB, SB and L1-S1 LL were not comparable and no key parameter was individually interchangeable. CONCLUSIONS: WR3D-based DRRs show higher interobserver reliability for most parameters and support group-level measurement of most structural parameters within prespecified margins. Balance distances are not interchangeable.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-23",
+      "authors": [
+        "Nie X",
+        "Chen G",
+        "Wang J",
+        "Chen H",
+        "Su J",
+        "Yin X",
+        "Xu L",
+        "Wang Y",
+        "Qin R",
+        "Ma S",
+        "Zhao Z",
+        "Chen Z",
+        "Ye C",
+        "Zhang TJ",
+        "Wu N"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113425",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "toraks",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265558",
+      "title": "Assessment of the median nerve using ultra-microangiography before and after ultrasound-guided steroid injection in carpal tunnel syndrome.",
+      "abstract": "PURPOSE: To assess four-week changes in median nerve vascularity measured by ultra-microangiography (UMA)-derived color pixel percentage (CPP) after ultrasound-guided corticosteroid injection in patients with mild or moderate carpal tunnel syndrome (CTS), using healthy controls for reference values. MATERIALS AND METHODS: This prospective, single-center study included 42 patients with unilateral CTS (18 mild, 24 moderate) and 40 healthy controls. Median nerve CPP was measured at the carpal tunnel inlet in longitudinal and axial planes before injection and four weeks later. Changes in longitudinal and axial CPP were the primary outcomes. Secondary outcomes included changes in median nerve cross-sectional area (CSA), visual analog scale (VAS) scores, and Boston Carpal Tunnel Questionnaire scores; associations between CPP and clinical changes were explored using Spearman correlation and adjusted linear regression. RESULTS: Median longitudinal and axial CPP values in healthy controls were 6.24% and 6.08%, respectively. In mild CTS, longitudinal CPP decreased from 13.1% to 8.7%, axial CPP from 14.2% to 9.2%, and CSA from 13.6 to 11.9 mm2. In moderate CTS, the corresponding values decreased from 17.4% to 10.2%, 18.8% to 9.8%, and 14.8 to 12.7 mm2, respectively. All within-group changes were statistically significant (p < 0.001). Mean VAS score decreased from 7.08 to 2.89, Boston Symptom Severity Scale score from 36.36 to 20.36, and Functional Status Scale score from 22.74 to 12.26 (all p < 0.001). Reductions in CPP correlated with reductions in clinical scores (Spearman ρ = 0.594-0.791; all p < 0.001). After adjustment for CSA change, baseline score, and severity, only longitudinal CPP remained associated with VAS (p < 0.001) and symptom severity (p = 0.023). CONCLUSION: Median nerve CPP decreased in both imaging planes four weeks after ultrasound-guided corticosteroid injection and was accompanied by reductions in CSA and clinical scores. Controlled studies are needed to confirm these findings and the added value of CPP beyond CSA.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-29",
+      "authors": [
+        "Gurun E",
+        "Cakir IM",
+        "Ozturk M",
+        "Okutan AE",
+        "Akdulum I"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113453",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "genel",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265555",
+      "title": "CT-derived muscle quantity and quality as prognostic markers after hip fracture: a systematic review, evidence map, and meta-analysis.",
+      "abstract": "PURPOSE: To assess whether low muscle quantity on computed tomography (CT) is associated with mortality after hip fracture surgery and whether muscle quantity and quality can be compared directly. METHODS: We searched PubMed, Embase.com and Web of Science Core Collection through 14 July 2026, supplemented by Google Scholar and PubMed citation searches. We repeated the PubMed search for primary studies on 10 August 2026. During screening, before registration and formal data extraction, we broadened the analysis to include different follow-up periods. We pooled one adjusted hazard ratio (HR) per cohort using a random-effects model and examined 1-year mortality separately. We assessed risk of bias with QUIPS and evidence certainty with GRADE. RESULTS: Of 41 reports, 18 addressed mortality. Across five independent cohorts, low muscle quantity was associated with a higher hazard of death over study-specific follow-up (pooled HR 2.03, 95% CI 1.30-3.17, 95% prediction interval 0.93-4.43, low-certainty evidence). Three of the five reports were at high risk of bias from confounding. At 1 year, the pooled HR was 1.84 (modified Hartung-Knapp 95% CI 0.93-3.64, very low-certainty evidence). This analysis included three cohorts, one represented by a male subgroup. Eight mortality reports assessed both phenotypes, but few provided comparable paired estimates. CONCLUSION: Low muscle quantity was associated with higher mortality on average, although the prediction interval included 1. It remains unclear which phenotype has the stronger association with mortality or whether either improves clinical risk prediction.",
+      "journal": "Eur J Radiol",
+      "date": "2026-12-29",
+      "authors": [
+        "Zhao Q",
+        "Yang X",
+        "Pan S",
+        "Yu F"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113450",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "kas",
+      "score": 60.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": 0,
         "recency": 0.0
       },
       "tier": 3,
@@ -379,152 +759,25 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43261977",
-      "title": "MR Elastography-Based Directional Slip Interface Imaging.",
-      "abstract": "PURPOSE: MR elastography-based slip interface imaging (SII) quantifies shear slip at tissue interfaces and has shown promise for assessing altered myofascial mobility in patients with myofascial pain. However, slip magnitude alone may not fully characterize interfacial motion, as similar magnitudes can have different slip directions. This study aimed to develop and evaluate a directional SII algorithm for estimating interfacial slip direction and assess its in vivo feasibility. METHODS: A directional SII algorithm was developed to estimate local interface normal and slip directions from 3D displacement fields. The algorithm was tested in two finite-difference models with known interface geometry and prescribed slip behavior under varying slip directions and wave incidence angles. In vivo repeatability and feasibility were evaluated using lower-back MRE data from healthy volunteers (HVs) and patients with myofascial pain. RESULTS: In simulations with varying prescribed slip direction, the estimated slip direction tracked the prescribed changes while the estimated interface normal remained stable. In simulations with increasing wave incidence angle, the slip signal progressively weakened as expected. Slip direction and interface normal direction estimates remained accurate up to wave incidence angles of ~70° and ~50°, respectively. In lower-back data, directional maps showed consistent patterns across repeated scans in HVs. Patients showed significantly greater variability in slip direction than HVs. CONCLUSION: The directional SII algorithm enables estimation of interface normal and slip directions. By extending SII beyond slip magnitude, this approach provides complementary directional information on interfacial motion and may offer new insights into altered myofascial mechanics relevant to myofascial pain.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-31",
+      "pmid": "43265612",
+      "title": "A tiger hiding in the tonsils: The tiger-stripe sign of acute tonsillitis.",
+      "abstract": "Acute tonsillitis is an inflammation of the palatine tonsils and is among the most common head and neck infections in children and adolescents. Although imaging is not routinely indicated in uncomplicated tonsillitis, contrast-enhanced CT is often obtained when there is concern for a suppurative complication, such as a peritonsillar abscess, or extension into the deep neck spaces. We present an 18-year-old man who presented to the emergency department with progressive symptoms despite outpatient antibiotic therapy and clinical findings concerning for complicated tonsillitis. CT demonstrated bilateral palatine tonsillar enlargement with a characteristic tiger-stripe appearance, without a drainable fluid collection or deep neck space extension. Recognition of this pattern supports nonsuppurative tonsillitis and may prevent misdiagnosis as an abscess and unnecessary invasive intervention.",
+      "journal": "Clin Imaging",
+      "date": "2026-12-27",
       "authors": [
-        "Ito D",
-        "Carlson KD",
-        "Hojo E",
-        "Sui Y",
-        "Shan X",
-        "Manduca A",
-        "Murphy MC",
-        "Rossman P",
-        "Powell GM",
-        "An KN",
-        "Nanda S",
-        "Ehman RL",
-        "Bauer BA",
-        "Yin Z"
+        "Lee SB",
+        "Oh L"
       ],
       "pubtypes": [
         "Journal Article"
       ],
-      "doi": "10.1002/mrm.70742",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "girisim",
-      "score": 60.0,
+      "doi": "10.1016/j.clinimag.2026.111023",
+      "journal_tier": 3,
+      "impact": 1.9,
+      "section": "pediatri",
+      "score": 35.0,
       "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43261771",
-      "title": "Mitigating B1 Inhomogeneity in Chemical Exchange Saturation Transfer Imaging via Optimized Saturation With Nonadiabatic Frequency and Amplitude Modulation (OSFAM).",
-      "abstract": "PURPOSE: To mitigate the effects of transmit field (B1) inhomogeneity on chemical exchange saturation transfer (CEST) imaging by optimized saturation with nonadiabatic frequency and amplitude modulation (OSFAM). METHODS: A Bloch-McConnell simulation framework was developed to model spin dynamics during CEST saturation in the presence of B1 inhomogeneity. The OSFAM scheme applies amplitude and off-resonance frequency modulation to individual saturation pulse elements, with the modulation coefficients optimized to minimize B1-induced variations in CEST contrast. OSFAM was evaluated through phantom and in vivo experiments on a 3 T MRI scanner, with CEST image uniformity compared with the conventional (non-modulated) saturation scheme. RESULTS: In phantom experiments, OSFAM reduced the standard deviation of magnetization transfer ratio asymmetry (MTRasym) values by 62.65%-88.77% at nominal B1 values of 0.5, 0.8, 1.5, and 2.0 μT. In vivo, OSFAM reduced the standard deviation of white matter amide proton transfer-weighted (APTw) signals by 26.42%-44.51% at 1.0, 1.5, 2.0, and 2.5 μT. Image uniformity achieved with OSFAM was comparable to that obtained using two-point and four-point retrospective B1 correction, without requiring additional B1-dependent CEST acquisitions. At a nominal B1 of 2.0 μT, OSFAM reduced the white matter APTw signal standard deviation by 26.72%-44.51% across five volunteers. Whole-brain imaging further demonstrated improved APTw signal uniformity, with fewer B1-associated hyperintense and hypointense artifacts than the conventional scheme. CONCLUSION: OSFAM provides a practical and effective strategy for mitigating B1-induced signal nonuniformity in CEST MRI. The method improves signal uniformity without requiring additional transmit hardware or repeated B1-dependent acquisitions.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-31",
-      "authors": [
-        "Tang J",
-        "Zhang Y"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70734",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "neuro",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43259283",
-      "title": "A mathematical framework for optimizing combined spatially fractionated radiotherapy and external beam radiotherapy: modeling fraction, timing, and sequence effects on tumor-immune dynamics.",
-      "abstract": "Objective.This study established a mathematical model based on the radiobiological mechanisms of spatially fractionated radiotherapy (SFRT) to evaluate the dual regulatory effects of combined radiotherapy regimens on tumor cell killing and immune protection, thereby providing a proof-of-concept modeling framework for the individualized SFRT protocols.Methods.To address the complex biological effects in SFRT combined regimens, we developed a proof-of-concept framework based on intercellular communication and immune effector activation to simulate tumor treatment response and lymphocyte dynamics under combined radiotherapy protocols. Starting from the bystander effect, we constructed a system of ordinary differential equations describing lymphocyte-mediated tumor responses coupled with reaction-diffusion equations calculating the spatiotemporal distribution of intercellular communication signals. Parameter estimation was performed using imaging and hematological data collected during and after radiotherapy from five patients. The model was subsequently applied to predict tumor responses to various SFRT fractionation schemes and SFRT-external beam radiotherapy (EBRT) combined treatment protocols.Main results.Through analysis of radiobiological effects, we found that for SFRT + EBRT treatment protocols, shorter time intervals between combined treatments enabled more rapid achievement of tumor control. Conversely, increased time intervals allowed full manifestation of SFRT-induced immune activation effects, yielding superior therapeutic outcomes. Furthermore, different SFRT fraction numbers exerted greater influence on tumor response, whereas single-peak dose demonstrated minimal impact. The sequence of SFRT and EBRT administration showed negligible differences, and no differences were observed in long-term outcomes.Significance.Our comprehensive mathematical model effectively captures various tumor volume dynamics and changes in hematological indices under different radiotherapy protocols, establishing a simulation framework for radiotherapy responses that can be fitted to individual patient data. This model holds promise as a proof-of-concept modeling framework for offering quantitative insights for hypothesis generation of combination radiotherapy regimens.",
-      "journal": "Phys Med Biol",
-      "date": "2026-12-31",
-      "authors": [
-        "Li W",
-        "Zhao Y",
-        "Zhai L",
-        "Lou F",
-        "Chen L",
-        "Wang H"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1088/1361-6560/aebf1a",
-      "journal_tier": 2,
-      "impact": 3.3,
-      "section": "genel",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43259263",
-      "title": "IDEAL-DIP Reconstruction With Rosette Cardiac MR Fingerprinting for Single-Breathhold T1, T2, T2*, and Fat Fraction Mapping at 0.55 T.",
-      "abstract": "PURPOSE: Cardiac MR Fingerprinting (cMRF) has been proposed as a method for simultaneously mapping multiple tissue properties, such as T1 and T2, and has been extended to multi-echo acquisitions for fat/water separation and T2* mapping. Concurrently, commercial MR systems with field strengths < 1 T have been introduced to increase access to MR technology. In this work, a cMRF sequence using a rosette acquisition is adapted for a 0.55 T system, and paired with a novel reconstruction method to generate water-specific T1, T2, T2*, and fat fraction maps. METHODS: A deep image prior (DIP) reconstruction technique for joint estimation of fat/water-separated MRF subspace images and a T2* map is deployed to generate maps using data collected with a rosette cMRF sequence on a 0.55 T system. This technique is validated in simulations, phantoms, and healthy subjects and is compared against conventional mapping techniques and cMRF with iterative low-rank reconstruction. RESULTS: The values measured using the low-field rosette cMRF approach agree with reference values in simulations and phantoms. In vivo results indicate the method can be used to estimate myocardial properties with higher precision compared to an iterative low-rank reconstruction. Compared to conventional methods, IDEAL-DIP has similar inter-subject variance and measures water-specific T1, T2,T2* and fat fraction in a single scan. CONCLUSION: In this work, a rosette-based cMRF sequence is introduced for 0.55 T MRI systems, and paired with a novel DIP-based reconstruction technique to reconstruct T1, T2, T2*, and fat fraction maps based on data collected in a single breathhold.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-30",
-      "authors": [
-        "Cummings E",
-        "Cruz G",
-        "Kaplan S",
-        "Hamilton J",
-        "Seiberlich N"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70727",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "toraks",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
-      "pmid": "43259216",
-      "title": "Contrastive Learning for Robust MR Fingerprinting Reconstruction.",
-      "abstract": "PURPOSE: To develop a novel framework that leverages Contrastive Language-Image Pretraining (CLIP) to learn a robust and generalizable representation of Magnetic Resonance Fingerprinting (MRF) signal evolutions, and achieve accurate and efficient reconstruction of quantitative maps. METHODS: The proposed CLIP-MRF method utilizes a dual-encoder architecture in which two 1D ResNet-based encoders process, respectively, complex-valued time-domain MRF signals and the corresponding Bloch-simulated signal evolutions of the tissue parameters. A contrastive loss is employed to align the latent representations of matched signal-fingerprint pairs while separating mismatched pairs. Once trained, the signal encoder maps undersampled voxel-wise MRF signals into the shared feature space, where quantitative parameters are estimated by similarity matching with the stored fingerprint embeddings rather than by direct matching in the original signal domain. RESULTS: Experiments on numerical knee phantoms and prospective in vivo knee data show that CLIP-MRF substantially outperforms conventional dictionary matching and voxel-wise deep learning, and approaches the accuracy of methods that additionally exploit learned spatial priors or implicit neural representations, while requiring neither anatomically realistic training data nor scan-specific optimization. A t-SNE analysis of the learned embeddings shows that the signal encoder organizes voxels by relaxation parameters more coherently than raw or regressed features. CONCLUSION: This approach provides a scalable and efficient solution for fast quantitative MRI, showing strong potential for generalization across acquisition settings and tissue contrasts.",
-      "journal": "Magn Reson Med",
-      "date": "2026-12-30",
-      "authors": [
-        "Huang P",
-        "Eck BL",
-        "Liu R",
-        "Yang M",
-        "Li X",
-        "Ying L"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/mrm.70688",
-      "journal_tier": 2,
-      "impact": 3.0,
-      "section": "yapayzeka",
-      "score": 60.0,
-      "score_parts": {
-        "journal": 60,
+        "journal": 35,
         "pubtype": 0,
         "recency": 0.0
       },
@@ -557,36 +810,6 @@
       "abstract_tr": ""
     },
     {
-      "pmid": "43261837",
-      "title": "Fetal Prenatal Ultrasonography of Fetal Total Anomalous Pulmonary Venous Connection: A 31-Case Series.",
-      "abstract": "BACKGROUND: Total anomaly pulmonary venous connection (TAPVC) is a rare and severe congenital cyanotic heart disease. Prenatal diagnosis remains challenging, and data on the ultrasonographic characterization of its anatomic subtypes are limited. METHODS: Thirty-one fetuses diagnosed prenatally with TAPVC by ultrasound at a tertiary center between December 2017 and May 2024 were retrospectively reviewed. All diagnoses were confirmed by postnatal examination or autopsy. Prenatal ultrasonographic features, anatomic subtype, drainage route, pulmonary venous obstruction (PVO), associated malformations, genetic testing results (where available), and maternal pregnancy outcomes were systematically analyzed. RESULTS: Among the 31 cases, 12 (38.71%) were supracardiac, 7 (22.58%) infracardiac, and 12 (38.71%) intracardiac. Seventeen cases (54.84%) were isolated TAPVC, whereas 14 (45.16%) were complicated by intracardiac and/or extracardiac malformations. PVO occurred in 6 of the 7 infracardiac cases (85.7%) but in none of the supracardiac or intracardiac cases. Genetic testing was performed in 8 fetuses; neither chromosomal karyotyping nor chromosomal microarray analysis (CMA) revealed abnormalities. Induced labor was performed in 28 fetuses; only 3 were delivered at full term, and all died shortly after birth. CONCLUSIONS: Prenatal ultrasound is a reliable modality for diagnosing and classifying fetal TAPVC and for identifying PVO, which is concentrated in the infracardiac subtype. The prognosis of fetal TAPVC is poor, particularly when accompanied by intracardiac/extracardiac malformations and PVO. Among the subset of fetuses who underwent genetic testing, no chromosomal abnormalities were identified, which highlights the value of sequence-level genetic analysis for future investigations.",
-      "journal": "J Ultrasound Med",
-      "date": "2026-12-31",
-      "authors": [
-        "Deng Q",
-        "Wang W",
-        "Bei P",
-        "Zhang W",
-        "Wu Y",
-        "Zheng J"
-      ],
-      "pubtypes": [
-        "Journal Article"
-      ],
-      "doi": "10.1002/jum.70607",
-      "journal_tier": 3,
-      "impact": 1.8,
-      "section": "toraks",
-      "score": 35.0,
-      "score_parts": {
-        "journal": 35,
-        "pubtype": 0,
-        "recency": 0.0
-      },
-      "tier": 3,
-      "abstract_tr": ""
-    },
-    {
       "pmid": "43262750",
       "title": "Before detection: Medicolegal implications of residual risk in the surveillance of artificial intelligence in radiology.",
       "abstract": "",
@@ -607,6 +830,39 @@
       "score_parts": {
         "journal": 35,
         "pubtype": -30,
+        "recency": 0.0
+      },
+      "tier": 3,
+      "abstract_tr": ""
+    },
+    {
+      "pmid": "43265556",
+      "title": "Corrigendum to \"Preoperative MRI-based clinicoradiological scoring system for perineural invasion prediction and risk stratification in intrahepatic Cholangiocarcinoma: A multicenter study\". [Eur. J. Radiol. 206 (2027) 113303].",
+      "abstract": "",
+      "journal": "Eur J Radiol",
+      "date": "2027-01-01",
+      "authors": [
+        "Hu SA",
+        "Yan YH",
+        "Shu JJ",
+        "Si JM",
+        "Li JL",
+        "Wang LF",
+        "Chen YD",
+        "Feng ZC",
+        "Zhang L"
+      ],
+      "pubtypes": [
+        "Published Erratum"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113415",
+      "journal_tier": 2,
+      "impact": 3.2,
+      "section": "abdomen",
+      "score": -40.0,
+      "score_parts": {
+        "journal": 60,
+        "pubtype": -100,
         "recency": 0.0
       },
       "tier": 3,
